@@ -1,0 +1,61 @@
+{
+ "date": "2026-11-30",
+ "cards": [
+  {
+   "id": "2026-11-30-tl-1",
+   "lang": "Tagalog",
+   "word": "susog",
+   "pinyin": "",
+   "pronunciation": "su-SÓG",
+   "tones": "",
+   "meaning": "amendment — a formal change proposed to a bill, budget or constitution; pagsusog = the act of amending",
+   "example": "Sa Disyembre 4 ihahain ng mga senador ang kanilang mga susog sa panukalang badyet para sa 2027.",
+   "examplePinyin": "",
+   "exampleMeaning": "On December 4 senators will file their amendments to the proposed 2027 budget.",
+   "note": "Pormal at pambatasan — wika ng Senado, Kongreso at Konstitusyon ('Charter change' = pagsusog sa Saligang Batas). Mas tiyak kaysa 'pagbabago', na pangkalahatan. Pandiwa: susugan, sinusugan, sinusog.",
+   "tiesTo": "Senate sets period of amendments for the ₱7.2T 2027 budget on Dec 4"
+  },
+  {
+   "id": "2026-11-30-tl-2",
+   "lang": "Tagalog",
+   "word": "pagpapanggap",
+   "pinyin": "",
+   "pronunciation": "pag-pa-pang-GÁP",
+   "tones": "",
+   "meaning": "impersonation, pretense, posing as someone or something you are not; root: panggap",
+   "example": "Nagpanggap na mahistrado ng Sandiganbayan ang tumawag para lapitan ang testigo.",
+   "examplePinyin": "",
+   "exampleMeaning": "The caller posed as a Sandiganbayan justice to approach the witness.",
+   "note": "May bahid ng panlilinlang — mas mabigat kaysa 'pagkukunwari', na puwedeng inosente o pang-aliw lamang. Sa batas: pagpapanggap bilang opisyal ay krimen. Pandiwa: magpanggap, nagpanggap.",
+   "tiesTo": "Impostor posing as Justice Karl Miranda approached state witness in Romualdez plunder case"
+  },
+  {
+   "id": "2026-11-30-zh-1",
+   "lang": "Mandarin",
+   "word": "处于",
+   "pinyin": "chǔyú",
+   "pronunciation": "choo-yü",
+   "tones": "3 · 2",
+   "meaning": "to be in (a state, phase or position) — stresses a condition or stage, not a physical place",
+   "example": "制造业PMI连续两个月处于收缩区间。",
+   "examplePinyin": "Zhìzàoyè PMI liánxù liǎng gè yuè chǔyú shōusuō qūjiān.",
+   "exampleMeaning": "The manufacturing PMI has been in contraction territory for two months running.",
+   "note": "书面语 — finance-desk staple. vs 在: 在 is generic/spoken location; 处于 marks a state or phase. Collocations: 处于+低位 / 收缩区间 / …阶段 / 劣势 / 困境.",
+   "tiesTo": "China's November official manufacturing PMI 49.4, second month below 50"
+  },
+  {
+   "id": "2026-11-30-zh-2",
+   "lang": "Mandarin",
+   "word": "虽说",
+   "pinyin": "suīshuō",
+   "pronunciation": "sway-shwaw",
+   "tones": "1 · 1",
+   "meaning": "although it's true that…; granted… (concessive connective, pairs with 但/可是/还是)",
+   "example": "虽说生产指数回到了50以上，但出厂价格还在下跌。",
+   "examplePinyin": "Suīshuō shēngchǎn zhǐshù huídào le 50 yǐshàng, dàn chūchǎng jiàgé hái zài xiàdiē.",
+   "exampleMeaning": "Granted, the output index is back above 50, but factory-gate prices are still falling.",
+   "note": "口语-leaning, softer than 虽然 — it concedes a point already on the table before pushing back. vs 尽管 (more formal, stronger contrast). Pattern: 虽说A，但/可是B.",
+   "tiesTo": "China PMI: output up, prices down"
+  }
+ ]
+}

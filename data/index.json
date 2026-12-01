@@ -2,6 +2,16 @@
   "title": "The Morning Commute",
   "episodes": [
     {
+      "date": "2026-12-01",
+      "title": "Tuesday, December 1, 2026",
+      "day": "Tuesday",
+      "durationSec": 1684,
+      "hasAudio": true,
+      "vocabCount": 4,
+      "segmentCount": 14,
+      "hasMarkets": true
+    },
+    {
       "date": "2026-11-30",
       "title": "Monday, November 30, 2026",
       "day": "Monday",
@@ -106,7 +116,7 @@
       "title": "Monday, November 16, 2026",
       "day": "Monday",
       "durationSec": 1585,
-      "hasAudio": true,
+      "hasAudio": false,
       "vocabCount": 4,
       "segmentCount": 12,
       "hasMarkets": true

@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-01",
+ "cards": [
+  {
+   "id": "2026-12-01-tl-1",
+   "lang": "Tagalog",
+   "word": "matamlay",
+   "pinyin": "",
+   "pronunciation": "ma-tam-LÁY",
+   "tones": "",
+   "meaning": "sluggish, listless, lacking vigor — of a person, a market, sales or an economy",
+   "example": "Matamlay ang mga pabrika sa Pilipinas noong Nobyembre.",
+   "examplePinyin": "",
+   "exampleMeaning": "Philippine factories were sluggish in November.",
+   "note": "Mas malawak kaysa 'matumal' (tiyak sa benta) — buong ekonomiya, sektor o araw ay puwedeng matamlay. Medyo pampanitikan, bagay sa pahayagan. Kabaligtaran: masigla. Ugat: tamlay.",
+   "tiesTo": "PH manufacturing PMI falls to 48.4, a 7-month low; peso weakens to 63.79"
+  },
+  {
+   "id": "2026-12-01-tl-2",
+   "lang": "Tagalog",
+   "word": "sapilitan",
+   "pinyin": "",
+   "pronunciation": "sa-pi-LÍ-tan",
+   "tones": "",
+   "meaning": "forced, compulsory, done against one's will; root: pilit",
+   "example": "Isinailalim sila sa sapilitang pagsasanay militar sa Russia.",
+   "examplePinyin": "",
+   "exampleMeaning": "They were put through forced military training in Russia.",
+   "note": "Pormal, pambalita at pambatas; may bigat ng pamimilit o pananakot (sapilitang paggawa, sapilitang paglikas). Iba sa 'obligado', na tungkulin o tuntunin — sa sapilitan, may taong pumipilit at walang tunay na pagpili.",
+   "tiesTo": "Filipinos recruited under false job offers into Russian military training located"
+  },
+  {
+   "id": "2026-12-01-zh-1",
+   "lang": "Mandarin",
+   "word": "自…以来",
+   "pinyin": "zì…yǐlái",
+   "pronunciation": "dzuh … ee-lie",
+   "tones": "4 · 3 · 2",
+   "meaning": "since (a point in time) — covers everything from that point up to now",
+   "example": "中国民营制造业的扩张速度创自8月以来最慢。",
+   "examplePinyin": "Zhōngguó mínyíng zhìzàoyè de kuòzhāng sùdù chuàng zì 8 yuè yǐlái zuì màn.",
+   "exampleMeaning": "Private-sector manufacturing in China expanded at its slowest pace since August.",
+   "note": "书面语 — headline staple for records and lows (创自…以来新低/最慢). Spoken: 从…到现在 / 从…开始. vs 至今 (up to now, no stated start): 自…以来 always names the starting point.",
+   "tiesTo": "RatingDog November PMI 51.6, softest since August"
+  },
+  {
+   "id": "2026-12-01-zh-2",
+   "lang": "Mandarin",
+   "word": "激烈",
+   "pinyin": "jīliè",
+   "pronunciation": "jee-lyeh",
+   "tones": "1 · 4",
+   "meaning": "intense, fierce, heated — of competition, debate or conflict",
+   "example": "由于竞争激烈，很多工厂只好降价。",
+   "examplePinyin": "Yóuyú jìngzhēng jīliè, hěn duō gōngchǎng zhǐhǎo jiàngjià.",
+   "exampleMeaning": "Because competition is fierce, many factories have had no choice but to cut prices.",
+   "note": "Neutral register (speech and print). Collocations: 竞争激烈, 激烈的讨论, 激烈的价格战. vs 剧烈 (physical/market violence: 剧烈波动, 剧烈疼痛) — competition is 激烈, price swings are 剧烈.",
+   "tiesTo": "Chinese factories cut selling prices a second month amid intense competition"
+  }
+ ]
+}

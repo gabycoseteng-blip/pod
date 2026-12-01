@@ -1,0 +1,26 @@
+{ "date": "2026-12-01", "asOf": "Monday, November 30 close",
+  "groups": [
+    {"name": "US Indices", "rows": [
+      {"label": "S&P 500", "value": "7,344.73", "change": "+0.65%", "dir": "up"},
+      {"label": "Nasdaq Composite", "value": "24,479.21", "change": "+1.45%", "dir": "up"},
+      {"label": "Dow Jones", "value": "50,823.73", "change": "+0.10%", "dir": "up"},
+      {"label": "Russell 2000", "value": "~2,751", "change": "~0.0%", "dir": "flat"} ]},
+    {"name": "Global Indices", "rows": [
+      {"label": "FTSE 100", "value": "10,695.16", "change": "-0.03%", "dir": "flat"},
+      {"label": "DAX", "value": "25,373.68", "change": "-0.27%", "dir": "down"},
+      {"label": "Nikkei 225 (Mon)", "value": "60,070.75", "change": "+2.3%", "dir": "up"},
+      {"label": "Hang Seng (Mon)", "value": "~22,900", "change": "~+0.9%", "dir": "up"},
+      {"label": "Shanghai Composite (Mon)", "value": "3,674.49", "change": "+1.89%", "dir": "up"},
+      {"label": "PSEi (Fri; Mon holiday)", "value": "5,611.97", "change": "+2.22%", "dir": "up"} ]},
+    {"name": "Rates", "rows": [
+      {"label": "UST 10Y", "value": "4.95%", "change": "~+1 bp", "dir": "flat"} ]},
+    {"name": "Commodities", "rows": [
+      {"label": "WTI (Jan)", "value": "82.40", "change": "-0.8%", "dir": "down"},
+      {"label": "Brent (Feb, ~)", "value": "~92.3", "change": "~flat", "dir": "flat"},
+      {"label": "Gold (spot, ~)", "value": "~3,632", "change": "-0.1%", "dir": "flat"} ]},
+    {"name": "FX", "rows": [
+      {"label": "USD/PHP (Tue)", "value": "63.79", "change": "+0.06", "dir": "up"},
+      {"label": "USD/JPY", "value": "~159.5", "change": "", "dir": "flat"},
+      {"label": "EUR/USD", "value": "~1.092", "change": "", "dir": "flat"},
+      {"label": "USD/CNY (onshore)", "value": "6.6523", "change": "fix 6.7080", "dir": "flat"} ]} ],
+  "note": "FMP unavailable — levels from exchange/wire wraps; ~ marks a single or conflicting quote. November: S&P and Nasdaq worst November since 2008." }

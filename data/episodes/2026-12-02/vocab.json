@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-02",
+ "cards": [
+  {
+   "id": "2026-12-02-tl-1",
+   "lang": "Tagalog",
+   "word": "pagtataya",
+   "pinyin": "",
+   "pronunciation": "pag-ta-ta-YÂ",
+   "tones": "",
+   "meaning": "forecast, estimate, assessment based on data; root: taya",
+   "example": "Ibinaba ng World Bank ang pagtataya nito sa paglago ng ekonomiya ng Pilipinas.",
+   "examplePinyin": "",
+   "exampleMeaning": "The World Bank cut its forecast for Philippine economic growth.",
+   "note": "Pormal, pang-ulat at pambalita (pagtataya ng PAGASA, ng mga ekonomista). Iba sa 'tumaya' na pumusta sa sugal — iisang ugat, pero ang pagtataya ay may bigat ng pag-aaral. Malapit sa 'pagtantiya', na mas pang-araw-araw.",
+   "tiesTo": "World Bank cuts PH 2026 growth forecast to 2.5%"
+  },
+  {
+   "id": "2026-12-02-tl-2",
+   "lang": "Tagalog",
+   "word": "patotoo",
+   "pinyin": "",
+   "pronunciation": "pa-to-to-Ó",
+   "tones": "",
+   "meaning": "testimony, attestation — a statement affirming something is true; root: totoo",
+   "example": "Ayon sa patotoo ng saksi, pasyente lamang niya ang Bise Presidente.",
+   "examplePinyin": "",
+   "exampleMeaning": "According to the witness's testimony, the Vice President was only her patient.",
+   "note": "Mas katutubo kaysa 'testimonya'; ginagamit sa hukuman at sa simbahan (pagbibigay ng patotoo tungkol sa buhay). Pandiwa: magpatotoo / nagpatotoo. Ang patotoo ay salita pa lamang hangga't walang ebidensiya.",
+   "tiesTo": "Sara Duterte impeachment trial day 47 — Cale88 co-owner testifies"
+  },
+  {
+   "id": "2026-12-02-zh-1",
+   "lang": "Mandarin",
+   "word": "管制",
+   "pinyin": "guǎnzhì",
+   "pronunciation": "gwahn-jr",
+   "tones": "3 · 4",
+   "meaning": "(official) control, regulation — the state restricting or licensing something",
+   "example": "中国宣布对部分机器人实行出口管制。",
+   "examplePinyin": "Zhōngguó xuānbù duì bùfen jīqìrén shíxíng chūkǒu guǎnzhì.",
+   "exampleMeaning": "China announced export controls on some robots.",
+   "note": "书面/官方语体. Collocations: 出口管制, 交通管制, 实施管制, 管制措施. Contrast 控制 (general control: 控制成本, 控制情绪) — 管制 implies a government authority and a rule.",
+   "tiesTo": "China requires export licences for high-speed legged robots from Dec 29"
+  },
+  {
+   "id": "2026-12-02-zh-2",
+   "lang": "Mandarin",
+   "word": "无非",
+   "pinyin": "wúfēi",
+   "pronunciation": "woo-fay",
+   "tones": "2 · 1",
+   "meaning": "nothing but, merely, only (deflating, slightly dismissive)",
+   "example": "这次上涨无非是对刺激政策的猜测而已。",
+   "examplePinyin": "Zhè cì shàngzhǎng wúfēi shì duì cìjī zhèngcè de cāicè éryǐ.",
+   "exampleMeaning": "This rally is nothing but speculation about stimulus, that's all.",
+   "note": "略书面; usually 无非是…(而已). Carries a judgment — the speaker has seen through the hype. Contrast neutral, conversational 只是.",
+   "tiesTo": "Chinese developer stocks surge on stimulus rumours with no clear catalyst"
+  }
+ ]
+}

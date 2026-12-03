@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-03",
+ "cards": [
+  {
+   "id": "2026-12-03-tl-1",
+   "lang": "Tagalog",
+   "word": "lumobo",
+   "pinyin": "",
+   "pronunciation": "lu-MÓ-bo",
+   "tones": "",
+   "meaning": "to balloon, swell rapidly beyond expectation; root: lobo (balloon)",
+   "example": "Lumobo ang utang ng gobyerno sa halos 20 trilyong piso.",
+   "examplePinyin": "",
+   "exampleMeaning": "Government debt ballooned to almost 20 trillion pesos.",
+   "note": "Masigla at pang-ulo ng balita; may kasamang pag-aalala o gulat, di tulad ng neutral na 'lumaki'. Karaniwang kasama: lumobo ang gastos/utang/presyo. Anyong may gumagawa: pinalobo (may sinisisi).",
+   "tiesTo": "PH national debt hits record P19.95T, above the 2026 program"
+  },
+  {
+   "id": "2026-12-03-tl-2",
+   "lang": "Tagalog",
+   "word": "pagpapatibay",
+   "pinyin": "",
+   "pronunciation": "pag-pa-pa-ti-BÁY",
+   "tones": "",
+   "meaning": "ratification, formal approval; also strengthening; root: tibay (durability)",
+   "example": "Target ng Senado ang pagpapatibay ng pambansang badyet sa ika-17 ng Disyembre.",
+   "examplePinyin": "",
+   "exampleMeaning": "The Senate targets ratification of the national budget on December 17.",
+   "note": "Pormal at pambatas (Senado, resolusyon, kasunduan); pandiwa: pinagtibay. Sa karaniwang usapan: 'inaprubahan'. Dalawang kahulugan: ang pinagtibay na batas ay dapat ding matibay.",
+   "tiesTo": "Senate skips urgent certification; 2027 budget ratification target Dec 17"
+  },
+  {
+   "id": "2026-12-03-zh-1",
+   "lang": "Mandarin",
+   "word": "从…来看",
+   "pinyin": "cóng…lái kàn",
+   "pronunciation": "tsong…lie kahn",
+   "tones": "2 · 2 · 4",
+   "meaning": "judging from…, viewed from… (names the evidence behind a conclusion)",
+   "example": "从产出来看，中国服务业还在扩张；但从就业来看，企业已经开始裁员。",
+   "examplePinyin": "Cóng chǎnchū lái kàn, Zhōngguó fúwùyè hái zài kuòzhāng; dàn cóng jiùyè lái kàn, qǐyè yǐjīng kāishǐ cáiyuán.",
+   "exampleMeaning": "Judging from output, China's services sector is still expanding; but judging from employment, companies have already started cutting staff.",
+   "note": "偏书面/分析语体. Collocations: 从数据来看, 从长期来看, 从目前情况来看. Contrast 看来 (impersonal 'it seems', no stated basis) — 从…来看 shows its evidence. Stack two frames for a contrast.",
+   "tiesTo": "RatingDog services PMI 51.4 but employment contracts"
+  },
+  {
+   "id": "2026-12-03-zh-2",
+   "lang": "Mandarin",
+   "word": "扩张",
+   "pinyin": "kuòzhāng",
+   "pronunciation": "kwor-jahng",
+   "tones": "4 · 1",
+   "meaning": "expansion, to expand (economic/business; state of growing outward)",
+   "example": "服务业连续多个月扩张。",
+   "examplePinyin": "Fúwùyè liánxù duō gè yuè kuòzhāng.",
+   "exampleMeaning": "The services sector has expanded for many consecutive months.",
+   "note": "书面语; PMI language: 处于扩张区间. Contrast 扩大 (transitive, enlarge something specific: 扩大内需, 扩大规模). 扩张 can imply overreach: 盲目扩张 (reckless expansion).",
+   "tiesTo": "China services PMI in expansion while hiring contracts"
+  }
+ ]
+}

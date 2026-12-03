@@ -1,0 +1,749 @@
+{
+  "date": "2026-12-03",
+  "title": "Thursday, December 3, 2026",
+  "day": "Thursday",
+  "audio": "https://pub-d6fd5a517bd2450893d1f6eef792a2b4.r2.dev/2026-12-03.mp3",
+  "durationSec": 1906,
+  "segments": [
+    {
+      "raw": "COLD OPEN",
+      "label": "Cold Open",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Good morning, this is The Morning Commute. Thursday, December 3. I'm Sam.",
+          "startSec": 0.0,
+          "endSec": 4.15
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And I'm Alex. We go straight back to the Strait of Hormuz, where Iran's tanker count keeps rising and the list of people who can confirm it does not.",
+          "startSec": 4.15,
+          "endSec": 12.63
+        }
+      ],
+      "startSec": 0.0
+    },
+    {
+      "raw": "SEGMENT ONE — HEADLINES",
+      "label": "Headlines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Iran now says 4 more tankers it calls non-compliant caught fire after hitting mines over 24 hours on Wednesday, and the Revolutionary Guard claimed another tanker exploded this morning. A US official told ABC the claims are false, and the UK's maritime trade operations centre, which logs incidents in the region, has not recorded any of them.",
+          "startSec": 12.63,
+          "endSec": 32.14
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The new element is Washington's tone. President Trump said the US is not looking for a deal with Iran in any way, shape, or form, and Central Command says it has now escorted more than 4,000 ships through the strait. So yesterday's picture of 2 militaries describing 2 different straits has hardened. Tehran is betting that every unverified mine adds a few dollars to the war-risk premium; Washington is betting that a convoy count beats a press release. Brent added only about half a percent on Wednesday, which tells you the market is starting to discount Guard announcements that nobody else can confirm.",
+          "startSec": 32.14,
+          "endSec": 66.66
+        },
+        {
+          "speaker": "SAM",
+          "text": "To Washington, where the Supreme Court heard 2 consolidated challenges on Wednesday to state bans on AR-15-style rifles, one from Connecticut and one from Cook County, Illinois. Roughly 10 states plus the District of Columbia have similar bans on the books.",
+          "startSec": 66.66,
+          "endSec": 81.28
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Justices Thomas and Alito were openly hostile to the bans, the 3 liberal justices were skeptical of the challengers, and the case looks like it turns on Roberts, Barrett and Kavanaugh. The Chief Justice said one line of the states' argument doesn't seem to make much sense, which is why some court watchers think a majority will strike the bans down, though others read the bench as genuinely divided. A ruling is due by the end of June, and if the bans fall it reopens the question of what kind of weapon a state can regulate at all after the Bruen decision.",
+          "startSec": 81.28,
+          "endSec": 113.08
+        },
+        {
+          "speaker": "SAM",
+          "text": "And in Beijing, Kim Jong Un met Xi Jinping at the Great Hall of the People on Tuesday and Wednesday. North Korean state media quote Kim calling relations with China his country's first strategic task. According to the AP, Xi offered deeper trade and infrastructure cooperation and said nothing about nuclear weapons. It's their 2nd meeting in 6 months, and it comes weeks after Xi hosted Trump and Putin in Shenzhen.",
+          "startSec": 113.08,
+          "endSec": 136.74
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The silence is the story. Beijing's formal line for 20 years has been denuclearisation of the peninsula, and declining to repeat it in front of Kim is a signal in itself. The Economist this week argues Kim is in no hurry to meet Trump again; what he wants is Chinese acceptance of North Korea as a nuclear state. Xi gets a reliable buffer and leverage over Washington. Seoul and Tokyo get a neighbour whose arsenal is quietly being normalised.",
+          "startSec": 136.74,
+          "endSec": 161.94
+        }
+      ],
+      "startSec": 12.6
+    },
+    {
+      "raw": "SEGMENT ONE — U.S. BUSINESS",
+      "label": "U.S. Business",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Salesforce beat and still got punished. Fiscal third-quarter adjusted earnings were $4.14 a share against about $3.45 expected, on revenue of $11.63 billion. But fourth-quarter earnings guidance of $3.39 to $3.41 a share came in under the roughly $3.55 the Street wanted, and the full-year revenue range only moved up by about $75 million at the midpoint. The stock fell 10 to 11% after hours.",
+          "startSec": 161.94,
+          "endSec": 184.29
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And it was already down about 27% this year before the print. That's the software problem in one quarter: margins are excellent, but the market now wants evidence that AI agents grow the top line rather than shrink seat counts, and a $75 million bump on a revenue base north of $45 billion isn't that evidence. RBC cut its target to $200 and Piper Sandler to $230. A strong quarter can't carry a company whose growth story looks softer the closer you look.",
+          "startSec": 184.29,
+          "endSec": 210.23
+        },
+        {
+          "speaker": "SAM",
+          "text": "Then the labour market. ADP says private employers added 76,000 jobs in November, just under the roughly 80,000 expected, and October was revised down to 67,000 from 86,000. Friday's official payrolls consensus sits around 90,000, with unemployment at 4.1%, and the market is still priced for a Fed hike at the December 8 to 9 meeting.",
+          "startSec": 210.23,
+          "endSec": 229.28
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Hold that combination. Hiring is barely positive, yet the Fed is expected to tighten, because inflation is coming from energy and Hormuz rather than from a hot labour market. We'll come back to what that means for the tape.",
+          "startSec": 229.28,
+          "endSec": 241.97
+        }
+      ],
+      "startSec": 161.9
+    },
+    {
+      "raw": "SEGMENT ONE — INTERNATIONAL BUSINESS & POLITICS",
+      "label": "International Business & Politics",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Italy. The competition authority on Wednesday cleared Intesa Sanpaolo's takeover of Monte dei Paschi di Siena, with conditions. Intesa has to sell 635 branches to Unipol, it can put forward no more than 3 candidates for the Generali board, and a monitoring trustee will police compliance. Reports put the deal value somewhere between 31 and 35 billion euros.",
+          "startSec": 241.97,
+          "endSec": 262.33
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The Generali clause is the real price. Monte dei Paschi brought a stake in Italy's biggest insurer, and Rome doesn't want one banking group running both. It's also happening while Brussels has an infringement case open against Italy over how it uses golden-power rules to steer bank deals. So the biggest consolidation in Italian banking in a decade is being shaped as much by politics as by antitrust.",
+          "startSec": 262.33,
+          "endSec": 285.19
+        },
+        {
+          "speaker": "SAM",
+          "text": "And a quiet record in China's currency. The yuan slipped a touch against the dollar on Wednesday, to around 6.664, but Reuters calculates the CFETS basket index, which measures the yuan against China's trading partners, rose to 105.53, its highest since April 2022. That's happening with the dollar index near a 21-month high.",
+          "startSec": 285.19,
+          "endSec": 303.74
+        }
+      ],
+      "startSec": 242.0
+    },
+    {
+      "raw": "SEGMENT TWO — MARKET OVERVIEW",
+      "label": "Market Overview",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "The number worth reading aloud came from London: the FTSE 100 closed at a record, 10,924.10, up 1.29%, on miners, oil majors and defensives. The rest of Wednesday was a split screen. The Dow rose for a 7th straight session while the Nasdaq slipped and the S&P finished flat. The full levels are on the Markets tab.",
+          "startSec": 303.74,
+          "endSec": 321.6
+        },
+        {
+          "speaker": "SAM",
+          "text": "The split came from Nvidia. Lawmakers called Jensen Huang's testimony evasive, chips sold off, and money rotated into the Dow and defensives. Huang is back today, testifying in public to the Senate Banking Committee.",
+          "startSec": 321.6,
+          "endSec": 333.88
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Under the split, the 10-year Treasury closed above 5% for a 2nd day, at about 5.07%. For a market whose leadership is long-duration growth, that matters more than any index level. This week we've had a strong ISM, a 2-and-a-half-year high in job openings, a soft ADP number, and oil above 85, and the bond market keeps choosing the inflation reading. That's why the Dow is outperforming. Banks, energy and defensives are where you hide when the discount rate is the enemy.",
+          "startSec": 333.88,
+          "endSec": 360.73
+        },
+        {
+          "speaker": "SAM",
+          "text": "Silver jumped more than 3% and gold rose after the ADP miss. The FTSE's record is mostly an oil-and-mining story; London is effectively a Hormuz hedge right now.",
+          "startSec": 360.73,
+          "endSec": 368.76
+        },
+        {
+          "speaker": "ALEX",
+          "text": "My view: this is a market that has stopped paying for headline strength and started looking at the inside of the shell. Salesforce beat and fell. Nvidia's testimony moved the sector more than its earnings did. Today we get ISM services, expected around 54.5, and jobless claims; tomorrow payrolls. If services and payrolls both come in firm, a December hike is locked in, and the 10-year makes another run at its high.",
+          "startSec": 368.76,
+          "endSec": 389.62
+        }
+      ],
+      "startSec": 303.7
+    },
+    {
+      "raw": "SEGMENT THREE — DEEP DIVE",
+      "label": "Deep Dive",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "For the Deep Dive, a break from markets. This week's Economist flagged a piece of science that turns on a question you've probably never asked. Why is an eggshell strong enough that a hen can sit on it, yet weak enough that a chick can break out of it from the inside?",
+          "startSec": 389.62,
+          "endSec": 402.99
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The answer arrived on Wednesday in Nature, in a paper titled \"The strong but breakable biomechanical design of the avian eggshell.\" The work was led by Ling Li, a materials scientist at the University of Pennsylvania, and Mary Caswell Stoddard, an evolutionary biologist at Princeton. The intuitive explanation is the arch: a dome resists pressure from outside and yields to pressure from inside. They found the arch is only part of it. The real trick is at the inner surface of the shell.",
+          "startSec": 402.99,
+          "endSec": 427.39
+        },
+        {
+          "speaker": "SAM",
+          "text": "Walk me through the anatomy.",
+          "startSec": 427.39,
+          "endSec": 428.79
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The outer shell is hard calcite. On its inner face are thousands of tiny calcite cones, called mammillary cones, and those cones anchor into a soft fibrous membrane underneath. The key finding is that the bond between the cones and the membrane is loose, deliberately imperfect. When you press on the egg from outside, the inner surface is put in tension and stress concentrates at those cones. The membrane can partly detach from them and spread the load, so even when the shell cracks, the egg doesn't fail catastrophically. The crack doesn't get a clean path into the soft layer.",
+          "startSec": 428.79,
+          "endSec": 457.83
+        },
+        {
+          "speaker": "SAM",
+          "text": "And they tested that by building eggs that were supposedly better?",
+          "startSec": 457.83,
+          "endSec": 461.12
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Exactly. They made artificial eggs in which the membrane was strongly bonded to the shell, with no cones. The intuitive engineer's choice, glue everything tight. Those concentrated stress right at the crack, and even a tough membrane tore almost immediately. Li's line is that a perfectly bonded interface between the hard shell and the soft membrane would not necessarily be better. Stoddard calls the membrane the unsung hero of the biomechanical story of eggshells.",
+          "startSec": 461.12,
+          "endSec": 484.47
+        },
+        {
+          "speaker": "SAM",
+          "text": "Now flip it. The chick pushes from inside.",
+          "startSec": 484.47,
+          "endSec": 486.57
+        },
+        {
+          "speaker": "ALEX",
+          "text": "From inside, the geometry works against the shell. Cracks run easily through the gaps between the cones, and once the chick's egg tooth nicks the membrane, a tear propagates with very little resistance. There's a second, lovely detail. Those same cones are the embryo's calcium supply. As it builds its skeleton it mines calcium from the cones, so the shell is literally thinning from the inside as hatching approaches. The thing that has to be broken is being prepared for breaking by the animal that has to break it.",
+          "startSec": 486.57,
+          "endSec": 512.41
+        },
+        {
+          "speaker": "SAM",
+          "text": "How general is this? Hens are one species.",
+          "startSec": 512.41,
+          "endSec": 514.51
+        },
+        {
+          "speaker": "ALEX",
+          "text": "They surveyed more than 60 bird species, and in most of them the cone layer makes up roughly a third of the shell's thickness. That kind of consistency across species suggests evolution converged on the same answer again and again, rather than this being a chicken quirk.",
+          "startSec": 514.51,
+          "endSec": 528.03
+        },
+        {
+          "speaker": "SAM",
+          "text": "What's contested?",
+          "startSec": 528.03,
+          "endSec": 528.88
+        },
+        {
+          "speaker": "ALEX",
+          "text": "2 things. First, the size of the asymmetry. Secondary write-ups have floated very different figures for how much more force it takes to break an egg from outside than from inside, and they don't agree, so the honest summary is that the direction is clear and the magnitude varies by species and test. Second, novelty. Engineers and earlier papers have long suspected the shell was built to fail one way, so some will call this a confirmation rather than a revelation. What's new is the mechanism, the loose interface, demonstrated with controls.",
+          "startSec": 528.88,
+          "endSec": 556.07
+        },
+        {
+          "speaker": "SAM",
+          "text": "And why does a markets show care?",
+          "startSec": 556.07,
+          "endSec": 557.72
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Because it inverts an engineering instinct that runs through finance too: that the strongest system is the most tightly coupled one. The eggshell says the opposite. Loose coupling at the right interface lets damage stay local instead of propagating. That's the whole argument for firewalls between banks and insurers, which is literally what Italy's regulator just imposed on Intesa and Generali, and for ring-fencing in grids and supply chains. The applied payoff the authors point to is materials built to fail in a chosen direction: protective gear and impact panels that absorb a hit from outside, packaging that opens easily from one side.",
+          "startSec": 557.72,
+          "endSec": 589.85
+        },
+        {
+          "speaker": "SAM",
+          "text": "There's also the uncomfortable mirror. Plenty of things today look strong from outside, a record index, an earnings beat, a headline growth rate, and are weaker than they look from inside.",
+          "startSec": 589.85,
+          "endSec": 599.23
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Which is the right lens for the rest of the show. Strength depends on which side you're pushing from.",
+          "startSec": 599.23,
+          "endSec": 604.27
+        }
+      ],
+      "startSec": 389.6
+    },
+    {
+      "raw": "SEGMENT FOUR — ENERGY / DATA CENTERS / UTILITIES",
+      "label": "Energy / Data Centers / Utilities",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "The cleanest new data point in power this week comes from the Permian. Vistra announced on Wednesday it will build and operate a 486 megawatt off-grid gas-plus-storage plant at Bryant Ranch near Midland, Texas, serving an unnamed frontier AI lab under a 15-year power purchase agreement. Phase 1 capex is about $2.3 billion.",
+          "startSec": 604.27,
+          "endSec": 620.43
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the land comes from an oil company.",
+          "startSec": 620.43,
+          "endSec": 622.38
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Diamondback Energy contributes about 2,000 acres of the roughly 30,000-acre ranch, plus gas supply and recycled produced water. The data-center capital comes from Helix, the venture backed by KKR, the Kuwait Investment Authority and Nvidia. There's an option for a grid connection of up to 800 megawatts as early as 2029, but only after ERCOT's Batch Zero interconnection study is done, and Batch Zero is still paused. So read the structure carefully: the off-grid plant is the base case, and the grid is a call option on Texas regulatory politics.",
+          "startSec": 622.38,
+          "endSec": 649.72
+        },
+        {
+          "speaker": "SAM",
+          "text": "Which turns Diamondback into something like a utility.",
+          "startSec": 649.72,
+          "endSec": 652.42
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the second-order read. A Permian producer with stranded associated gas, land and water now sells all 3 as a power product, at a wellhead netback that beats Waha hub pricing on the days Waha goes negative. Expect other E&Ps with acreage near fiber to copy it. The risk sits with the lab: 15 years of take-or-pay on a single-site gas plant with no grid backstop until at least 2029, so the storage and redundancy spec is doing serious work.",
+          "startSec": 652.42,
+          "endSec": 674.62
+        },
+        {
+          "speaker": "SAM",
+          "text": "Next, Arizona, where a single county vote now carries the weight of a state's power plan.",
+          "startSec": 674.62,
+          "endSec": 679.65
+        },
+        {
+          "speaker": "ALEX",
+          "text": "SpaceX, through an affiliate called Tombstone Resources, wants a special-use permit in Cochise County for a campus reported as Colossus 3: about 747 acres, up to 9 buildings, and a load that could reach 6 gigawatts. The pledge is $50 billion of investment, including $3.6 billion of grid upgrades and 24 gigawatt-hours of batteries, and a promise of no industrial water for cooling. The county votes on December 9.",
+          "startSec": 679.65,
+          "endSec": 703.05
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the state is pushing back.",
+          "startSec": 703.05,
+          "endSec": 704.75
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Attorney General Kris Mayes has asked the county to delay, arguing 6 gigawatts is close to 20% of Arizona's generating capacity, and residents have filed a petition with about 2,400 signatures to deny it. The structural point is that a county land-use permit, a process designed for warehouses, is now the gate for a load the size of a state's peak. The thing to watch after the 9th is supply: does this go to APS or TEP, which have to file it in integrated resource plans, or does it go behind the meter, which puts it outside the Arizona Corporation Commission's view entirely?",
+          "startSec": 704.75,
+          "endSec": 737.48
+        },
+        {
+          "speaker": "SAM",
+          "text": "Now the financing plumbing. DealFlow carried an op-ed this week from Jason Kaminsky of kWh Analytics arguing tax-credit insurance is getting scarce right as the year-end transfer rush peaks.",
+          "startSec": 737.48,
+          "endSec": 748.22
+        },
+        {
+          "speaker": "ALEX",
+          "text": "His numbers: about 30 carriers write the cover, but 6 or fewer will take the lead position, and tax-credit policies are now 60 to 75% of all tax insurance, mostly written by generalists through managing general agents. Some carriers pulled back after losses on M&A deal insurance. A Norton Rose Fulbright presentation in October said QBE North America had stopped writing new business, and that about 55% of 2026 credit transfers carry insurance. That makes insurance a hidden capacity constraint: a buyer who won't close without a policy either takes a bigger discount on the credit or slips into next year.",
+          "startSec": 748.22,
+          "endSec": 782.58
+        },
+        {
+          "speaker": "SAM",
+          "text": "Not everyone agrees capacity is tight, though.",
+          "startSec": 782.58,
+          "endSec": 785.18
+        },
+        {
+          "speaker": "ALEX",
+          "text": "No. Gallagher's data and a pv-tech piece say capacity is ample and pricing favours buyers. The likely reconciliation is that capacity is fine for vanilla investment tax credits on solar from repeat sponsors, and tight for anything with prevailing-wage, domestic-content or bonus-adder risk, which is precisely where the 2026 pipeline has shifted. Watch closing dates on December deals; slippage is the tell.",
+          "startSec": 785.18,
+          "endSec": 808.19
+        },
+        {
+          "speaker": "SAM",
+          "text": "And a counterpoint to yesterday's 5% 10-year worry.",
+          "startSec": 808.19,
+          "endSec": 811.07
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Greenvolt Power closed $190 million of construction-to-term debt from MUFG and ING Capital for a 100 megawatt AC solar project with a 50 megawatt, 200 megawatt-hour battery outside Alamogordo, New Mexico, contracted long-term to Tri-State, the generation and transmission co-op. Japanese and European banks are still lending into a contracted co-op offtake at a 5% Treasury. Merchant and hybrid deals suffer at these rates. Contracted ones still clear.",
+          "startSec": 811.07,
+          "endSec": 836.62
+        },
+        {
+          "speaker": "SAM",
+          "text": "2 quick ones from CTVC's newsletter.",
+          "startSec": 836.62,
+          "endSec": 838.66
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Taiwan voted by about 62% to end its nuclear-free homeland policy, and this time turnout cleared the threshold that sank the August 2025 referendum, which matters enormously for TSMC's power supply. And the EU and the UK agreed to link their carbon markets from 2028, with interchangeable allowances and a path to exempting each other from their carbon border levies.",
+          "startSec": 838.66,
+          "endSec": 859.4
+        }
+      ],
+      "startSec": 604.3
+    },
+    {
+      "raw": "SEGMENT FIVE — TAGALOG VOCAB",
+      "label": "Tagalog Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Dalawang salitang Tagalog para sa araw na ito. Ang una: lumobo.",
+          "startSec": 859.4,
+          "endSec": 862.96
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ang lumobo ay galing sa salitang lobo, ang laruang pinapalaki ng hangin. Kapag sinabi nating lumobo ang isang bagay, lumaki ito nang mabilis at higit sa inaasahan, parang lobong hinipan nang hinipan. Halimbawa: Lumobo ang utang ng gobyerno sa halos 20 trilyong piso.",
+          "startSec": 862.96,
+          "endSec": 878.0
+        },
+        {
+          "speaker": "SAM",
+          "text": "Hindi ba pareho lang iyan ng lumaki?",
+          "startSec": 878.0,
+          "endSec": 880.03
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Hindi eksakto. Ang lumaki ay walang kulay, puwedeng mabuti o masama: lumaki ang bata, lumaki ang kita. Ang lumobo ay may kasamang pag-aalala o pagkagulat. Lumobo ang gastos, lumobo ang presyo, lumobo ang bilang ng mga walang trabaho. Madalas itong makita sa mga ulo ng balita dahil buhay na buhay ang larawan. At may pahiwatig pa: ang lobo, kapag sobrang laki, pumuputok.",
+          "startSec": 880.03,
+          "endSec": 901.0
+        },
+        {
+          "speaker": "SAM",
+          "text": "Kaya kapag ginamit mo ang lumobo, may babala ka na sa loob ng salita.",
+          "startSec": 901.0,
+          "endSec": 904.9
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Tama. May anyong pambalarila rin: pinalobo, kapag may gumawa nito. Pinalobo ng mahinang piso ang halaga ng utang na panlabas. Dito, may sinisisi ka na.",
+          "startSec": 904.9,
+          "endSec": 913.44
+        },
+        {
+          "speaker": "SAM",
+          "text": "Ang ikalawa: pagpapatibay.",
+          "startSec": 913.44,
+          "endSec": 914.91
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ang pagpapatibay ay galing sa salitang-ugat na tibay, ibig sabihin ay lakas o katatagan ng isang bagay. Ang pagpapatibay ay ang gawaing gawing matibay. Pero sa wika ng batas at ng Kongreso, ito ang opisyal na pag-apruba, ang huling hakbang bago maging ganap ang isang panukala. Halimbawa: Target ng Senado ang pagpapatibay ng pambansang badyet sa ika-17 ng Disyembre.",
+          "startSec": 914.91,
+          "endSec": 935.65
+        },
+        {
+          "speaker": "SAM",
+          "text": "Pormal ba ito?",
+          "startSec": 935.65,
+          "endSec": 936.44
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Pormal at pambatas. Sa ordinaryong usapan, sasabihin mong inaprubahan na. Pero sa ulat ng Senado, sa mga resolusyon, at sa mga kasunduan, pagpapatibay ang tamang salita, at pinagtibay ang pandiwa. Pinagtibay ng Senado ang kasunduan. May magandang dalawang-kahulugan din dito: ang batas na pinagtibay ay dapat ding matibay, kayang tumayo kapag hinamon.",
+          "startSec": 936.44,
+          "endSec": 956.28
+        },
+        {
+          "speaker": "SAM",
+          "text": "Lumobo at pagpapatibay. Gagamitin natin agad ang dalawa.",
+          "startSec": 956.28,
+          "endSec": 959.45
+        }
+      ],
+      "startSec": 859.4
+    },
+    {
+      "raw": "SEGMENT SIX — PHILIPPINES",
+      "label": "Philippines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Lumobo sa rekord na 19.95 trilyong piso ang utang ng pambansang pamahalaan sa katapusan ng Oktubre, mas mataas nang 1.5% kaysa noong Setyembre. Lampas na ito sa 19.77 trilyong piso na nakaprograma para sa buong 2026, at dalawang buwan pa ang natitira sa taon. Ayon sa Bureau of the Treasury, ang sanhi ay ang bagong pag-utang sa pamamagitan ng government securities at ang paghina ng piso.",
+          "startSec": 959.45,
+          "endSec": 981.44
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The mix is 67% domestic, 33% external, and external loans added a net 529 billion pesos. The more telling number is interest: 842.5 billion pesos paid from January to October, against a primary deficit of 447 billion. The Finance Department says debt remains sustainable, and the 19.77 trillion figure is a planning target, not a legal ceiling. But when interest costs are nearly twice the primary gap, the debt is being driven by its own servicing, and by the exchange rate.",
+          "startSec": 981.44,
+          "endSec": 1008.29
+        },
+        {
+          "speaker": "SAM",
+          "text": "Which brings us to the peso.",
+          "startSec": 1008.29,
+          "endSec": 1009.87
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The peso closed on Thursday at 64.148 to the dollar, down almost 22 centavos from Wednesday and its weakest finish since the record low of 64.17 on October 27. It touched 64.17 intraday. RCBC's economist points to bets on a Fed hike and higher Treasury yields, so the 5% US 10-year we talked about is landing directly on Manila. Every centavo of weakness also adds to the peso value of that external debt, a loop the Treasury can't break on its own.",
+          "startSec": 1009.87,
+          "endSec": 1055.21
+        },
+        {
+          "speaker": "SAM",
+          "text": "Nasa Senado naman ang 2027 na badyet. Hindi pa humihingi ang Senado ng sertipikasyon ng pagkaapurahan mula kay Pangulong Marcos, kaya hindi nito malalaktawan ang tatlong-araw na patakaran. Ang plano: ikatlong pagbasa sa ika-7 ng Disyembre, bicameral conference mula ika-10 hanggang ika-12, at pagpapatibay sa ika-17 para maiwasan ang reenacted na badyet.",
+          "startSec": 1055.21,
+          "endSec": 1090.96
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Finance committee chair JV Ejercito confirmed neither he nor Senate President Gatchalian has asked for the urgent tag. Note the size of the Senate's edit: the finance panel trimmed the House's 7.2 trillion peso version by only 812.8 million pesos, about 0.01%. After a year of flood-control scandal, the upper chamber has chosen speed and continuity over a fight on line items.",
+          "startSec": 1090.96,
+          "endSec": 1129.03
+        },
+        {
+          "speaker": "SAM",
+          "text": "At The Hague, the International Criminal Court's trial of former President Rodrigo Duterte heard its first prosecution witness: the Rappler founder and Nobel laureate Maria Ressa. She testified on how online networks were used to normalise drug-war killings. After she alleged that the Presidential Communications Office had hired online trolls, Malacañang said it would hand over PCO documents to the court if asked.",
+          "startSec": 1129.03,
+          "endSec": 1171.14
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And some relief at the pump: fuel prices were cut for a 4th straight week, gasoline down 2.40 to 3.90 pesos a litre and diesel down 1.60 to 3.10, with Energy Secretary Sharon Garin warning retailers not to shave the cuts. Pump prices are still well above pre-conflict levels. November inflation lands tomorrow; the BSP's range is 7.2 to 8.2%, and a reading near the top keeps a rate hike firmly in play.",
+          "startSec": 1171.14,
+          "endSec": 1211.84
+        }
+      ],
+      "startSec": 959.5
+    },
+    {
+      "raw": "SEGMENT SEVEN — MANDARIN VOCAB",
+      "label": "Mandarin Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Over to Mandarin. 2 words for the China story. The first is a frame rather than a single word: 从…来看.",
+          "startSec": 1211.84,
+          "endSec": 1222.42
+        },
+        {
+          "speaker": "ALEX",
+          "text": "从…来看 means judging from, or viewed from. You put your evidence in the middle: 从数据来看, judging from the data; 从长期来看, from a long-term view. It leans formal, the language of analysts and editorials, and it's the cleanest way to signal that your conclusion rests on something specific.",
+          "startSec": 1222.42,
+          "endSec": 1252.9
+        },
+        {
+          "speaker": "SAM",
+          "text": "How is it different from 看来?",
+          "startSec": 1252.9,
+          "endSec": 1256.05
+        },
+        {
+          "speaker": "ALEX",
+          "text": "看来 is an impersonal it seems, with no stated basis. 看来经济在好转。(It seems the economy is improving.) That's an impression. 从…来看 names its source. 从新订单来看，需求并没有好转。(Judging from new orders, demand hasn't actually improved.) In a finance argument, the second sentence wins, because it shows its work.",
+          "startSec": 1256.05,
+          "endSec": 1289.74
+        },
+        {
+          "speaker": "SAM",
+          "text": "And you can stack it with a contrast.",
+          "startSec": 1289.74,
+          "endSec": 1293.48
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the HSK-4 move. 从产出来看，经济在增长；但从就业来看，情况并不乐观。(Judging from output, the economy is growing; but judging from employment, the situation is not optimistic.) Same frame twice, 2 different pieces of evidence, opposite conclusions. That's the structure of today's China story.",
+          "startSec": 1293.48,
+          "endSec": 1325.19
+        },
+        {
+          "speaker": "SAM",
+          "text": "The second word: 扩张.",
+          "startSec": 1325.19,
+          "endSec": 1327.53
+        },
+        {
+          "speaker": "ALEX",
+          "text": "扩张 means expansion, especially economic or business expansion. It's 书面语, formal, and it's the standard word in PMI reports: 处于扩张区间, in expansion territory, above 50. 服务业连续多个月扩张。(The services sector has expanded for many consecutive months.)",
+          "startSec": 1327.53,
+          "endSec": 1355.16
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the near-synonym is 扩大.",
+          "startSec": 1355.16,
+          "endSec": 1358.21
+        },
+        {
+          "speaker": "ALEX",
+          "text": "扩大 is transitive: you enlarge something specific. 扩大内需 (expand domestic demand), 扩大规模 (scale up). 扩张 usually describes the state of growing outward, and it can carry an edge of aggression or overreach: 盲目扩张 means reckless expansion, the classic diagnosis of a developer that borrowed too much. 有些企业盲目扩张，最后陷入债务危机。(Some companies expanded recklessly and ended up in a debt crisis.)",
+          "startSec": 1358.21,
+          "endSec": 1401.82
+        },
+        {
+          "speaker": "SAM",
+          "text": "从…来看 and 扩张. Let's put them to work.",
+          "startSec": 1401.82,
+          "endSec": 1406.26
+        }
+      ],
+      "startSec": 1211.8
+    },
+    {
+      "raw": "SEGMENT EIGHT — CHINA",
+      "label": "China",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "从产出来看，中国服务业还在扩张；但从就业来看，企业已经开始裁员。(Judging from output, China's services sector is still expanding; but judging from employment, companies have already started cutting staff.)",
+          "startSec": 1406.26,
+          "endSec": 1428.74
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's RatingDog's November services survey, out this morning. The index rose to 51.4 from 50.8, against a consensus of 50.6, and the composite rose to 52.3. But employment contracted, ending 6 months of hiring, new orders grew at their slowest pace in 4 months, and services exports barely grew.",
+          "startSec": 1428.74,
+          "endSec": 1458.63
+        },
+        {
+          "speaker": "SAM",
+          "text": "So the headline is strong and the inside is soft.",
+          "startSec": 1458.63,
+          "endSec": 1463.58
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The 2-speed economy in one survey. Output is held up by firms working through backlog and by the export machine. Exports rose 22.7% in dollar terms from January to October and the trade surplus has passed $1 trillion. But the domestic side, hiring and fresh orders, is where debt-deflation shows up: firms that don't expect prices or demand to rise don't add staff. Standard Chartered expects November consumer inflation to slip to 0.5% from 0.7%, with retail sales growth around 1.8%, which would still be anaemic. Put that next to the yuan's basket index at a 3-and-a-half-year high and you get the tension for Beijing: a stronger currency helps rebalance toward consumers, but it squeezes the exporters who are carrying the growth. Watch the Vanke bondholder vote on December 8 for the debt side of the same story.",
+          "startSec": 1463.58,
+          "endSec": 1546.08
+        }
+      ],
+      "startSec": 1406.3
+    },
+    {
+      "raw": "SEGMENT NINE — ARTS & CULTURE",
+      "label": "Arts & Culture",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Art Basel Miami Beach opened to VIPs this week, and the first sales reports are in. The headline: Gagosian sold Jean-Michel Basquiat's Untitled, from 1981 to 1982, for a price ARTnews reports, from a single source and unconfirmed by the gallery, as north of $20 million.",
+          "startSec": 1546.08,
+          "endSec": 1573.35
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The rest of the report is the more interesting part. ARTnews ran it under the headline familiar art, a slow pace, and a different kind of buyer. The fair is smaller this year, about 272 exhibitors on a reduced floorplan, and blue-chip dealers reported fewer sales than in past editions. Timothy Taylor said it had sold 8 works by the end of the day, including an Alex Katz at $850,000. Trophies still clear; the middle of the market is taking its time. After the worst November for stocks since 2008, that's the rational behaviour, and it's the eggshell again: one $20 million headline over a softer floor.",
+          "startSec": 1573.35,
+          "endSec": 1634.55
+        },
+        {
+          "speaker": "SAM",
+          "text": "To Covent Garden, where the Royal Opera's new Un ballo in maschera has split London's critics.",
+          "startSec": 1634.55,
+          "endSec": 1644.04
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Philipp Stölzl directs and stages Verdi's tragedy of a king murdered at a masked ball as Pop Art farce. The Evening Standard gave it 4 stars and called it dazzling; Bachtrack called it jaundiced and grotesque; Opera Today compared it to the Marx Brothers. Where the critics agree is the pit: Jakub Hrůša's conducting and Katharina Konradi's Oscar, the page, are praised across the board, with Charles Castronovo and Malin Byström leading the cast. It runs until December 18. The fault line is the old director's-theatre argument: one critic's verdict was that the orchestra is supplying the drama the stage withholds, which in Verdi is either the best compliment or the worst indictment.",
+          "startSec": 1644.04,
+          "endSec": 1684.61
+        },
+        {
+          "speaker": "SAM",
+          "text": "And in books, Luke Kennard's Black Bag has won the Bollinger Everyman Wodehouse Prize for comic fiction.",
+          "startSec": 1684.61,
+          "endSec": 1690.75
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Kennard teaches creative writing at the University of Birmingham, and Black Bag also featured on this year's Booker list, which is rare: comic novels almost never travel in both directions. It beat a shortlist including Mona Awad's We Love You, Bunny. The prize also launched a debut category, won by Avigayl Sharp for Offseason. The quiet argument here is that funny novels are serious novels, and that a prize built on Wodehouse wants to find the next writer, not just reward the established one.",
+          "startSec": 1690.75,
+          "endSec": 1720.16
+        }
+      ],
+      "startSec": 1546.1
+    },
+    {
+      "raw": "SEGMENT TEN — OP-EDS & COMMENTARY",
+      "label": "Op-Eds & Commentary",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "The argument of the week comes from an unlikely voice. Nouriel Roubini, Dr. Doom himself, wrote in Project Syndicate on Wednesday that the AI boom is not a bubble.",
+          "startSec": 1720.16,
+          "endSec": 1729.79
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The steelman: look at the macro data and the history, and AI capex looks like a durable step-up in business investment, not froth. He concedes the real worries, circular financing among AI firms, higher rates hitting long-duration growth stocks, governance problems at big tech, and argues none of them breaks the trend.",
+          "startSec": 1729.79,
+          "endSec": 1748.68
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the counter-take.",
+          "startSec": 1748.68,
+          "endSec": 1749.92
+        },
+        {
+          "speaker": "ALEX",
+          "text": "2 of them. First, not a bubble and correctly priced are different claims. With the 10-year above 5%, you can have real investment and still a painful repricing of the equity on top of it; railways and fiber were real too. Second, the weakest part of the piece is how quickly it moves past circular financing. When the chip supplier invests in the customer who buys its chips, demand numbers flatter themselves, and that's exactly the mechanism that inflates every capex boom. John Authers at Bloomberg took the opposite view this week, arguing that at ChatGPT's 4th birthday the warning lights are flashing and this is likely the last leg.",
+          "startSec": 1749.92,
+          "endSec": 1787.66
+        },
+        {
+          "speaker": "SAM",
+          "text": "The 2nd piece, also Project Syndicate: Dambisa Moyo argues that fears about AI cannot be ignored.",
+          "startSec": 1787.66,
+          "endSec": 1793.39
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Her steelman: voters in the midterms appeared to reject local data-center construction, and that backlash could hurt the industry and the wider economy. AI firms have to earn public trust by addressing inequality between rich and poor countries, the competition for scarce gas turbines, equipment and skilled labour, and by being far more transparent about how the build-out is financed, so it doesn't end in a 2008-style crisis.",
+          "startSec": 1793.39,
+          "endSec": 1818.72
+        },
+        {
+          "speaker": "SAM",
+          "text": "Counter?",
+          "startSec": 1818.72,
+          "endSec": 1819.19
+        },
+        {
+          "speaker": "ALEX",
+          "text": "JPMorgan's work suggests local opposition still blocks only a fraction of total data-center investment, and polling showing most people oppose a data center in their own town is classic not-in-my-backyard polling, not a verdict on AI. And transparency is cheap to demand; she doesn't say who enforces it. Cochise County's vote next week is the real test of her thesis: if a 6 gigawatt project with $3.6 billion of promised grid upgrades still gets delayed, Moyo is right that consent, not chips, is the binding constraint.",
+          "startSec": 1819.19,
+          "endSec": 1850.02
+        }
+      ],
+      "startSec": 1720.2
+    },
+    {
+      "raw": "SEGMENT ELEVEN — ONE GOOD THING",
+      "label": "One Good Thing",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Our good thing starts with a DNA kit that nobody expected anything from. Amber Hogervorst, in the Netherlands, was given a MyHeritage test as a gift. The results matched her grandfather, Frans Bannink, an 80-year-old from Almelo, to a man in Quebec.",
+          "startSec": 1850.02,
+          "endSec": 1864.73
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That man is Frank McGrath, 78, from Longueuil. It turns out both are sons of the same father, Staff Sergeant Dermot McGrath, a Canadian soldier who helped feed starving Dutch civilians after the liberation in 1945 and who never knew he had a son in the Netherlands.",
+          "startSec": 1864.73,
+          "endSec": 1880.37
+        },
+        {
+          "speaker": "SAM",
+          "text": "Frank and Frans met for the first time this spring, with 4 days together in the Netherlands, and since then the families have reunited again in Montreal. 2 brothers in their late 70s, 80 years after the war that made them both, finally in the same room.",
+          "startSec": 1880.37,
+          "endSec": 1895.32
+        },
+        {
+          "speaker": "ALEX",
+          "text": "A father who fed a hungry town, and a family that found itself because of it. That's the show for Thursday. Thanks for riding with us.",
+          "startSec": 1895.32,
+          "endSec": 1903.23
+        },
+        {
+          "speaker": "SAM",
+          "text": "I'm Sam.",
+          "startSec": 1903.23,
+          "endSec": 1903.7
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And I'm Alex. See you tomorrow on The Morning Commute.",
+          "startSec": 1903.7,
+          "endSec": 1906.89
+        }
+      ],
+      "startSec": 1850.0
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-04",
+ "cards": [
+  {
+   "id": "2026-12-04-tl-1",
+   "lang": "Tagalog",
+   "word": "bahagya",
+   "pinyin": "",
+   "pronunciation": "ba-hag-YÂ",
+   "tones": "",
+   "meaning": "slightly, to a small degree; also 'barely' (bahagya na lamang)",
+   "example": "Bahagyang bumagal ang implasyon noong Nobyembre.",
+   "examplePinyin": "",
+   "exampleMeaning": "Inflation slowed slightly in November.",
+   "note": "Mas pormal at eksakto kaysa 'medyo' (pang-usap); paborito ng balita at ulat-ekonomiya. Karaniwang anyo: bahagyang + pandiwa (bahagyang bumaba/tumaas/humina). Ingat: 'bahagya na lang akong nakaabot' = muntik nang hindi umabot.",
+   "tiesTo": "PH November CPI eases to 7.4% from 7.8%"
+  },
+  {
+   "id": "2026-12-04-tl-2",
+   "lang": "Tagalog",
+   "word": "kinasuhan",
+   "pinyin": "",
+   "pronunciation": "ki-na-SU-han",
+   "tones": "",
+   "meaning": "was charged / had a case filed against (root: kaso)",
+   "example": "Kinasuhan ng malversation ang isang kongresista dahil sa pondo ng flood control.",
+   "examplePinyin": "",
+   "exampleMeaning": "A congressman was charged with malversation over flood-control funds.",
+   "note": "Maikli at pang-ulo ng balita; mas pormal: 'sinampahan ng kaso'. Iba sa 'inakusahan' (pinagbintangan lang) at 'nahatulan' (may desisyon na ang korte): inakusahan → kinasuhan → nahatulan.",
+   "tiesTo": "Ombudsman finds probable cause vs Rep. Gardiola over P186M flood control"
+  },
+  {
+   "id": "2026-12-04-zh-1",
+   "lang": "Mandarin",
+   "word": "进一步",
+   "pinyin": "jìnyíbù",
+   "pronunciation": "jin-yee-boo",
+   "tones": "4 · 2 · 4",
+   "meaning": "further; to go a step further (adverb before an action/policy verb)",
+   "example": "市场押注央行将进一步降息。",
+   "examplePinyin": "Shìchǎng yāzhù yāngháng jiāng jìnyíbù jiàngxī.",
+   "exampleMeaning": "Markets are betting the central bank will cut rates further.",
+   "note": "书面语, policy/central-bank register. Collocations: 进一步宽松, 进一步加强, 进一步下行. Contrast 更加 (intensifies adjectives: 更加疲软) — 进一步 pushes an action forward: 政府进一步刺激经济.",
+   "tiesTo": "China 10Y yield at record low on bets of further PBOC easing"
+  },
+  {
+   "id": "2026-12-04-zh-2",
+   "lang": "Mandarin",
+   "word": "连…都",
+   "pinyin": "lián…dōu",
+   "pronunciation": "lyen…doe",
+   "tones": "2 · 1",
+   "meaning": "even (X)… — singles out an extreme case for emphasis; also 连…也",
+   "example": "连国债收益率都跌到了历史新低。",
+   "examplePinyin": "Lián guózhài shōuyìlǜ dōu diē dào le lìshǐ xīndī.",
+   "exampleMeaning": "Even government bond yields have fallen to record lows.",
+   "note": "口语 and 书面语 both. Needs 都/也 to close the frame: 他连饭都没吃就走了. Contrast 甚至 (adds an escalating item to a list: 物价下降，甚至工资也在下降). Test: if the sentence works without 都, use 甚至.",
+   "tiesTo": "China 10Y CGB yield record low 1.56% — debt-deflation signal"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-04",
+  "asOf": "Thursday, December 3 close",
+  "groups": [
+    {"name": "US Indices", "rows": [
+      {"label": "S&P 500", "value": "7,405.98", "change": "+0.06%", "dir": "up"},
+      {"label": "Nasdaq Composite", "value": "24,773.02", "change": "+0.34%", "dir": "up"},
+      {"label": "Dow Jones", "value": "51,156.87", "change": "-0.20%", "dir": "down"},
+      {"label": "Russell 2000", "value": "2,778.70", "change": "-0.09%", "dir": "down"}
+    ]},
+    {"name": "Global Indices", "rows": [
+      {"label": "FTSE 100", "value": "10,926.52", "change": "+0.02% (record)", "dir": "up"},
+      {"label": "DAX", "value": "25,812.68", "change": "+0.04%", "dir": "up"},
+      {"label": "Nikkei 225", "value": "61,609.90", "change": "+1.6%", "dir": "up"},
+      {"label": "Hang Seng", "value": "22,536.62", "change": "-0.56%", "dir": "down"},
+      {"label": "Shanghai Composite", "value": "3,664.02", "change": "-0.10%", "dir": "down"},
+      {"label": "PSEi", "value": "5,642.88", "change": "+1.87%", "dir": "up"}
+    ]},
+    {"name": "Asia — Friday morning", "rows": [
+      {"label": "Nikkei 225", "value": "59,944.73", "change": "-2.7%", "dir": "down"},
+      {"label": "Kospi", "value": "5,241.55", "change": "-5%", "dir": "down"}
+    ]},
+    {"name": "Rates", "rows": [
+      {"label": "UST 10Y", "value": "~5.09%", "change": "+1 bp (approx.)", "dir": "up"}
+    ]},
+    {"name": "Commodities", "rows": [
+      {"label": "WTI", "value": "84.36", "change": "-3.0%", "dir": "down"},
+      {"label": "Brent", "value": "92.94", "change": "-2.5%", "dir": "down"}
+    ]},
+    {"name": "FX", "rows": [
+      {"label": "USD/PHP", "value": "64.148", "change": "+0.218", "dir": "up"},
+      {"label": "USD/JPY", "value": "~160.8", "change": "flat", "dir": "flat"},
+      {"label": "DXY", "value": "~105.05", "change": "+0.2%", "dir": "up"}
+    ]}
+  ],
+  "note": "Prior-session close (Thu Dec 3), hand-compiled from web-reported closes (no FMP key). Friday Asia levels are early-session. Gold omitted (unverified)."
+}

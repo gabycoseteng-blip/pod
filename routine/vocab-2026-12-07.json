@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-07",
+ "cards": [
+  {
+   "id": "2026-12-07-tl-1",
+   "lang": "Tagalog",
+   "word": "pag-aangkat",
+   "pinyin": "",
+   "pronunciation": "pag-a-ang-KAT",
+   "tones": "",
+   "meaning": "importation, importing (root: angkat); opposite of pagluluwas (exporting)",
+   "example": "Umabot sa bagong rekord ang pag-aangkat ng bigas ngayong taon.",
+   "examplePinyin": "",
+   "exampleMeaning": "Rice importation hit a new record this year.",
+   "note": "Pormal, pang-ulat at pang-gobyerno; sa palengke 'imported' ang karaniwang sinasabi. Pandiwa: nag-angkat, aangkat, inaangkat. Ang gumagawa: mang-aangkat. Kabaligtaran: pagluluwas.",
+   "tiesTo": "PH rice imports hit record 4.85M MT as of Nov 19"
+  },
+  {
+   "id": "2026-12-07-tl-2",
+   "lang": "Tagalog",
+   "word": "paglabag",
+   "pinyin": "",
+   "pronunciation": "pag-la-BAG",
+   "tones": "",
+   "meaning": "violation, breach (of a law, agreement, right, sovereignty); root: labag",
+   "example": "Isang malinaw na paglabag sa ating soberanya ang pambobomba ng tubig.",
+   "examplePinyin": "",
+   "exampleMeaning": "The water-cannoning is a clear violation of our sovereignty.",
+   "note": "Legal at pormal: paglabag sa batas/karapatang pantao/kontrata. Iba sa 'pagsuway' (personal na pagsuway, hal. sa magulang). Pandiwa: nilabag — may paratang na may tuntuning sinira.",
+   "tiesTo": "China Coast Guard water-cannons BRP Teresa Magbanua off Ilocos Norte"
+  },
+  {
+   "id": "2026-12-07-zh-1",
+   "lang": "Mandarin",
+   "word": "不足以",
+   "pinyin": "bùzúyǐ",
+   "pronunciation": "boo-dzoo-yee",
+   "tones": "4 · 2 · 3",
+   "meaning": "not enough to, insufficient to (+ verb); positive form 足以",
+   "example": "目前的刺激不足以抵消房地产的拖累。",
+   "examplePinyin": "Mùqián de cìjī bùzúyǐ dǐxiāo fángdìchǎn de tuōlěi.",
+   "exampleMeaning": "The current stimulus isn't enough to offset the drag from property.",
+   "note": "书面语; always followed by a (usually 2-syllable) verb: 不足以说明, 不足以支撑, 不足以抵消. Contrast 不够 (口语; after a noun or before an adjective: 钱不够, 不够快, 力度不够). Positive twin 足以 + verb, equally formal.",
+   "tiesTo": "Politburo pledges 'more proactive' fiscal policy for 2027 amid property drag"
+  },
+  {
+   "id": "2026-12-07-zh-2",
+   "lang": "Mandarin",
+   "word": "力度",
+   "pinyin": "lìdù",
+   "pronunciation": "lee-doo",
+   "tones": "4 · 4",
+   "meaning": "intensity, strength, forcefulness (of a policy or effort)",
+   "example": "市场认为刺激的力度还不够。",
+   "examplePinyin": "Shìchǎng rènwéi cìjī de lìdù hái bú gòu.",
+   "exampleMeaning": "The market thinks the strength of the stimulus still isn't enough.",
+   "note": "书面语, policy/finance register. Collocations: 加大力度, 政策力度, 力度不够, 刺激力度. Contrast 程度 = degree/extent of a result (影响的程度); 力度 = effort applied — you 加大力度, never 加大程度.",
+   "tiesTo": "Politburo 2027 policy tone — strength of stimulus vs property drag"
+  }
+ ]
+}

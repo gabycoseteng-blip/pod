@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-08",
+ "cards": [
+  {
+   "id": "2026-12-08-tl-1",
+   "lang": "Tagalog",
+   "word": "pandarambong",
+   "pinyin": "",
+   "pronunciation": "pan-da-ram-BÓNG",
+   "tones": "",
+   "meaning": "plunder — large-scale looting of public funds; the legal name of the crime (root: dambong, booty/loot)",
+   "example": "Kinasuhan ng pandarambong ang dating kalihim dahil sa bilyun-bilyong kontrata.",
+   "examplePinyin": "",
+   "exampleMeaning": "The former secretary was charged with plunder over billions in contracts.",
+   "note": "Pormal, pambatas at pambalita; malakihan at sistematiko, kadalasang sa Sandiganbayan dinidinig. Iba sa 'pangungurakot' (mas malawak, pang-araw-araw na katiwalian). Hindi ginagamit sa simpleng pagnanakaw.",
+   "tiesTo": "Ombudsman weighs extradition of Legarda and Leviste over P35.8B solar contracts"
+  },
+  {
+   "id": "2026-12-08-tl-2",
+   "lang": "Tagalog",
+   "word": "panghikayat",
+   "pinyin": "",
+   "pronunciation": "pang-hi-KA-yat",
+   "tones": "",
+   "meaning": "inducement, incentive — something offered to draw someone in (root: hikayat, to persuade)",
+   "example": "Nag-aalok ang pamahalaan ng mga panghikayat sa buwis para maakit ang mga mamumuhunan sa mga ecozone.",
+   "examplePinyin": "",
+   "exampleMeaning": "The government offers tax incentives to attract investors to the ecozones.",
+   "note": "Pormal, pang-negosyo at pampatakaran; katutubong kapalit ng hiram na 'insentibo'. Iba sa 'suhol': ang panghikayat ay hayag at legal, ang suhol ay lihim at labag sa batas.",
+   "tiesTo": "PEZA heads for record 2026 investment approvals above P321B"
+  },
+  {
+   "id": "2026-12-08-zh-1",
+   "lang": "Mandarin",
+   "word": "相当于",
+   "pinyin": "xiāngdāngyú",
+   "pronunciation": "shyahng-dahng-yoo",
+   "tones": "1 · 1 · 2",
+   "meaning": "is equivalent to, amounts to (approximate / analogical equivalence)",
+   "example": "中国11个月的贸易顺差相当于一个中等国家一年的经济规模。",
+   "examplePinyin": "Zhōngguó shíyī gè yuè de màoyì shùnchā xiāngdāngyú yí gè zhōngděng guójiā yì nián de jīngjì guīmó.",
+   "exampleMeaning": "China's 11-month trade surplus is equivalent to the annual economic size of a mid-sized country.",
+   "note": "书面语. Pattern: (number/noun) + 相当于 + noun phrase, used to make a scale concrete: 相当于去年全年的总额. Contrast 等于 = exact/mathematical equality (二加二等于四); 相当于 = roughly comparable in size or effect.",
+   "tiesTo": "China Nov trade: Jan–Nov surplus $1.16T; import surge is not a consumption recovery"
+  },
+  {
+   "id": "2026-12-08-zh-2",
+   "lang": "Mandarin",
+   "word": "幅度",
+   "pinyin": "fúdù",
+   "pronunciation": "foo-doo",
+   "tones": "2 · 4",
+   "meaning": "magnitude, extent (of a change or move)",
+   "example": "进口增长的幅度是2021年以来最大的。",
+   "examplePinyin": "Jìnkǒu zēngzhǎng de fúdù shì èr líng èr yī nián yǐlái zuì dà de.",
+   "exampleMeaning": "The magnitude of import growth is the largest since 2021.",
+   "note": "书面语, market/statistics register. Collocations: 增长幅度, 下降幅度, 大幅度; compressed 涨幅/跌幅/增幅/降幅. Contrast 程度 (degree of a state, non-numeric: 影响的程度) and 力度 (intensity of effort/policy: 政策力度) — 程度 how much, 力度 how hard, 幅度 how far.",
+   "tiesTo": "China Nov imports +41.8%, fastest since May 2021"
+  }
+ ]
+}

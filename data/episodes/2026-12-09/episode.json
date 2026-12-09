@@ -1,0 +1,647 @@
+{
+  "date": "2026-12-09",
+  "title": "Wednesday, December 9, 2026",
+  "day": "Wednesday",
+  "audio": "https://pub-d6fd5a517bd2450893d1f6eef792a2b4.r2.dev/2026-12-09.mp3",
+  "durationSec": 1727,
+  "segments": [
+    {
+      "raw": "COLD OPEN",
+      "label": "Cold Open",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Good morning, this is The Morning Commute. Wednesday, December 9. I'm Sam.",
+          "startSec": 0.0,
+          "endSec": 4.09
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And I'm Alex. We start in Riyadh, where for the third time in under a week, the war has reached the Saudi capital's skyline.",
+          "startSec": 4.09,
+          "endSec": 10.95
+        }
+      ],
+      "startSec": 0.0
+    },
+    {
+      "raw": "SEGMENT ONE — HEADLINES",
+      "label": "Headlines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Early this morning a Houthi projectile struck a tower in Riyadh's Olaya business district. Saudi Civil Defence says 13 people were injured, 7 Saudis and 6 foreign residents. On Tuesday the Houthis had publicly named Kingdom Tower a legitimate target and told people to evacuate. It is the third building hit in Olaya in less than a week, after the Faisaliah Tower.",
+          "startSec": 10.95,
+          "endSec": 31.08
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The accounts of the damage don't line up. Prince Alwaleed bin Talal, whose company owns Kingdom Tower, says repairs to major damage start tomorrow, while Reuters witnesses on the ground reported nothing visible from the street, and the weapon type hasn't been confirmed. Either way, the shift matters more than the structural report. The Houthis have moved from oil terminals and shipping lanes to the commercial landmarks that sell Vision 2030 to foreign investors.",
+          "startSec": 31.08,
+          "endSec": 56.85
+        },
+        {
+          "speaker": "SAM",
+          "text": "Which makes the timing in Washington awkward. On Tuesday the Senate fell short by a single vote, 49 to 50, on a motion to advance a resolution disapproving the 30-year US-Saudi civil nuclear agreement, the so-called 123 deal. Three Republicans joined the Democrats, and Senator Chris Murphy was absent while recovering from a stroke, which may well have been the margin.",
+          "startSec": 56.85,
+          "endSec": 77.32
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Jim Risch, the committee chair, insists the deal doesn't let Saudi Arabia enrich uranium, full stop. But the text includes a 2-year joint study on whether enrichment on Saudi soil is viable, and its inspection regime replaces the IAEA Additional Protocol with a bilateral arrangement. So the enrichment question hasn't been answered, it's been scheduled. The real vote on Saudi enrichment happens when that study reports, and US reactor vendors get their pipeline in the meantime.",
+          "startSec": 77.32,
+          "endSec": 103.86
+        },
+        {
+          "speaker": "SAM",
+          "text": "And on the Afghanistan-Pakistan border, the Taliban's defence ministry says it struck Nushki in Balochistan overnight and that 24 Pakistani personnel were killed or wounded. Kabul calls it retaliation for a Pakistani strike on a checkpoint in Nimroz that killed 3. Islamabad calls the claim fabricated, and nobody has independently confirmed the 24. What's new is that Kabul is now openly claiming strikes inside Pakistan, which takes a border skirmish into territory where both sides control half the casualty count and neither has an incentive to stop first.",
+          "startSec": 103.86,
+          "endSec": 134.83
+        }
+      ],
+      "startSec": 10.9
+    },
+    {
+      "raw": "SEGMENT ONE — U.S. BUSINESS",
+      "label": "U.S. Business",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Johnson and Johnson guided 2027 adjusted earnings to $10.90 to $11.10 a share, below a consensus sitting around $11.42 to $11.55. Sales guidance is $105 billion to $106 billion, 5% to 6% operational growth. The stock was down about 2% premarket.",
+          "startSec": 134.83,
+          "endSec": 148.38
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The miss is almost entirely self-inflicted, and deliberately so. About $1.43 a share of dilution comes from 3 deals, Firefly Bio, Sail Biomedicines and Ollin, plus 25 cents of currency. In the same breath, J&J raised its long-term operational growth target to 7% to 9% a year through 2032, up from 5% to 7%. So J&J is paying for pipeline now, taking the hit to next year's number, and asking investors to trust the back half of the decade.",
+          "startSec": 148.38,
+          "endSec": 172.66
+        },
+        {
+          "speaker": "SAM",
+          "text": "Samsung is buying Modexus Solutions, the data-centre cooling business formerly known as Modine, for $267.35 a share in cash, about $14.5 billion. It's the biggest acquisition in Samsung's history, comfortably beating the $8 billion it paid for Harman in 2017, and the price is more than double where Modexus traded before the reports. Samsung shares fell about 2.5% in Seoul. Closing is targeted for mid-2027 and needs CFIUS, antitrust and a two-thirds shareholder vote. The signal is that the AI money is now flowing past the chip into the thermal stack, and liquid cooling commands a 2x premium.",
+          "startSec": 172.66,
+          "endSec": 205.68
+        }
+      ],
+      "startSec": 134.8
+    },
+    {
+      "raw": "SEGMENT ONE — INTERNATIONAL BUSINESS & POLITICS",
+      "label": "International Business & Politics",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "In Australia, Gold Fields has walked away from Northern Star. Its improved offer, 9.75 Australian dollars in cash plus 0.3125 Gold Fields shares, valued Northern Star at about 27.62 Australian dollars a share, around 39.3 billion Australian dollars. The Northern Star board rejected it twice and refused due diligence. Northern Star fell 9.5% to 23.70, while Gold Fields rose 2.6%.",
+          "startSec": 205.68,
+          "endSec": 226.75
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The board's whole defence was that the bid undervalued the company. The market has now answered that, with the stock sitting roughly 14% below the offer the board turned down. Elliott, which holds about 6%, had pushed the board to engage. Expect that pressure to get louder.",
+          "startSec": 226.75,
+          "endSec": 241.9
+        },
+        {
+          "speaker": "SAM",
+          "text": "In Canada, First Nations led a national day of action on Tuesday against Bill C-39, the Building Canada Strong Act. It caps federal reviews of major projects at 1 year, lets Ottawa designate national-interest areas, and removes the 2030 sunset on fast-track powers. Unions say it also weakens the right to strike. The bill is now in the Senate, and it comes a day after the Liberals lost a Montreal by-election to the NDP's Nima Machouf. Mark Carney is selling speed as the answer to US tariffs, but if the First Nations challenges reach the courts, those challenges could slow things more than the old review process did.",
+          "startSec": 241.9,
+          "endSec": 276.3
+        }
+      ],
+      "startSec": 205.7
+    },
+    {
+      "raw": "SEGMENT TWO — MARKET OVERVIEW",
+      "label": "Market Overview",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Equities bounced modestly on Tuesday, the Dow ended a 3-day slide, and nothing moved enough to read aloud. The levels are on the Markets tab. The real event is this afternoon, when the Fed decides.",
+          "startSec": 276.3,
+          "endSec": 287.2
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Futures put roughly 95% odds on a 25 basis point hike, which would be the second of 2026. That's the odd part. November payrolls came in at minus 6,000, with 78,000 knocked off September and October. The unemployment rate fell to 4.0% only because people left the labour force, with participation down at 61.8%. In most cycles that's the data you cut on. The Fed is hiking because inflation, with oil near $90 and the dollar near a 21-month high, is the bigger fear.",
+          "startSec": 287.2,
+          "endSec": 312.97
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the bond market believes them. The 10-year is holding above 5%, and the 2-year at about 4.83% sits well above where the funds rate would land after today, which says the market expects more than one hike.",
+          "startSec": 312.97,
+          "endSec": 324.48
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Look at what bounced on Tuesday: Microsoft up almost 4%, CrowdStrike, Palo Alto, Intuit and Oracle all up 2% to 5%. That's the software trade, the businesses with recurring revenue and less capex. Meanwhile Nvidia fell for a 5th straight session after saying it couldn't file its quarterly report on time and had found material weaknesses in its controls. Small caps fell again. So the market is paying for earnings it trusts and selling anything that needs cheap money or a clean audit to justify its price.",
+          "startSec": 324.48,
+          "endSec": 352.57
+        },
+        {
+          "speaker": "SAM",
+          "text": "What I'd watch is the press conference, not the hike. If Powell frames this as one-and-watch, the 2-year has room to rally. If he leans on inflation persistence, with CPI landing tomorrow, the 10-year above 5% stops being a level and becomes a floor. And with the yen around 160.8, there's already talk in Tokyo of intervention, which a hawkish Fed makes more likely.",
+          "startSec": 352.57,
+          "endSec": 372.18
+        }
+      ],
+      "startSec": 276.3
+    },
+    {
+      "raw": "SEGMENT THREE — DEEP DIVE",
+      "label": "Deep Dive",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Our deep dive comes from this week's Economist, its Well Informed health column, under a deliberately provocative headline: can ultra-processed foods be healthy? The hook is a new US government definition of ultra-processed food that, as the Economist frames it, cares more about how healthy a food is than how it was made. Soft drinks stay on the list. Flavoured yogurt, perhaps not.",
+          "startSec": 372.18,
+          "endSec": 392.7
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Let's set out what the government actually did. On December 2, Health and Human Services and the Agriculture Department published a proposed research definition, not a regulation. It's open for comment until January 4. And the method is the surprise. It doesn't classify by industrial process at all. It reads the ingredient label. A food counts as ultra-processed if it contains certified colours, non-nutritive sweeteners, chemical preservatives, or added agents for sweetness, flavour or texture.",
+          "startSec": 392.7,
+          "endSec": 419.37
+        },
+        {
+          "speaker": "SAM",
+          "text": "So a diet soda sweetened with sucralose is in, and so is nitrite-cured ham.",
+          "startSec": 419.37,
+          "endSec": 423.37
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Then come the carve-outs, and this is where the Economist's point lands. Infant formula and medical foods are out. Single-ingredient whole foods are out, obviously. But so is anything that meets the FDA's regulatory definition of healthy, the nutrient-based standard. That one exclusion is the philosophical shift. It means a product can be built in a factory from fractionated ingredients and still escape the label, as long as its sugar, sodium and saturated-fat numbers clear the bar.",
+          "startSec": 423.37,
+          "endSec": 449.4
+        },
+        {
+          "speaker": "SAM",
+          "text": "Robert F. Kennedy's own framing is that, by the academic NOVA system, about 55% of American calories come from ultra-processed food, and 62% for children. He's said this definition could eventually feed front-of-pack labels. And it landed alongside a proposed school-meals rule pushing more whole food and protein and less added sugar. Whatever the definition says becomes the input for labels, school menus, state bans and lawsuits.",
+          "startSec": 449.4,
+          "endSec": 472.53
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Which is why the fight over scope started immediately. STAT estimated the definition captures roughly 60% of the food supply. The Consumer Brands Association says more than 70%, and calls it lacking a credible scientific basis. The Meat Institute objects that ham, bacon and deli turkey are swept in. The Institute of Food Technologists says the nutrition carve-outs blur 3 different things: processing, formulation and nutrition. And the text itself says inclusion does not, by itself, establish that a food is harmful. Agencies have told people not to write it into law yet.",
+          "startSec": 472.53,
+          "endSec": 503.31
+        },
+        {
+          "speaker": "SAM",
+          "text": "So is ultra-processed just a proxy for salty, sugary, calorie-dense junk, in which case judging by nutrients is sensible? Or does processing do something on its own?",
+          "startSec": 503.31,
+          "endSec": 512.13
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's exactly where the evidence has moved, and why the definition is contested. The founding study is Kevin Hall's 2019 trial at the NIH, people living on a metabolic ward, fed either an ultra-processed or an unprocessed diet, free to eat as much as they liked. On the ultra-processed diet, they ate about 500 extra calories a day and gained weight within 2 weeks. The obvious objection was that the diets weren't nutritionally matched.",
+          "startSec": 512.13,
+          "endSec": 535.54
+        },
+        {
+          "speaker": "ALEX",
+          "text": "A newer trial addressed that. A team at University College London, published in Nature Medicine in August 2025, ran a crossover trial on 55 adults. Two 8-week diets, both built to meet the UK's official healthy-eating guidelines, nutrient for nutrient. One minimally processed, one ultra-processed: think supermarket overnight oats and ready meals that tick every nutrition box. Both groups lost weight, but the minimally processed diet produced roughly twice the weight loss, about 2% of body weight against about 1%. So even with the nutrient profiles matched, processing mattered.",
+          "startSec": 535.54,
+          "endSec": 566.69
+        },
+        {
+          "speaker": "SAM",
+          "text": "Which cuts directly against the carve-out. If the UCL result holds, a product that clears the healthy standard but is still ultra-processed might still drive overeating, and the definition has just labelled it fine.",
+          "startSec": 566.69,
+          "endSec": 578.18
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the critics' case, and it's a strong one. On the other side, the big BMJ umbrella review in 2024 linked ultra-processed food to 32 health outcomes, with the strongest evidence for cardiovascular death, type 2 diabetes and common mental disorders. But that's observational data, and people who eat lots of ultra-processed food differ in income, sleep, stress and much else. Nobody has pinned down the mechanism. It might be energy density, how fast soft food is eaten, specific additives, or simply that it crowds whole food off the plate.",
+          "startSec": 578.18,
+          "endSec": 607.3
+        },
+        {
+          "speaker": "SAM",
+          "text": "So the science says processing probably matters, nobody can yet say why, and the government chose a definition that leans on nutrients anyway.",
+          "startSec": 607.3,
+          "endSec": 614.89
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And there's a case for that choice. Marion Nestle, no friend of the food industry, has pointed out that even without explicit processing criteria the definition still catches most of what NOVA would call ultra-processed. An ingredient-label test is something a regulator can enforce; NOVA's categories famously depend on judgment. A rule you can audit is often better than a perfect one you can't.",
+          "startSec": 614.89,
+          "endSec": 636.1
+        },
+        {
+          "speaker": "SAM",
+          "text": "For a listener, the takeaway is practical. Over the next 4 weeks food companies will flood that docket, and the final line will decide which products carry warnings and which get sued.",
+          "startSec": 636.1,
+          "endSec": 645.94
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And it's a nice illustration of something we'll keep running into today. The verdict on ultra-processed food isn't going to come from the next clinical trial. It's going to come from whoever writes the definition.",
+          "startSec": 645.94,
+          "endSec": 657.32
+        }
+      ],
+      "startSec": 372.2
+    },
+    {
+      "raw": "SEGMENT FOUR — ENERGY / DATA CENTERS / UTILITIES",
+      "label": "Energy / Data Centers / Utilities",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Which takes us straight to Texas, where a definition is about to decide a queue. Tomorrow, ERCOT is due to publish its verification report on what it calls Batch Zero, the first cohort of large loads under its new process.",
+          "startSec": 657.32,
+          "endSec": 669.18
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The scale is the story. Since Governor Abbott's August 3 directive, ERCOT has stopped approving energization for data-centre and crypto loads of 75 megawatts and above. All 245 loads at or above 75 megawatts answered the verification requests. On conditional classifications, that's 66.4 gigawatts in the base case and 127.9 gigawatts studied. Per CTVC's weekly, final Batch Zero classifications land this month. We covered the 9 data centres and 5 gigawatts cleared earlier; what's new tomorrow is the verified total. Whatever survives the audit becomes ERCOT's real load forecast, and that number drives the reserve-margin case for new gas and decides who loses their study slot.",
+          "startSec": 669.18,
+          "endSec": 712.42
+        },
+        {
+          "speaker": "SAM",
+          "text": "And note the arbitrage: loads between 25 and 75 megawatts are exempt.",
+          "startSec": 712.42,
+          "endSec": 716.8
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Which means expect a lot of 74-megawatt phase ones. Developers will chunk campuses to slip under the threshold, and ERCOT will eventually have to look at common ownership. Meanwhile PJM's 2029-30 capacity auction bidding opens today, with results due around December 22.",
+          "startSec": 716.8,
+          "endSec": 733.94
+        },
+        {
+          "speaker": "SAM",
+          "text": "On ownership, CTVC's exits section flags that the GIP and EQT consortium, with CalPERS and Qatar's sovereign fund alongside, has closed its take-private of AES. Equity value about $10.7 billion at $15 a share, enterprise value around $33 billion.",
+          "startSec": 733.94,
+          "endSec": 749.56
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Two details matter. First, it's reportedly funded 100% with equity, at a time when the 10-year is above 5%. That tells you how much infrastructure capital is chasing contracted cash flow. Second, what they bought: AES brings 8.2 gigawatts of signed data-centre contracts, about 4.2 operating and roughly 4 in backlog. Private infrastructure funds are becoming the marginal owner of hyperscaler PPA books. The next test is regulatory: AES Indiana and AES Ohio rate cases now have a private-equity owner, and state commissions will read every filing with that in mind.",
+          "startSec": 749.56,
+          "endSec": 785.49
+        },
+        {
+          "speaker": "SAM",
+          "text": "On costs, the Section 232 minimum import prices on solar took effect December 4. The floors: 38 cents a watt for modules, 22 cents for cells, $100 a kilogram for wafers and ingots, $21 a kilogram for polysilicon, against a global poly price around $5.27. On top of that, a 15% duty on wafers, cells and modules.",
+          "startSec": 785.49,
+          "endSec": 805.24
+        },
+        {
+          "speaker": "ALEX",
+          "text": "US module prices were already above 40 cents a watt, so the floor matters less for today's price than for what happens to it. It sets a legal minimum on module cost, which flows straight into solar PPA pricing for 2028 and 2029 data-centre contracts. The US makes far more modules than cells, so the cell gap persists, and the 45X manufacturing credit starts phasing down in 2029. The second-order read is that gas and storage hybrids just got relatively cheaper in every hyperscaler's procurement model.",
+          "startSec": 805.24,
+          "endSec": 837.24
+        },
+        {
+          "speaker": "SAM",
+          "text": "And nuclear fuel. The NRC has licensed Global Laser Enrichment's plant at Paducah, Kentucky, the first commercial laser enrichment facility. A 16-month review, finished 2 months ahead of schedule.",
+          "startSec": 837.24,
+          "endSec": 849.68
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The plant will re-enrich the Energy Department's depleted uranium tails, and the licence caps it at 8% U-235. That's useful domestic low-enriched supply for restarts and light-water small reactors, the designs behind several hyperscaler nuclear deals. But it does nothing for HALEU, the 10% to 20% fuel most advanced reactors need, which remains the real bottleneck. And a first-of-a-kind licence delivered early is a data point every nuclear developer will cite.",
+          "startSec": 849.68,
+          "endSec": 879.08
+        },
+        {
+          "speaker": "SAM",
+          "text": "And across the Atlantic, Emmanuel Macron has announced 8 more EPR2 reactors, in pairs at Chinon, Nogent-sur-Seine, Blayais and Creys-Mépieu, taking France's programme to 14.",
+          "startSec": 879.08,
+          "endSec": 890.06
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The question with France is never ambition, it's delivery. Flamanville came in more than a decade late. Committing 8 more units months before the 2027 election locks the programme in politically, but the cost and the river-cooling risk in hot summers are unresolved. For European data centres, though, state-backed French baseload is about as bankable as firm power gets.",
+          "startSec": 890.06,
+          "endSec": 913.62
+        }
+      ],
+      "startSec": 657.3
+    },
+    {
+      "raw": "SEGMENT FIVE — TAGALOG VOCAB",
+      "label": "Tagalog Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Dumako na tayo sa ating bokabularyo. Ang unang salita ngayong araw: hanapbuhay.",
+          "startSec": 913.62,
+          "endSec": 918.63
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ang hanapbuhay ay ang paraan ng isang tao para kumita at mabuhay. Pinagsama ito mula sa dalawang salita, hanap at buhay, kaya ang literal na diwa ay paghahanap ng ikabubuhay. Mas malalim ito kaysa sa trabaho. Ang trabaho ay ang tiyak na gawain o puwesto mo; ang hanapbuhay ay ang buong paraan ng pagtataguyod mo sa sarili at sa pamilya.",
+          "startSec": 918.63,
+          "endSec": 939.96
+        },
+        {
+          "speaker": "SAM",
+          "text": "Halimbawa: Nawalan ng hanapbuhay ang libu-libong manggagawa sa pabrika nitong Oktubre. Puwede ring sabihing naghahanapbuhay, ibig sabihin ay nagtatrabaho para mabuhay, gaya ng mga magsasaka at mangingisdang naghahanapbuhay sa dagat at bukid.",
+          "startSec": 939.96,
+          "endSec": 955.27
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Pansinin ang tono. Medyo pormal ito at madalas marinig sa balita at sa mga talumpati, pero buhay pa rin sa karaniwang usapan, lalo na sa probinsya. Kapag sinabi mong walang hanapbuhay ang isang tao, mas mabigat ang dating kaysa sa simpleng walang trabaho, dahil ipinahihiwatig nito na wala siyang mapagkukunan ng ikabubuhay.",
+          "startSec": 955.27,
+          "endSec": 975.84
+        },
+        {
+          "speaker": "SAM",
+          "text": "Ang ikalawang salita: pamantayan.",
+          "startSec": 975.84,
+          "endSec": 977.93
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ang pamantayan ay ang sukatan o batayang sinusunod para husgahan kung pasado ang isang bagay. Pormal ito, at madalas gamitin sa batas, sa edukasyon at sa pamahalaan. Halimbawa: Mataas ang pamantayan ng paaralang iyan sa pagtanggap ng mga estudyante.",
+          "startSec": 977.93,
+          "endSec": 993.74
+        },
+        {
+          "speaker": "SAM",
+          "text": "Iba ito sa batayan. Ang batayan ay ang pinagmulan o pundasyon ng isang pasya o argumento, samantalang ang pamantayan ay ang linyang dapat malampasan. Puwedeng sabihing ang batayan ng hatol ay ang ebidensya, pero ang pamantayan ay kung ilang boto ang kailangan.",
+          "startSec": 993.74,
+          "endSec": 1010.25
+        },
+        {
+          "speaker": "ALEX",
+          "text": "At pansinin ang karaniwang kasama nito: itaas ang pamantayan, ibaba ang pamantayan, pasado sa pamantayan. Kaya sa isang paglilitis, ang tanong kung sino ang bibilangin sa pamantayan ay kasinghalaga ng ebidensya mismo. Maririnig ninyo ang dalawang salitang ito sa balitang Pilipinas na susunod.",
+          "startSec": 1010.25,
+          "endSec": 1028.85
+        }
+      ],
+      "startSec": 913.6
+    },
+    {
+      "raw": "SEGMENT SIX — PHILIPPINES",
+      "label": "Philippines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Mas maraming Pilipino ang nawalan ng hanapbuhay nitong Oktubre, at umakyat sa 5.7% ang unemployment rate, mula 5.4% noong Setyembre. Umabot sa 3.02 milyon ang walang trabaho, at halos 6.2 milyon naman ang kulang ang oras o kita.",
+          "startSec": 1028.85,
+          "endSec": 1043.33
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Sa Senado naman, hindi pinakinggan ng Korte Suprema ang petisyon ni Bise Presidente Sara Duterte laban sa pamantayang itinakda ng Senado sa pagbilang ng boto para sa kanyang paglilitis. Kaya ang bibilangin lang ay ang mga senador na may kakayahang bumoto, hindi ang buong 24, at sa ika-17 ng Disyembre na ang inaasahang botohan.",
+          "startSec": 1043.33,
+          "endSec": 1064.15
+        },
+        {
+          "speaker": "SAM",
+          "text": "On the jobs numbers, manufacturing shed about 219,000 jobs and wholesale and retail fell even in the run-up to Christmas, which is when retail hiring should be peaking. Underemployment jumped to 12.3% from 11%. That's a labour market cracking from the factory floor outward.",
+          "startSec": 1064.15,
+          "endSec": 1080.56
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And the forecasters agree. On Tuesday the Asian Development Bank cut its 2026 Philippine growth forecast to 2.6% from 3.3%, a post-pandemic low and well below the government's 3.5% to 4.5% target, while raising its inflation forecast to 6.1%. The same day AMRO, the regional surveillance office, cut to 2.8%. The Philippines is now the outlier in a region the ADB still sees growing 5%. The incoming president of the Management Association of the Philippines, Raphael Alunan, used the word out loud: the country may be entering stagflation. That's the box the BSP walks into on December 17, with the policy rate at 5.50% and the peso at 64.14 this morning, only a hair off Monday's record low.",
+          "startSec": 1080.56,
+          "endSec": 1122.07
+        },
+        {
+          "speaker": "SAM",
+          "text": "Back to the Senate. The Sara Duterte decision matters because of the arithmetic. The Senate ruled in September that the two-thirds conviction threshold is computed on senators legally and factually capable of voting, not on all 24. Fewer eligible voters means fewer votes needed. The Senate had argued through the Solicitor General that this was a political question the Court should stay out of, and the Court has effectively agreed. Closing arguments are December 16, and the vote on the 817.87 million peso unexplained-wealth article is tentatively December 17.",
+          "startSec": 1122.07,
+          "endSec": 1155.85
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The same day as the Monetary Board. One date, two verdicts.",
+          "startSec": 1155.85,
+          "endSec": 1159.38
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the budget. The Senate approved the 7.2 trillion peso 2027 budget on second reading, adding 20.55 billion for education and 27.12 billion for health, and cutting public works by 47.17 billion against the House version. Third reading is tomorrow, and the bicameral conference starts as early as tomorrow too, livestreamed, aiming to finish by December 13.",
+          "startSec": 1159.38,
+          "endSec": 1180.82
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The fight to watch there is personal. The Senate cut 343 projects worth 3.88 billion pesos from the Ilocos Norte district of House Majority Leader Sandro Marcos. Restoring them at bicam, on a livestream, in the middle of a flood-control corruption scandal, would be a very visible choice. The People's Budget Coalition still counts 264.7 billion pesos of what it calls unverified insertions.",
+          "startSec": 1180.82,
+          "endSec": 1204.24
+        }
+      ],
+      "startSec": 1028.8
+    },
+    {
+      "raw": "SEGMENT SEVEN — MANDARIN VOCAB",
+      "label": "Mandarin Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Now our Mandarin words, and both come out of today's China inflation data. The first is a connective: 以及.",
+          "startSec": 1204.24,
+          "endSec": 1210.72
+        },
+        {
+          "speaker": "ALEX",
+          "text": "以及 means \"as well as\" or \"and also,\" and its register is firmly 书面语, written and formal. You hear it constantly in official statistics releases and news reports. Grammatically it links noun phrases, and it usually introduces the last item in a list, often one that's a bit separate from the rest. 国家统计局公布了居民消费价格以及工业生产者出厂价格。(The National Bureau of Statistics published consumer prices as well as producer factory-gate prices.)",
+          "startSec": 1210.72,
+          "endSec": 1239.05
+        },
+        {
+          "speaker": "SAM",
+          "text": "So how is it different from plain 和?",
+          "startSec": 1239.05,
+          "endSec": 1241.3
+        },
+        {
+          "speaker": "ALEX",
+          "text": "和 is neutral and everywhere, in speech and writing, and it joins things of equal weight. 以及 adds formality and often a sense of \"and in addition.\" In conversation you'd say 我买了苹果和香蕉, never 以及. The other trap is that 以及 joins nouns, not clauses, so if you want \"not only this, but also that\" between two full sentences, you need 而且 or 并且, not 以及.",
+          "startSec": 1241.3,
+          "endSec": 1263.98
+        },
+        {
+          "speaker": "SAM",
+          "text": "The second word is 保持.",
+          "startSec": 1263.98,
+          "endSec": 1265.49
+        },
+        {
+          "speaker": "ALEX",
+          "text": "保持 means to keep or maintain a state so it doesn't change. The collocations are the whole game: 保持稳定, stay stable; 保持联系, keep in touch; 保持在某个水平, hold at a certain level. 核心通胀保持在1%以下。(Core inflation stayed below 1%.) It's neutral in register, as at home in a central-bank statement as in daily life.",
+          "startSec": 1265.49,
+          "endSec": 1285.82
+        },
+        {
+          "speaker": "SAM",
+          "text": "We had 维持 on the show a while back. Where's the line?",
+          "startSec": 1285.82,
+          "endSec": 1289.19
+        },
+        {
+          "speaker": "ALEX",
+          "text": "保持 is about keeping a good or normal state going, often with an implication that it's natural or intended. 维持 is about sustaining something with effort, often just barely, so 维持生活 is scraping by. Then 坚持 is persisting in an action or belief against resistance. 他保持冷静 means he stayed calm; 他坚持工作 means he kept working despite everything. Listen for both words in the China story next.",
+          "startSec": 1289.19,
+          "endSec": 1314.05
+        }
+      ],
+      "startSec": 1204.2
+    },
+    {
+      "raw": "SEGMENT EIGHT — CHINA",
+      "label": "China",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "尽管工厂出厂价格还在上涨，居民消费价格以及核心通胀却都保持在1%以下。(Even though factory-gate prices are still rising, consumer prices as well as core inflation have stayed below 1%.)",
+          "startSec": 1314.05,
+          "endSec": 1326.1
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The numbers, from the statistics bureau this morning: November consumer prices up 0.6% from a year earlier, down from 0.7% in October, and down 0.2% on the month. Core inflation 0.8%. But producer prices up 5.3% year on year, above the 5.2% forecast, though easing from 5.7%, and down 0.3% on the month.",
+          "startSec": 1326.1,
+          "endSec": 1344.24
+        },
+        {
+          "speaker": "SAM",
+          "text": "So in a country that spent years fighting factory deflation, PPI is now running at 5%-plus while households see almost nothing.",
+          "startSec": 1344.24,
+          "endSec": 1351.85
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And that gap is the two-speed economy in a single print. The factory-gate inflation isn't demand-pull. The bureau itself points to imported energy costs, which stay high because of the US-Iran conflict, while non-ferrous metals and crude are now easing. It's cost-push, coming in from outside. Consumer prices are falling on the month because households still aren't spending. That's the worst mix for margins: manufacturers pay more for inputs and can't pass it on to a consumer who's holding back. Profit squeeze, not reflation.",
+          "startSec": 1351.85,
+          "endSec": 1383.59
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the debt side is showing the strain. The Zhuhai Huafa scare we flagged has now spread: Reuters reports it has pushed local-government financing vehicles to shelve about 108 bond sales worth roughly 63.9 billion yuan over 6 weeks, with average LGFV spreads widening to around 73 basis points. Zhuhai says it has injected more than 40 billion yuan and plans 70 billion more, and Vanke is seeking a 3-year extension on a 1.2 billion yuan bond due December 15. The assumption that Beijing always backstops the local layer is being tested, and with the Central Economic Work Conference expected within days, that's the question the readout has to answer.",
+          "startSec": 1383.59,
+          "endSec": 1422.7
+        }
+      ],
+      "startSec": 1314.0
+    },
+    {
+      "raw": "SEGMENT NINE — ARTS & CULTURE",
+      "label": "Arts & Culture",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "In London last night, Christie's Old Masters evening sale offered one of the more poignant reunions-in-waiting in the trade: Quentin Metsys's An Old Man, painted around 1513 to 1519, estimate 6 million to 8 million pounds.",
+          "startSec": 1422.7,
+          "endSec": 1436.0
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It's the long-lost companion to The Ugly Duchess, the grotesque, satirical portrait that has hung in the National Gallery since 1947. The two panels are almost exactly the same size and are thought to have been cut from the same oak, a pair painted to face each other: the vain old woman and her suitor. They were separated, probably in a Paris sale in 1809, passed through the Seymour family, and in 1920 the critic Hugh Blaker bought the man at Christie's. He's spent about half a century in a New York private collection. As we record, the result hasn't been confirmed. The critical point is that the Duchess is half a joke without him. Her meaning depends on the courtship, and unless an institution steps in, that joke may stay split for another century.",
+          "startSec": 1436.0,
+          "endSec": 1477.67
+        },
+        {
+          "speaker": "SAM",
+          "text": "At the Metropolitan Opera, David McVicar's 2012 production of Donizetti's Maria Stuarda is back, running to December 22, with Lisette Oropesa as Mary and Angela Meade as Elizabeth, conducted by Enrique Mazzola. Bachtrack's headline was that Oropesa crowns the revival, and Parterre singled out the two queens as the reason to go.",
+          "startSec": 1477.67,
+          "endSec": 1495.73
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the right read. The staging is serviceable, but bel canto lives on the voices, and Oropesa is stepping into a role Joyce DiDonato made her own at the Met in 2013. Reviewers found her Mary unexpectedly warm and rounded, not just a martyr. And the confrontation between the queens, which Donizetti invented, since the two never actually met, is the whole evening.",
+          "startSec": 1495.73,
+          "endSec": 1515.93
+        },
+        {
+          "speaker": "SAM",
+          "text": "And in literature, a loss. The Dutch novelist Margriet de Moor has died at 85. She trained as a singer and came to fiction late, and her 1991 novel First Gray, Then White, Then Blue won the AKO Literature Prize and was translated into more than 20 languages. Her last book came out in 2022.",
+          "startSec": 1515.93,
+          "endSec": 1531.85
+        },
+        {
+          "speaker": "ALEX",
+          "text": "She wrote novels the way a musician builds a piece: themes, variations, silences. Marriage, disappearance, what we never learn about the people closest to us. English-language readers mostly missed her.",
+          "startSec": 1531.85,
+          "endSec": 1542.94
+        }
+      ],
+      "startSec": 1422.7
+    },
+    {
+      "raw": "SEGMENT TEN — OP-EDS & COMMENTARY",
+      "label": "Op-Eds & Commentary",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Two arguments doing the rounds. First, Mihir Sharma in Bloomberg Opinion, under the headline Europe Cannot Protect Itself From Russia With Borrowed Money. The backdrop: EU leaders failed to agree the 2028 to 2034 budget and flew home early, with the draft on the table 10.3%, about 204 billion euros, below the Commission's proposal of nearly 2 trillion. They try again on December 17 and 18.",
+          "startSec": 1542.94,
+          "endSec": 1564.46
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Steelman it. Europe's split is familiar: northwestern states want to trim and redirect spending to defence and industrial policy; southern and eastern states want to protect cohesion and farm money. Joint borrowing lets everyone avoid choosing. But deterrence isn't just about how much you spend. It's about showing you'll make sacrifices. A Europe that won't move a euro from farm subsidies to air defence is signalling to Moscow exactly how seriously it takes the threat. Borrowing hides the trade-off, and Sharma's point is that the trade-off is the message.",
+          "startSec": 1564.46,
+          "endSec": 1595.26
+        },
+        {
+          "speaker": "SAM",
+          "text": "The counter-take: defence is the textbook case for borrowing. It's a lumpy, front-loaded, existential cost that benefits future taxpayers, which is precisely what debt is for. And cutting cohesion funds in Poland, Romania or southern Italy to pay for it risks feeding the populist backlash that would weaken Europe's resolve faster than any deficit.",
+          "startSec": 1595.26,
+          "endSec": 1614.42
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Second, Noah Smith on Noahpinion, A requiem for Bitcoin. Smith says he's sold his Bitcoin. His argument: there were always two reasons to own it, the speculative bubble and the technology. The bubble did its job. The technology never did. No killer app, no working payment currency. And he adds a newer worry, that advances in computing, including AI, could threaten its cryptography, turning decentralisation from a strength into a weakness, because nobody can coordinate an upgrade quickly. His line on X: \"It ended as upward redistribution from regular people to some of the worst scoundrels in our society.\"",
+          "startSec": 1614.42,
+          "endSec": 1647.97
+        },
+        {
+          "speaker": "SAM",
+          "text": "With Bitcoin around $47,000, roughly half where it was a year ago, the timing is plausible. But the counter-take writes itself. Bitcoin's obituary has been written hundreds of times. Its serious holders never claimed it was a payment system. The case was a non-sovereign store of value, and that case lives or dies on monetary politics, not on whether you can buy coffee with it. And a migration to quantum-resistant cryptography is a hard coordination problem, but a solvable one, with years of warning. Smith may be right about the scoundrels and still wrong about the corpse.",
+          "startSec": 1647.97,
+          "endSec": 1679.7
+        }
+      ],
+      "startSec": 1542.9
+    },
+    {
+      "raw": "SEGMENT ELEVEN — ONE GOOD THING",
+      "label": "One Good Thing",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Our one good thing. Cole Schmidt, in Michigan, was scrolling Facebook Marketplace when he saw a 1968 International Harvester tow truck. It was his late grandfather Ron Vink's truck, the one he'd grown up around. The listing price was $6,500.",
+          "startSec": 1679.7,
+          "endSec": 1692.93
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Cole couldn't afford that, so he offered $1,200, which is exactly what his grandfather had sold it for, and attached family photos of him with his grandpa and the truck. The seller, Rob Allor, read the message and said, \"I can't sell it to him. I got to give it to him.\" He quietly arranged it with Cole's wife, Destiny, then drove about 5 hours and delivered the truck for free.",
+          "startSec": 1692.93,
+          "endSec": 1713.74
+        },
+        {
+          "speaker": "SAM",
+          "text": "Cole is restoring it now, so he can give his young son a ride in his great-grandfather's truck.",
+          "startSec": 1713.74,
+          "endSec": 1718.95
+        },
+        {
+          "speaker": "ALEX",
+          "text": "A stranger who decided the price wasn't the point. That's the show for this Wednesday. Thanks for riding with us.",
+          "startSec": 1718.95,
+          "endSec": 1725.15
+        },
+        {
+          "speaker": "SAM",
+          "text": "Have a good one, and we'll see you tomorrow.",
+          "startSec": 1725.15,
+          "endSec": 1727.57
+        }
+      ],
+      "startSec": 1679.7
+    }
+  ]
+}

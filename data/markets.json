@@ -1,33 +1,30 @@
 {
-  "date": "2026-12-08",
-  "asOf": "Monday, December 7 close",
+  "date": "2026-12-09",
+  "asOf": "Tuesday, December 8 close",
   "groups": [
     {"name": "US Indices", "rows": [
-      {"label": "S&P 500", "value": "7,222.54", "change": "-1.02%", "dir": "down"},
-      {"label": "Nasdaq Composite", "value": "23,826.04", "change": "-1.49%", "dir": "down"},
-      {"label": "Dow Jones", "value": "50,420.61", "change": "-0.67%", "dir": "down"},
-      {"label": "Russell 2000", "value": "~2,725", "change": "-1.7%", "dir": "down"}
+      {"label": "S&P 500", "value": "7,257.08", "change": "+0.48%", "dir": "up"},
+      {"label": "Nasdaq Composite", "value": "24,026.11", "change": "+0.84%", "dir": "up"},
+      {"label": "Dow Jones", "value": "50,738.80", "change": "+0.63%", "dir": "up"},
+      {"label": "Russell 2000", "value": "2,716.49", "change": "-0.32%", "dir": "down"}
     ]},
     {"name": "Global Indices", "rows": [
-      {"label": "FTSE 100", "value": "~10,979", "change": "flat", "dir": "flat"},
-      {"label": "DAX", "value": "~25,795", "change": "-0.47%", "dir": "down"},
-      {"label": "STOXX 600", "value": "654.96", "change": "-0.25%", "dir": "down"},
-      {"label": "Nikkei 225 (Tue)", "value": "60,012.33", "change": "+0.65%", "dir": "up"},
-      {"label": "Hang Seng (Tue)", "value": "22,568.66", "change": "+0.97%", "dir": "up"},
-      {"label": "Shanghai Composite (Tue)", "value": "3,639.60", "change": "+1.08%", "dir": "up"}
+      {"label": "FTSE 100", "value": "10,951.74", "change": "-0.23%", "dir": "down"},
+      {"label": "DAX", "value": "~25,755", "change": "-0.17%", "dir": "down"},
+      {"label": "Nikkei 225 (Wed)", "value": "~59,330", "change": "-1.1%", "dir": "down"}
     ]},
     {"name": "Rates", "rows": [
-      {"label": "UST 10Y", "value": "~5.00%", "change": "slightly lower", "dir": "down"}
+      {"label": "UST 10Y", "value": "~5.03%", "change": "+2 bps", "dir": "up"},
+      {"label": "UST 2Y", "value": "~4.83%", "change": "+3 bps", "dir": "up"}
     ]},
     {"name": "Commodities", "rows": [
-      {"label": "WTI", "value": "81.59", "change": "-1.9%", "dir": "down"},
-      {"label": "Brent", "value": "89.89", "change": "-1.9%", "dir": "down"}
+      {"label": "Brent", "value": "~89.9", "change": "flat", "dir": "flat"}
     ]},
     {"name": "FX", "rows": [
-      {"label": "USD/PHP", "value": "64.195", "change": "+0.14 (record peso low)", "dir": "up"},
-      {"label": "EUR/USD", "value": "~1.0877", "change": "+0.4%", "dir": "up"},
-      {"label": "DXY", "value": "~104.67", "change": "-0.2%", "dir": "down"}
+      {"label": "USD/PHP (Wed)", "value": "64.14", "change": "-0.055", "dir": "down"},
+      {"label": "USD/JPY", "value": "~160.8", "change": "flat", "dir": "flat"},
+      {"label": "DXY", "value": "104.73", "change": "flat", "dir": "flat"}
     ]}
   ],
-  "note": "Prior-session close (Mon Dec 7; Asia = Tue Dec 8), hand-compiled from web-reported closes (no FMP key). Gold omitted (sources conflict)."
+  "note": "Prior-session close (Tue Dec 8; Nikkei/PHP = Wed Dec 9), hand-compiled from web-reported closes (no FMP key). Gold, WTI, Hang Seng and Shanghai omitted (sources conflict)."
 }

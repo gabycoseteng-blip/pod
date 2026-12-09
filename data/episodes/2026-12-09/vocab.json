@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-09",
+ "cards": [
+  {
+   "id": "2026-12-09-tl-1",
+   "lang": "Tagalog",
+   "word": "hanapbuhay",
+   "pinyin": "",
+   "pronunciation": "ha-nap-bu-HÁY",
+   "tones": "",
+   "meaning": "livelihood, means of earning a living (from hanap 'seek' + buhay 'life')",
+   "example": "Nawalan ng hanapbuhay ang libu-libong manggagawa sa pabrika nitong Oktubre.",
+   "examplePinyin": "",
+   "exampleMeaning": "Thousands of factory workers lost their livelihood this October.",
+   "note": "Medyo pormal; karaniwan sa balita at talumpati pero buhay pa sa usapan. Iba sa 'trabaho' (tiyak na gawain o puwesto): ang hanapbuhay ay ang buong paraan ng pagtataguyod sa sarili at pamilya. Pandiwa: naghahanapbuhay.",
+   "tiesTo": "PSA: October unemployment rises to 5.7%, 3.02M jobless"
+  },
+  {
+   "id": "2026-12-09-tl-2",
+   "lang": "Tagalog",
+   "word": "pamantayan",
+   "pinyin": "",
+   "pronunciation": "pa-man-TA-yan",
+   "tones": "",
+   "meaning": "standard, criterion, benchmark — the bar something must meet",
+   "example": "Hindi pinakinggan ng Korte Suprema ang petisyon laban sa pamantayang itinakda ng Senado sa pagbilang ng boto.",
+   "examplePinyin": "",
+   "exampleMeaning": "The Supreme Court did not grant the petition against the standard the Senate set for counting votes.",
+   "note": "Pormal; pambatas, pang-edukasyon at pampamahalaan. Karaniwang kasama: itaas/ibaba ang pamantayan, pasado sa pamantayan. Iba sa 'batayan' (pundasyon o pinagmulan ng pasya): ang pamantayan ay ang linyang dapat malampasan.",
+   "tiesTo": "Supreme Court denies VP Sara Duterte petition on Senate 'capable senators' conviction threshold"
+  },
+  {
+   "id": "2026-12-09-zh-1",
+   "lang": "Mandarin",
+   "word": "以及",
+   "pinyin": "yǐjí",
+   "pronunciation": "ee-jee",
+   "tones": "3 · 2",
+   "meaning": "as well as, and also (formal connective linking noun phrases)",
+   "example": "国家统计局公布了居民消费价格以及工业生产者出厂价格。",
+   "examplePinyin": "Guójiā Tǒngjìjú gōngbù le jūmín xiāofèi jiàgé yǐjí gōngyè shēngchǎnzhě chūchǎng jiàgé.",
+   "exampleMeaning": "The National Bureau of Statistics published consumer prices as well as producer factory-gate prices.",
+   "note": "书面语 connective. Links nouns/noun phrases, typically introducing the last (often somewhat distinct) item in a list. Contrast 和 (neutral, spoken + written, equal-weight items) — never 以及 in casual speech; and 而且/并且, which link clauses (以及 cannot).",
+   "tiesTo": "China Nov CPI +0.6% vs PPI +5.3%: cost-push without demand"
+  },
+  {
+   "id": "2026-12-09-zh-2",
+   "lang": "Mandarin",
+   "word": "保持",
+   "pinyin": "bǎochí",
+   "pronunciation": "bow-chir",
+   "tones": "3 · 2",
+   "meaning": "to keep, maintain (a state so it doesn't change)",
+   "example": "核心通胀保持在1%以下。",
+   "examplePinyin": "Héxīn tōngzhàng bǎochí zài bǎi fēn zhī yī yǐxià.",
+   "exampleMeaning": "Core inflation stayed below 1%.",
+   "note": "Neutral register. Collocations: 保持稳定, 保持联系, 保持冷静, 保持在…水平/以下. Contrast 维持 (sustain with effort, often barely: 维持生活) and 坚持 (persist in an action/belief against resistance: 坚持工作).",
+   "tiesTo": "China Nov CPI +0.6%, core 0.8%"
+  }
+ ]
+}

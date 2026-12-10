@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-10",
+ "cards": [
+  {
+   "id": "2026-12-10-tl-1",
+   "lang": "Tagalog",
+   "word": "apurahan",
+   "pinyin": "",
+   "pronunciation": "a-pu-ra-HÁN",
+   "tones": "",
+   "meaning": "urgent, requiring immediate action (from apura 'haste')",
+   "example": "Sinertipikahan ng Pangulo bilang apurahan ang panukalang badyet para sa 2027.",
+   "examplePinyin": "",
+   "exampleMeaning": "The President certified the 2027 budget bill as urgent.",
+   "note": "Neutral hanggang pormal; karaniwan sa balita (apurahang panukala). Iba sa 'madalian' (may bahid ng padalos-dalos): ang apurahan ay may tunay na dahilan para magmadali.",
+   "tiesTo": "Marcos certifies P7.2T 2027 budget as urgent; bicam by Dec 13"
+  },
+  {
+   "id": "2026-12-10-tl-2",
+   "lang": "Tagalog",
+   "word": "ipatawag",
+   "pinyin": "",
+   "pronunciation": "i-pa-ta-WÁG",
+   "tones": "",
+   "meaning": "to summon, to subpoena (a person or records)",
+   "example": "Ipinatawag ng Ombudsman ang mga ebidensiya tungkol sa confidential funds.",
+   "examplePinyin": "",
+   "exampleMeaning": "The Ombudsman subpoenaed the evidence on the confidential funds.",
+   "note": "Pormal at pambatas. Ugat: tawag; ang ipa- ay nagdadagdag ng utos (pinilit humarap). Sa usapan: 'tinawag'; sa Senado, korte o Ombudsman: 'ipinatawag'. Ginagamit din sa dokumento: ipinatawag ang rekord.",
+   "tiesTo": "Ombudsman subpoenas House evidence on dropped VP Sara articles"
+  },
+  {
+   "id": "2026-12-10-zh-1",
+   "lang": "Mandarin",
+   "word": "要不是",
+   "pinyin": "yàobúshì",
+   "pronunciation": "yow-boo-shir",
+   "tones": "4 · 2 · 4",
+   "meaning": "if it weren't for…; if not for (counterfactual connective)",
+   "example": "要不是深铁一再输血，万科早就违约了。",
+   "examplePinyin": "Yàobúshì Shēntiě yízài shūxuè, Wànkē zǎo jiù wéiyuē le.",
+   "exampleMeaning": "If Shenzhen Metro hadn't kept injecting cash, Vanke would have defaulted long ago.",
+   "note": "口语-leaning connective. Pattern: 要不是 + real cause, (早)就 + result that didn't happen. Contrast 如果没有 (neutral, can be a genuine future hypothetical); 要不是 is always counterfactual about a real fact, often with relief or reproach.",
+   "tiesTo": "Vanke seeks second extension with only 5% upfront"
+  },
+  {
+   "id": "2026-12-10-zh-2",
+   "lang": "Mandarin",
+   "word": "一再",
+   "pinyin": "yízài",
+   "pronunciation": "ee-dzai",
+   "tones": "2 · 4",
+   "meaning": "repeatedly, again and again (adverb)",
+   "example": "公司一再推迟还款。",
+   "examplePinyin": "Gōngsī yízài tuīchí huánkuǎn.",
+   "exampleMeaning": "The company repeatedly postponed repayment.",
+   "note": "书面语-leaning adverb before verbs: 一再推迟/强调/要求/申请. Contrast 再三 (emphatic 'over and over', often neutral/positive: 再三感谢); 一再 often implies frustration or failure — something that keeps happening when it shouldn't.",
+   "tiesTo": "Vanke bondholders asked again to extend 22 Vanke MTN004"
+  }
+ ]
+}

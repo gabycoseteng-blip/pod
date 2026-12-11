@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-11",
+ "cards": [
+  {
+   "id": "2026-12-11-tl-1",
+   "lang": "Tagalog",
+   "word": "pagsasauli",
+   "pinyin": "",
+   "pronunciation": "pag-sa-sa-U-lì",
+   "tones": "",
+   "meaning": "restitution; returning something that was taken",
+   "example": "Umabot na sa 866 milyong piso ang pagsasauli ng pondo para sa flood control mula sa mga testigo ng estado.",
+   "examplePinyin": "",
+   "exampleMeaning": "Restitution of flood-control funds from state witnesses has reached 866 million pesos.",
+   "note": "Ugat: sauli (isauli). Iba sa pangkalahatang 'pagbabalik': may bahid ng pananagutan ang pagsasauli — ibinabalik dahil may utang o mali ang pagkakakuha. Karaniwan sa usapin ng katiwalian: pagsasauli ng ninakaw na pondo.",
+   "tiesTo": "DOJ recovers ~P866M in flood-control funds from state witnesses"
+  },
+  {
+   "id": "2026-12-11-tl-2",
+   "lang": "Tagalog",
+   "word": "panlulumo",
+   "pinyin": "",
+   "pronunciation": "pan-lu-LU-mo",
+   "tones": "",
+   "meaning": "despondency; a sinking of spirits, deeper than sadness",
+   "example": "Ramdam pa rin ang panlulumo ng publiko tungkol sa ekonomiya.",
+   "examplePinyin": "",
+   "exampleMeaning": "The public's despondency about the economy is still palpable.",
+   "note": "Ugat: lumo (nanlumo). Mas mabigat kaysa 'lungkot' at tumatagal. Iba sa 'kawalan ng pag-asa' (paglalarawan ng kalagayan): ang panlulumo ay ang damdamin mismo. Medyo pampanitikan bilang pangngalan; 'nanlumo' ang karaniwan sa kuwento.",
+   "tiesTo": "SWS net economic optimism falls from +10 to zero"
+  },
+  {
+   "id": "2026-12-11-zh-1",
+   "lang": "Mandarin",
+   "word": "稳住",
+   "pinyin": "wěnzhù",
+   "pronunciation": "one-joo",
+   "tones": "3 · 4",
+   "meaning": "to hold steady; to stop something from slipping",
+   "example": "政府希望稳住房价。",
+   "examplePinyin": "Zhèngfǔ xīwàng wěnzhù fángjià.",
+   "exampleMeaning": "The government hopes to hold house prices steady.",
+   "note": "Verb + result complement 住 (cf. 记住, 站住): hold in place against pressure. Neutral register; policy-text staple: 稳住楼市/稳住就业/稳住阵脚. Contrast 稳定 (a state or goal of stability): 稳住 implies the slide is already under way — CEWC moved from 着力稳定 to 努力稳住.",
+   "tiesTo": "CEWC 2027: property wording shifts to 努力稳住"
+  },
+  {
+   "id": "2026-12-11-zh-2",
+   "lang": "Mandarin",
+   "word": "有待",
+   "pinyin": "yǒudài",
+   "pronunciation": "yo-dye",
+   "tones": "3 · 4",
+   "meaning": "remains to be (seen/done); still awaiting",
+   "example": "这个计划的效果还有待观察。",
+   "examplePinyin": "Zhège jìhuà de xiàoguǒ hái yǒudài guānchá.",
+   "exampleMeaning": "The effect of this plan remains to be seen.",
+   "note": "书面语 abstract collocation; always + 2-syllable verb: 有待观察/提高/证实/落实. Contrast 需要 (neutral need): 有待stresses the outcome is pending/not yet done. More formal: 尚待.",
+   "tiesTo": "CEWC puts demand first but sets no deficit number"
+  }
+ ]
+}

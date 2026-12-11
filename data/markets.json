@@ -1,35 +1,34 @@
 {
-  "date": "2026-12-10",
-  "asOf": "Wednesday, December 9 close",
+  "date": "2026-12-11",
+  "asOf": "Thursday, December 10 close (Asia: Friday, December 11)",
   "groups": [
     {"name": "US Indices", "rows": [
-      {"label": "S&P 500", "value": "7,258.07", "change": "+0.01%", "dir": "flat"},
-      {"label": "Nasdaq Composite", "value": "24,063.38", "change": "+0.16%", "dir": "up"},
-      {"label": "Dow Jones", "value": "50,735.17", "change": "-0.01%", "dir": "flat"},
-      {"label": "Russell 2000", "value": "2,734.85", "change": "+0.7%", "dir": "up"}
+      {"label": "S&P 500", "value": "7,046.57", "change": "-2.91%", "dir": "down"},
+      {"label": "Nasdaq Composite", "value": "23,334.34", "change": "-3.03%", "dir": "down"},
+      {"label": "Dow Jones", "value": "49,148.59", "change": "-3.13%", "dir": "down"},
+      {"label": "Russell 2000", "value": "2,653.03", "change": "-2.99%", "dir": "down"},
+      {"label": "VIX", "value": "26.34", "change": "n/a", "dir": "up"}
     ]},
     {"name": "Global Indices", "rows": [
-      {"label": "FTSE 100", "value": "10,981", "change": "+0.27%", "dir": "up"},
-      {"label": "DAX", "value": "26,002", "change": "+0.94%", "dir": "up"},
-      {"label": "PSEi", "value": "5,662.43", "change": "+0.97%", "dir": "up"},
-      {"label": "Hang Seng (Thu)", "value": "22,424", "change": "-0.08%", "dir": "flat"},
-      {"label": "Shanghai Composite (Thu)", "value": "3,652", "change": "+0.49%", "dir": "up"}
+      {"label": "Nikkei 225 (Fri)", "value": "57,564.61", "change": "-3.76%", "dir": "down"},
+      {"label": "Kospi (Fri)", "value": "5,064.32", "change": "-5.36%", "dir": "down"},
+      {"label": "Hang Seng (Fri)", "value": "~22,194", "change": "-1.0%", "dir": "down"},
+      {"label": "Shanghai Composite (Fri)", "value": "3,629.10", "change": "-0.7%", "dir": "down"},
+      {"label": "PSEi (Thu)", "value": "5,646.63", "change": "-0.28%", "dir": "down"}
     ]},
     {"name": "Rates", "rows": [
-      {"label": "Fed funds target", "value": "4.00–4.25%", "change": "+25 bps", "dir": "up"},
-      {"label": "UST 2Y", "value": "~4.80%", "change": "-3 bps", "dir": "down"},
-      {"label": "UST 10Y", "value": "~4.98%", "change": "slightly lower", "dir": "down"}
+      {"label": "UST 2Y", "value": "4.765%", "change": "n/a", "dir": "flat"},
+      {"label": "UST 10Y", "value": "4.917%", "change": "~-2 bps", "dir": "down"},
+      {"label": "UST 30Y", "value": "5.298%", "change": "n/a", "dir": "flat"}
     ]},
     {"name": "Commodities", "rows": [
-      {"label": "WTI", "value": "82.01", "change": "-0.34%", "dir": "down"},
-      {"label": "Brent", "value": "89.70", "change": "-1.16%", "dir": "down"}
+      {"label": "WTI (Thu)", "value": "82.01", "change": "-0.3%", "dir": "down"},
+      {"label": "Brent (Fri, intraday)", "value": "~86.92", "change": "-3.6%", "dir": "down"}
     ]},
     {"name": "FX", "rows": [
-      {"label": "EUR/USD", "value": "1.0882", "change": "+0.16%", "dir": "up"},
-      {"label": "USD/JPY", "value": "~161.0", "change": "flat", "dir": "flat"},
-      {"label": "USD/CNY", "value": "6.6756", "change": "n/a", "dir": "flat"},
-      {"label": "USD/PHP", "value": "64.14", "change": "-0.055", "dir": "down"}
+      {"label": "USD/JPY", "value": "~161.7", "change": "n/a", "dir": "flat"},
+      {"label": "USD/PHP (Thu)", "value": "64.07", "change": "-0.07", "dir": "down"}
     ]}
   ],
-  "note": "Prior-session close (Wed Dec 9; HK/Shanghai = Thu Dec 10), hand-compiled from web-reported closes (no FMP key). Fed hiked 25 bp; S&P fell as much as 1.4% intraday before closing flat."
+  "note": "Prior-session close (Thu Dec 10; Asia = Fri Dec 11), hand-compiled from web-reported closes (no FMP key). Every S&P sector fell more than 1.5% after Nscale paused its West Virginia AI campus; Nov CPI 3.7% headline / 2.9% core."
 }

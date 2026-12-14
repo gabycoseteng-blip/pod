@@ -1,0 +1,635 @@
+{
+  "date": "2026-12-14",
+  "title": "Monday, December 14, 2026",
+  "day": "Monday",
+  "audio": "https://pub-d6fd5a517bd2450893d1f6eef792a2b4.r2.dev/2026-12-14.mp3",
+  "durationSec": 1707,
+  "segments": [
+    {
+      "raw": "COLD OPEN",
+      "label": "Cold Open",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Good morning, this is The Morning Commute. Monday, December 14. I'm Sam.",
+          "startSec": 0.0,
+          "endSec": 3.86
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And I'm Alex. Serbia is in the second of 3 days of mourning this morning, and its government will not rule out sabotage.",
+          "startSec": 3.86,
+          "endSec": 10.29
+        }
+      ],
+      "startSec": 0.0
+    },
+    {
+      "raw": "SEGMENT ONE — HEADLINES",
+      "label": "Headlines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "On Saturday a chain of explosions tore through the Prva Iskra explosives plant in Baric, just outside Belgrade. The first blast hit a unit storing large quantities of explosives, and smaller detonations were still going off hours later. The Associated Press puts the toll at at least 14 dead and more than 1,700 injured. Acting president Aleksandar Cupic has raised security at every military and defence site in the country, and the organised-crime prosecutor is leading the investigation, not the ordinary police.",
+          "startSec": 10.29,
+          "endSec": 37.89
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The word doing the work is the one from acting defence minister Bratislav Gasic: sabotage has not been ruled out. There is no evidence of it yet, and Moscow denies any role. But the context is a European ammunition industry that has spent 2 years dealing with arson and suspected sabotage, much of it blamed on Russian services, while it ramps up shell production for Ukraine. Serbia sits awkwardly in the middle of that: it courts Moscow politically and sells ammunition that ends up on the Ukrainian side. Handing the case to the organised-crime prosecutor tells you Belgrade wants to control the narrative before anyone else writes it.",
+          "startSec": 37.89,
+          "endSec": 72.08
+        },
+        {
+          "speaker": "SAM",
+          "text": "To Barcelona. Carles Puigdemont landed at El Prat on Saturday morning on a charter from Brussels, ending 9 years in exile, and walked through Ciutadella Park past thousands of supporters to a reception at the Catalan parliament. He got a standing ovation, called his return a form of victory, and promised a new independence proposal on Thursday. It was possible because Spain's Supreme Court finally applied the amnesty law and the arrest warrant was withdrawn.",
+          "startSec": 72.08,
+          "endSec": 96.85
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Look at who stayed away. Catalonia's Socialist president, Salvador Illa, did not attend, and only 3 Socialist deputies did. The amnesty was the price Pedro Sánchez paid for Junts' votes in Madrid, and the bet was that it would turn the independence question into ordinary politics. Puigdemont's answer on day 1 was to put it back on the agenda, just as a right-wing government is forming in Madrid that campaigned against the amnesty. Thursday's proposal is the thing to watch.",
+          "startSec": 96.85,
+          "endSec": 122.41
+        },
+        {
+          "speaker": "SAM",
+          "text": "And Ukraine. Overnight into Sunday, Russia launched 105 drones at energy infrastructure and other targets in 18 locations. Ukraine says it shot down 80. The entire city of Zhytomyr lost power, and 8 other regions had outages. Moscow also says it hit 3 cargo ships near Odesa that it claims were carrying weapons. The timing is pointed, because the G20 opens in Miami today, Russia's delegation is led by Sergei Lavrov, and Volodymyr Zelensky was not invited. He has criticised President Trump directly for welcoming Russia back into the room.",
+          "startSec": 122.41,
+          "endSec": 151.46
+        }
+      ],
+      "startSec": 10.3
+    },
+    {
+      "raw": "SEGMENT ONE — U.S. BUSINESS",
+      "label": "U.S. Business",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "The US business story with the longest tail this morning is a 401k outage. Principal Financial spotted suspicious activity on its systems on December 2 and took them offline. 12 days later, more than 7 million defined-contribution participants still cannot log in, see their balances, or trade, and the company has given no restoration date. An ERISA class action was filed in federal court in Iowa on December 9. The stock fell 8.7% on Thursday and about 7% more on Friday, its worst week since the 2020 crash.",
+          "startSec": 151.46,
+          "endSec": 178.85
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the part that should worry every plan sponsor. A record-keeper is supposed to be plumbing nobody thinks about. When 7 million savers are locked out through a volatile month for markets, the legal question is whether the employers who chose Principal breached their fiduciary duty by not having a fallback. Expect every HR committee in the country to ask its own provider for a disaster-recovery plan this week, and expect cyber resilience to start showing up in record-keeping fee negotiations.",
+          "startSec": 178.85,
+          "endSec": 205.7
+        },
+        {
+          "speaker": "SAM",
+          "text": "And a regional broadband scare reversed in a single session. Cable One said it will use cash on hand to make the roughly $10 million interest payment it had skipped on its 4% notes due 2030, after a federal court dissolved a restraining order tied to its Mega Broadband deal. The stock went from $1.47 to $3.95, up 168.7%, with 3 trading halts along the way. The bank financing from CoBank is still unsigned, and the company warned the talks may not produce a deal, so this is a reprieve, not a rescue.",
+          "startSec": 205.7,
+          "endSec": 232.6
+        }
+      ],
+      "startSec": 151.5
+    },
+    {
+      "raw": "SEGMENT ONE — INTERNATIONAL BUSINESS & POLITICS",
+      "label": "International Business & Politics",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Tokyo first. The Bank of Japan's Tankan survey of large manufacturers came in at plus 27 this morning, up from plus 24 and ahead of the plus 26 consensus. It's the 7th straight quarterly improvement, and the Japan Times says it is the highest reading since 1991. Large non-manufacturers rose to plus 36. Firms expect the manufacturers' index to slip back to plus 23 next quarter, citing the AI-share selloff and the Middle East war.",
+          "startSec": 232.6,
+          "endSec": 255.75
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The headline number settles the BoJ meeting on Thursday and Friday: markets price about 97% odds of a hike to 1.5%. The forward reading is the nuance. Companies are telling the central bank that today is as good as it gets, which argues for a hike now and a long pause after. That matters for the yen at 161 to the dollar, and for everyone running a yen-funded carry trade into a week when the Nikkei just fell nearly 4% in a day.",
+          "startSec": 255.75,
+          "endSec": 278.8
+        },
+        {
+          "speaker": "SAM",
+          "text": "And in Malaysia, the ruling GPS coalition won 77 of 82 seats in Sarawak's state election, 29 of them unopposed on nomination day. Premier Abang Johari was sworn in on Sunday and said he will use the mandate to press Sarawak's rights under the 1963 Malaysia Agreement, meaning more oil and gas revenue and more autonomy from Kuala Lumpur. GPS is a pillar of Anwar Ibrahim's federal coalition, so this is a stronger hand at the table, aimed at Anwar.",
+          "startSec": 278.8,
+          "endSec": 302.81
+        }
+      ],
+      "startSec": 232.6
+    },
+    {
+      "raw": "SEGMENT TWO — MARKET OVERVIEW",
+      "label": "Market Overview",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "Two moves on Friday crossed the line. Oil first: Brent fell 6% to $84.77, its lowest close since August, and WTI dropped to $77.20. The catalysts were political. The House passed an Iran war-powers resolution 213 to 208 on Thursday, and Netanyahu's exit took more of the risk premium out of the barrel. Airlines ripped, United up about 11%.",
+          "startSec": 302.81,
+          "endSec": 321.03
+        },
+        {
+          "speaker": "SAM",
+          "text": "The House vote is symbolic. The Senate rejected a similar measure in November, and the President would veto it anyway. So is a 6% move on a non-binding resolution overdone?",
+          "startSec": 321.03,
+          "endSec": 330.25
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I think the market is reading the direction, not the vote. A war-powers resolution passing at all says Congress is losing appetite for open-ended escalation, and with a new Israeli government that governs at the pleasure of 11 abstaining members, the odds of a widening war fell in one week. That's a risk premium coming out, not supply coming in. The danger is that premium can come back overnight with one Houthi strike. Selling Brent at $85 is a bet on politics staying calm.",
+          "startSec": 330.25,
+          "endSec": 357.9
+        },
+        {
+          "speaker": "SAM",
+          "text": "Second move: Tokyo. The Nikkei fell 3.76% on Friday and the Kospi 5.36%, as Thursday's US selloff on AI financing hit Asia's chip and hardware names.",
+          "startSec": 357.9,
+          "endSec": 366.52
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The US tape itself was calmer: the Nasdaq bounced about 1% on Friday, but the S&P still lost roughly 3% on the week. The interesting signal is in bonds. The 10-year rallied about 14 basis points over the week despite a Fed that just hiked. When stocks and yields fall together after a hike, the market is pricing a growth scare, not inflation. Gold up 1.3% tells the same story.",
+          "startSec": 366.52,
+          "endSec": 388.39
+        },
+        {
+          "speaker": "SAM",
+          "text": "What decides this week?",
+          "startSec": 388.39,
+          "endSec": 389.72
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Oracle reports tonight, and options imply a 13.5% move. After Nscale, Oracle is the market's test of whether AI capex is being financed or merely promised. Then PPI Tuesday, retail sales Wednesday, and a central-bank Thursday: the ECB, the Bank of England, the Bangko Sentral in Manila, then the BoJ on Friday. Micron on Thursday night is the memory read. Everything else is on the Markets tab.",
+          "startSec": 389.72,
+          "endSec": 412.52
+        }
+      ],
+      "startSec": 302.8
+    },
+    {
+      "raw": "SEGMENT THREE — DEEP DIVE",
+      "label": "Deep Dive",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "For the deep dive, we're going to Pakistan. The Economist ran a piece this weekend headlined Why Karachi, one of the world's least liveable cities, keeps growing. The thesis is in the subhead: despite abysmal governance, Pakistan's teeming megacity absorbs young masses. The blurb lists the problems: endemic corruption, water-tanker mafias that leave taps dry, almost no public transport beyond a few buses, scorching summers punctuated by power cuts. And yet the population has doubled in 25 years and is on track for 33 million by 2050.",
+          "startSec": 412.52,
+          "endSec": 443.7
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Let's put numbers on least liveable. In the Economist Intelligence Unit's own 2026 Liveability Index, Karachi ranks 170th of 173 cities, with a score of 43 out of 100. Only Dhaka, Tripoli and Damascus rank lower. Its stability score is 20, its infrastructure score 52. The Sindh provincial government formally rejected the ranking, which is a fairly good sign it stung.",
+          "startSec": 443.7,
+          "endSec": 465.05
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the growth side?",
+          "startSec": 465.05,
+          "endSec": 466.21
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Pakistan's 2023 census counted about 20.3 million people, up from about 14.9 million in 2017, though the 2017 count was widely seen as an undercount, and population numbers in Pakistan are deeply political because they decide parliamentary seats and federal money for Sindh. The UN's latest World Urbanization Prospects has Karachi entering the global top 10 by 2030 and becoming the world's 5th-largest city by 2050, at roughly 32.6 to 33 million, ahead of Cairo and Tokyo. Density is already around 25,000 people per square kilometre.",
+          "startSec": 466.21,
+          "endSec": 497.22
+        },
+        {
+          "speaker": "SAM",
+          "text": "The water piece of the blurb is the one I want to unpack, because tanker mafia sounds like a metaphor and it isn't.",
+          "startSec": 497.22,
+          "endSec": 503.87
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It's a market. The city's water utility puts demand at roughly 1,200 million gallons a day against supply of somewhere between 550 and 650 million. More than 40% of what does go into the network is lost or stolen, over 10 million gallons a day through illegal hydrants alone. That water is then sold back to residents by tanker, at least 32 million gallons a day of it. So the shortage isn't just a failure. Someone is earning a margin on it, which is why it persists through every reform plan.",
+          "startSec": 503.87,
+          "endSec": 532.45
+        },
+        {
+          "speaker": "SAM",
+          "text": "And transport is the same story with buses. The Red Line rapid-transit route on University Road has been under construction for 5 years and has now slipped to June 2027, with its contract cancelled and re-awarded along the way. The Karachi Circular Railway has $1 billion of Asian Development Bank backing, agreed in May, and still no construction date.",
+          "startSec": 532.45,
+          "endSec": 552.87
+        },
+        {
+          "speaker": "ALEX",
+          "text": "So why do people keep coming? Because the comparison isn't Karachi against Copenhagen, it's Karachi against a village in Sindh or southern Punjab. The World Bank estimates the city produces 12 to 15% of Pakistan's GDP, and some estimates go as high as 25%. It accounts for roughly 53 to 55% of federal tax collections, partly because companies file at Karachi head offices, but also because the port, the banks and the textile mills are there. A young man with no land earns more as a rickshaw driver or a factory hand in Korangi than he ever will at home.",
+          "startSec": 552.87,
+          "endSec": 585.04
+        },
+        {
+          "speaker": "SAM",
+          "text": "There's a climate push too.",
+          "startSec": 585.04,
+          "endSec": 586.6
+        },
+        {
+          "speaker": "ALEX",
+          "text": "A big one. The 2022 floods displaced 7 to 8 million people in Pakistan. C40 and the Mayors Migration Council project that up to 2.4 million climate migrants could reach Karachi by 2050, and nobody officially tracks them. More than half the city is estimated to live in katchi abadis, informal settlements, which is where most new arrivals land.",
+          "startSec": 586.6,
+          "endSec": 606.5
+        },
+        {
+          "speaker": "SAM",
+          "text": "So here's the contested point. The Economist frames this as growth despite bad governance. Isn't there a case that it's growth because of loose governance?",
+          "startSec": 606.5,
+          "endSec": 615.47
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's exactly the argument worth having. Informal land is cheap land. A katchi abadi with no title and a tanker supply is a terrible place to live, but it's an affordable place to arrive, and that is something a well-regulated city with strict zoning and metered water often fails to offer. Lagos, Dhaka and Kinshasa grow the same way. The counter is that informality is a subsidy with a bill attached: heatwaves that have killed hundreds, cholera, and a tax base that never sees the value of the land.",
+          "startSec": 615.47,
+          "endSec": 644.57
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the fiscal plumbing makes it worse.",
+          "startSec": 644.57,
+          "endSec": 646.83
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the second-order read. Karachi raises roughly half of the federal government's tax, yet the city itself controls a tiny slice of its own revenue. The money flows to Islamabad and to the provincial government, and the mayor can't fix the water board. So the city is a cash machine that can't maintain itself. It's the same unfunded-growth problem we keep meeting on this show, just at the scale of 20 million people.",
+          "startSec": 646.83,
+          "endSec": 671.24
+        },
+        {
+          "speaker": "SAM",
+          "text": "Which suggests liveability might be the wrong scorecard for cities people actually choose.",
+          "startSec": 671.24,
+          "endSec": 676.45
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The better scorecard is revealed preference. Millions of people have voted with their feet for Karachi, against every index. The policy lesson isn't to stop them coming. It's to let the city keep some of what it earns so the water and the buses can catch up with the people.",
+          "startSec": 676.45,
+          "endSec": 692.3
+        }
+      ],
+      "startSec": 412.5
+    },
+    {
+      "raw": "SEGMENT FOUR — ENERGY / DATA CENTERS / UTILITIES",
+      "label": "Energy / Data Centers / Utilities",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Energy, and we're leading with the SemiAnalysis piece that landed Saturday: Is the US running out of people to build datacenters? Their answer is no, with an important asterisk.",
+          "startSec": 692.3,
+          "endSec": 702.73
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The headline finding is that the labor exists in aggregate, but it's in the wrong county at the wrong time, so this is a logistics problem, not a structural one, at least through 2028. The intensity numbers are the useful part. A liquid-cooled AI hall now takes about 22,400 on-site craft hours per IT megawatt, against about 15,000 for a legacy building. That works out to about 6 workers per megawatt on average and about 10 at peak over a 15-month build. A 100 megawatt building needs about 1,000 workers at peak, or about 1,300 if you compress it to 12 months. A 1 gigawatt campus needs about 8,900. They clock Stargate Abilene at 7.8 to 10.9 workers per megawatt, and call the old 1.5 to 3.5 jobs per megawatt benchmark obsolete.",
+          "startSec": 702.73,
+          "endSec": 745.96
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the national peak?",
+          "startSec": 745.96,
+          "endSec": 747.26
+        },
+        {
+          "speaker": "ALEX",
+          "text": "About 510,000 craft workers on site in December 2028. Electricians peak at about 160,000 in November 2028, against a deployable pool of about 260,000 after you filter the 757,000 employed for people who can actually travel and do this work. But the local picture is tighter: Texas alone needs about 46,000 electrician seats in December 2027, and Virginia needs about 14,000 against a local deployable pool of about 7,700.",
+          "startSec": 747.26,
+          "endSec": 772.06
+        },
+        {
+          "speaker": "SAM",
+          "text": "Then the wage numbers, which are the headline grabber.",
+          "startSec": 772.06,
+          "endSec": 775.24
+        },
+        {
+          "speaker": "ALEX",
+          "text": "From 20 filled union calls in Ohio, Northern Virginia and Iowa, the market already pays about 142% over the state median electrician wage. On Ohio's $31.11 median, that's roughly $216,000 a year. Their model says pay alone fills every seat at about a 160% premium in late 2028, roughly $81 an hour or $232,000, which is only about 7% above today. So the price has mostly already adjusted. The million-dollar electrician comes from the tail scenario: if the buildout accelerates another 50% in 2029 and 40% in 2030 and pay is the only lever, the first million-dollar journeyman shows up in Wisconsin around September 2029, at about $350 an hour. Core Scientific says some master electricians are already near $750,000.",
+          "startSec": 775.24,
+          "endSec": 817.47
+        },
+        {
+          "speaker": "SAM",
+          "text": "What breaks the curve?",
+          "startSec": 817.47,
+          "endSec": 818.77
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The toolbox. All-in-one prefabricated modules rising from about 19% of megawatts in 2028 to 31% in 2030, developer-run worker camps that cut travel costs from $140 to $100 a day, looser apprentice ratios that add about 15% to the deployable pool, and cutting absenteeism from 11.5% to 9.8%. With all of that, the required premium falls to 99 to 131%, below today's level. For your models: going from about $10.3 million per megawatt air-cooled to $15 million liquid-cooled, labor adds about $1.7 million per megawatt, roughly 37% of the increase.",
+          "startSec": 818.77,
+          "endSec": 850.93
+        },
+        {
+          "speaker": "SAM",
+          "text": "Who gets paid?",
+          "startSec": 850.93,
+          "endSec": 851.76
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The electrical and mechanical contractors. Sterling, Comfort Systems and EMCOR have backlogs up about 60% since March and margins up about 170 basis points. Sterling is hiring around 80 electricians a week in Texas alone. And the delays are real: TeraWulf pushed its CB-5 hall at Lake Mariner to January 2027, partly on electrical labor. The structural risk is a long way out but it's there: in the accelerating case, demand exceeds the entire deployable pool in April 2030. And for anyone hoping to import labor, H-2B certified just 31 electrician positions in fiscal 2025.",
+          "startSec": 851.76,
+          "endSec": 885.57
+        },
+        {
+          "speaker": "SAM",
+          "text": "Funding the factory lever is the Giga Energy round.",
+          "startSec": 885.57,
+          "endSec": 888.57
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Giga, the Houston former bitcoin miner, raised $465 million on December 9: $155 million of equity led by CIV with Spark and Lowercarbon, and $310 million of debt, at about a $1.93 billion valuation per Bloomberg. It has 2 leases worth $1.8 billion, including a 10-year, $1 billion lease on a 60 megawatt site in Hunt County, Texas, for an unnamed AI cloud, about $1.67 million per megawatt per year, with service planned for spring 2027. It claims turnkey delivery in 9 months by doing land, power, cooling manufacturing and construction in-house, including its own medium-voltage transformer line. That's the SemiAnalysis thesis as a business model: capture the labor and switchgear premium instead of paying it.",
+          "startSec": 888.57,
+          "endSec": 930.57
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the curtailment fight in Ohio.",
+          "startSec": 930.57,
+          "endSec": 932.57
+        },
+        {
+          "speaker": "ALEX",
+          "text": "This one comes via Dave Friedman's newsletter. The Ohio commission opened an inquiry on December 2 into curtailment policy for data centers, after FERC said in October that curtailment priority belongs to the states. Read it against AEP Ohio's tariff: a standalone 50 megawatt load has a contractual minimum of 36.25 megawatts after ramp-up, but affiliated loads in the same territory are aggregated, so at 100 megawatts the floor is 82.5, not 72.5. Pennsylvania is revising its emergency curtailment rules and New Jersey is asking about priority curtailment too. The second-order read is financial: curtailment terms now decide how much GPU-hour revenue you can hedge, and lenders will want to see a borrower's whole affiliated pipeline in the state.",
+          "startSec": 932.57,
+          "endSec": 976.81
+        },
+        {
+          "speaker": "SAM",
+          "text": "Last, a political test in Georgia.",
+          "startSec": 976.81,
+          "endSec": 978.81
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Google's $17 billion Columbia County campus near Augusta, announced December 2, has 1.9 gigawatts approved by Georgia Power. Google says it will pay for its own power and grid upgrades and is backing about 100 megawatts of nuclear uprates at Vogtle and Hatch. But Governor-elect Keisha Lance Bottoms has floated a temporary moratorium on new data centers, and the state commission now has a Democratic majority. Watch whether any moratorium grandfathers load that has already been approved. That's the precedent every developer in the Southeast will price.",
+          "startSec": 978.81,
+          "endSec": 1011.57
+        }
+      ],
+      "startSec": 692.3
+    },
+    {
+      "raw": "SEGMENT FIVE — TAGALOG VOCAB",
+      "label": "Tagalog Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Dalawang salita ngayong umaga, at pareho silang galing sa mga balita sa Pilipinas ngayong linggo. Ang una: pagkakasala.",
+          "startSec": 1011.57,
+          "endSec": 1018.58
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ugat nito ang sala, at ang pagkakasala ay ang pagiging may sala, ang kalagayan ng isang taong nagkamali sa batas o sa moral. Pormal ito, pang-korte at pang-simbahan. Sa paglilitis, ang tanong ay kung napatunayan ang pagkakasala ng akusado. Iba ito sa kasalanan, na mas karaniwan at pang-araw-araw: may kasalanan ka sa akin, kasalanan ko ito. Ang kasalanan ay ang gawa, ang pagkakasala ay ang pananagutan sa gawa.",
+          "startSec": 1018.58,
+          "endSec": 1042.84
+        },
+        {
+          "speaker": "SAM",
+          "text": "At iba rin sa hatol. Ang hatol ay ang desisyon ng hukom o ng senado; ang pagkakasala ay ang pinatutunayan bago dumating ang hatol. Halimbawa: Hindi sapat ang galit ng publiko para patunayan ang pagkakasala; kailangan ang ebidensiya.",
+          "startSec": 1042.84,
+          "endSec": 1056.51
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ang ikalawa: pangwakas. Mula sa wakas, ang dulo. Ang pangwakas ay naglalarawan ng bagay na nagsasara o nagtatapos sa isang usapin: pangwakas na argumento, pangwakas na ulat, pangwakas na salita.",
+          "startSec": 1056.51,
+          "endSec": 1068.47
+        },
+        {
+          "speaker": "SAM",
+          "text": "Mahalaga ang pagkakaiba nito sa huli. Ang huli ay basta nasa dulo ng pila. Ang pangwakas ay may layuning tapusin. Ang huling tanong ay maaaring walang kuwenta, pero ang pangwakas na pahayag ay sinadya para isara ang kaso. Pormal din ito, at madalas marinig sa korte, sa Kongreso at sa mga talumpati.",
+          "startSec": 1068.47,
+          "endSec": 1086.89
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Halimbawa: Sa pangwakas na araw ng bicam, doon karaniwang lumilitaw ang mga isiningit na pondo. Pakinggan ninyo ang dalawang salitang ito sa susunod na bahagi.",
+          "startSec": 1086.89,
+          "endSec": 1096.69
+        }
+      ],
+      "startSec": 1011.6
+    },
+    {
+      "raw": "SEGMENT SIX — PHILIPPINES",
+      "label": "Philippines",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "Ngayong linggo, dalawang pangwakas na yugto ang sabay na nagaganap: ang bicam sa 7.2 trilyong pisong badyet para sa 2027, at ang paglilitis kay Bise Presidente Sara Duterte. Sa Huwebes ng hapon, boboto na ang mga senador kung napatunayan ang kanyang pagkakasala. Samantala, sumuko kaninang umaga si Kinatawan Edwin Gardiola sa kasong walang piyansa.",
+          "startSec": 1096.69,
+          "endSec": 1118.2
+        },
+        {
+          "speaker": "SAM",
+          "text": "The bicameral conference committee opened on Saturday at PICC and has been extended to a third day today, according to Senate finance chair JV Ejercito. On day 1 it approved budgets for more than 18 agencies and 114 state universities and colleges, worth 141.6 billion pesos, and added 6 billion to CHED. Congress set its own 2027 budget at 30.64 billion pesos, about 8 billion below this year's level. And for the first time, civil-society observers are allowed in the room.",
+          "startSec": 1118.2,
+          "endSec": 1147.47
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The observers are the real news. The bicam is exactly where the insertions that fed the flood-control scandal entered the budget, behind closed doors. The fights still open are welfare and health money, restoring funds for foreign-assisted projects, and infrastructure lines. Ratification is targeted for December 23, so any late insertions would land the week before Christmas.",
+          "startSec": 1147.47,
+          "endSec": 1170.77
+        },
+        {
+          "speaker": "SAM",
+          "text": "Gardiola, of the CWS party-list, turned himself in at about 11:20 this morning, according to Interior Secretary Jonvic Remulla, after the Sandiganbayan issued arrest warrants and hold-departure orders on Friday against him and 17 co-accused. The charges are non-bailable graft and malversation over 3 flood-control projects worth about 186 million pesos in Baliwag, Bulacan. He's in hospital for high blood pressure pending a commitment order, and at least 4 co-accused have also surrendered. The Ombudsman calls it the tip of the iceberg. On the impeachment, closing arguments are Wednesday and the Senate votes Thursday afternoon at 1. The House prosecutors say they have completed their mandate.",
+          "startSec": 1170.77,
+          "endSec": 1213.78
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Then the peso, which touched a new intraday record low of 64.25 to the dollar on Friday before closing at 64.075. The Monetary Board meets Thursday too, and 19 of 22 economists in BusinessWorld's poll expect a 25 basis-point hike to 5.75%, which would be a 5th straight increase after October's 50. Deutsche Bank is the notable dissent, calling a hold. With growth this soft, Chinabank says this should be the last hike, so Thursday is likely about defending the peso through the Fed's hike, not about inflation.",
+          "startSec": 1213.78,
+          "endSec": 1245.34
+        }
+      ],
+      "startSec": 1096.7
+    },
+    {
+      "raw": "SEGMENT SEVEN — MANDARIN VOCAB",
+      "label": "Mandarin Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Mandarin. Two terms for the China story, and both sit right at the HSK 4 line. First: 增速放缓.",
+          "startSec": 1245.34,
+          "endSec": 1251.34
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It means growth slows. The key is that it does not mean decline. Something with 增速放缓 is still growing, just more slowly. It's 书面语, formal, and it's everywhere in economic reporting. Collocations: 信贷增速放缓, 经济增长放缓, 步伐放缓. Contrast it with 下滑, which means the level itself is falling. Mixing the two up is the classic learner mistake.",
+          "startSec": 1251.34,
+          "endSec": 1274.08
+        },
+        {
+          "speaker": "SAM",
+          "text": "尽管出口不错，经济增速还是放缓了。(Even though exports were decent, economic growth still slowed.)",
+          "startSec": 1274.08,
+          "endSec": 1280.65
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Notice the 尽管 …还是 frame there, a connective that pairs naturally with it. Second word: 到期.",
+          "startSec": 1280.65,
+          "endSec": 1286.79
+        },
+        {
+          "speaker": "SAM",
+          "text": "到期 means to fall due or to mature, for a bond, a loan, a contract or a visa. Neutral register, so you'll hear it in a bank branch and read it in a prospectus. Collocations: 债券到期, 到期偿还, 即将到期, 到期日. Contrast 期满, which is more formal and used for a term ending, like a term of office or a lease: 任期期满, not 任期到期.",
+          "startSec": 1286.79,
+          "endSec": 1308.37
+        },
+        {
+          "speaker": "ALEX",
+          "text": "这笔债券下周到期，公司必须筹到钱。(This bond matures next week, and the company has to raise the money.) And 一旦到期无法偿还，就算违约。(Once it falls due and can't be repaid, it counts as a default.)",
+          "startSec": 1308.37,
+          "endSec": 1321.71
+        }
+      ],
+      "startSec": 1245.3
+    },
+    {
+      "raw": "SEGMENT EIGHT — CHINA",
+      "label": "China",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "尽管央行一直在放松，十一月的信贷增速还是放缓了。(Even though the central bank has kept easing, credit growth still slowed in November.) The People's Bank released January-to-November totals this morning. Total social financing was 30.21 trillion yuan, 3.18 trillion less than a year earlier, and new yuan loans 11.64 trillion.",
+          "startSec": 1321.71,
+          "endSec": 1342.59
+        },
+        {
+          "speaker": "SAM",
+          "text": "Subtracting October's figures, our own back-of-envelope puts November's social financing at about 1.6 trillion yuan, against a consensus of roughly 1.9 to 2.1 trillion and 2.49 trillion a year ago. New loans were about 220 billion, slightly above forecasts but well below last November's 390 billion. Outstanding loan growth slipped to 4.6%, the financing stock to 7%, and M1 to 4.2%, while M2 held at 7.1%.",
+          "startSec": 1342.59,
+          "endSec": 1367.67
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That M1 to M2 gap is the deflation tell: money sits in deposits instead of being spent or invested. And it lands days after the Central Economic Work Conference promised to put demand first. Households and firms aren't borrowing, so the state will have to do the borrowing, which is what the conference didn't put a number on. November activity data comes tomorrow. October retail sales grew just 0.4% and property investment is down 21.6% this year.",
+          "startSec": 1367.67,
+          "endSec": 1395.4
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the property side has a date. Bondholders of Vanke's MTN004 note, which 到期 tomorrow, rejected its 3-year extension plan outright: 0 votes for, 80.07% against. They granted only a 30-working-day grace period. The next note, 2.218 billion yuan, falls due December 28, with voting closing December 23 on the same terms. Creditors are telling the state-backed developer that patience now has a deadline.",
+          "startSec": 1395.4,
+          "endSec": 1420.44
+        }
+      ],
+      "startSec": 1321.7
+    },
+    {
+      "raw": "SEGMENT NINE — ARTS & CULTURE",
+      "label": "Arts & Culture",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Arts. Abu Dhabi held its first international fine-art auction on Thursday: Sotheby's Breaking Ground sale on Saadiyat, closing out a Collectors' Week where 7 sales brought in more than $58 million. The top lot was Picasso's Femme au chat assise at $4.6 million.",
+          "startSec": 1420.44,
+          "endSec": 1436.52
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The lot I'd point to sold for far less. An untitled 1991 painting by Mohamed Ahmed Ibrahim, the pioneering Emirati artist from Khor Fakkan, sold for $108,800, an auction record for him. Christie's own first Abu Dhabi sale in November made more than $89 million, so the Gulf is now a two-house race, and the regional canon is being priced in real time. The Picasso gets the headline; the Ibrahim record is the market being built.",
+          "startSec": 1436.52,
+          "endSec": 1460.57
+        },
+        {
+          "speaker": "SAM",
+          "text": "In New York, Marina Abramović's Balkan Erotic Epic has its North American premiere at the Park Avenue Armory, running through December 20 in the Wade Thompson Drill Hall. It's about 4 hours, 13 scenes, roughly 50 dancers, singers and musicians, plus life-size puppets, adults only, and a reworking of Balkan fertility folklore.",
+          "startSec": 1460.57,
+          "endSec": 1478.94
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The reviews split usefully. TheaterMania called it the best use of the drill hall in several seasons. Hrag Vartanian at Hyperallergic says the audience drifts rudderless. That's the question about Abramović at this scale: her early work was dangerous because it was 1 body in 1 room. Scaled up to an opera-sized spectacle, the risk becomes production design. You go for the images, not the danger.",
+          "startSec": 1478.94,
+          "endSec": 1501.25
+        },
+        {
+          "speaker": "SAM",
+          "text": "And literature. The 2026 Naguib Mahfouz Medal, awarded by the American University in Cairo Press on Thursday, went to Palestinian novelist Mohammed Jebaiti for No Mail to Gaza, chosen from 147 submissions. The prize is $5,000 and, more importantly, an English translation.",
+          "startSec": 1501.25,
+          "endSec": 1516.54
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That translation is why the prize matters to Anglophone readers: since 1996 it has been the main pipeline for Arabic novels reaching English. The title's metaphor is a place cut off from the world. It's the second Gaza-themed Palestinian winner in 3 years, and Jebaiti previously won the Katara Prize for The Cook Who Ate His Heart.",
+          "startSec": 1516.54,
+          "endSec": 1535.19
+        }
+      ],
+      "startSec": 1420.4
+    },
+    {
+      "raw": "SEGMENT TEN — OP-EDS & COMMENTARY",
+      "label": "Op-Eds & Commentary",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Op-eds. John Authers at Bloomberg Opinion has a column titled Pinochet's ghost haunts global pensions. His standfirst: the Chicago Boys' 1973 experiment is looking infirm in old age, and global pension managers are seriously weighing a shift away from US stocks.",
+          "startSec": 1535.19,
+          "endSec": 1549.91
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The steelman runs like this. Chile's move to private pension accounts in 1980 spread around the world, and it created huge pools of retirement money that follow the same benchmarks, and the benchmarks are dominated by American equities. If the biggest buyers stop buying the US by default, the US loses a structural bid it has taken for granted. And there's evidence it's starting: Dutch pension funds sold about 12 billion euros of US equities last year, and Florida's state pension fund sold $3.4 billion in October, citing AI concentration risk.",
+          "startSec": 1549.91,
+          "endSec": 1580.71
+        },
+        {
+          "speaker": "SAM",
+          "text": "Counter-take: most of that is rebalancing. After a long run in which US stocks grew to dominate global indices, trimming back to benchmark weight is housekeeping, not an exodus. Norway's fund is staying put, Danish funds call full divestment unrealistic, and the survey numbers people cite, like 57% of investors in a Nuveen survey planning to cut exposure, are intentions, not trades. The bid weakens at the margin, but it doesn't disappear.",
+          "startSec": 1580.71,
+          "endSec": 1605.54
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Second, Juliana Liu at Bloomberg Opinion: Beijing should give K-pop another chance. China's unofficial ban on Korean music, television and film has run for about a decade, since the fight over the THAAD missile-defence system in 2016 and 2017. Her argument: it no longer serves any purpose, domestic consumption is barely growing, and Korean culture would bring spending and tourism. The demand is obvious, with Big Bang drawing more than 150,000 people to 4 shows in Hong Kong in November, and Xi Jinping promised Lee Jae-myung in Shenzhen to expand cultural exchanges.",
+          "startSec": 1605.54,
+          "endSec": 1637.57
+        },
+        {
+          "speaker": "SAM",
+          "text": "The counter is that Beijing keeps the ban precisely because it's cheap leverage. If Seoul leans back toward Washington on missile defence or chips, the ban is a lever Beijing can pull without touching trade. It also shelters China's own idol and drama industry. And on her consumption argument, a few stadium shows are a rounding error against a demand gap measured in trillions of yuan, as this morning's credit data reminds us. The likelier outcome is a quiet loosening, concert by concert, that Beijing can reverse.",
+          "startSec": 1637.57,
+          "endSec": 1666.68
+        }
+      ],
+      "startSec": 1535.2
+    },
+    {
+      "raw": "SEGMENT ELEVEN — ONE GOOD THING",
+      "label": "One Good Thing",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "One good thing. In Newhall, California, during a storm, the parking lot at the Peachland Condominiums began to flood, and dozens of residents' cars were about to go under. A neighbour named Salvador waded into the water and cleared a clogged storm drain by hand until the lot started to drain.",
+          "startSec": 1666.68,
+          "endSec": 1683.14
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And then he got in his car and drove to the hospital, because his wife was in labour. He made it to Kaiser Permanente in time for the birth of their third child, a healthy 7.6-pound girl. His neighbours kept their cars, and his daughter got a father who arrives soaking wet with a very good excuse.",
+          "startSec": 1683.14,
+          "endSec": 1699.89
+        },
+        {
+          "speaker": "SAM",
+          "text": "That's the show. Thanks for riding with us. I'm Sam.",
+          "startSec": 1699.89,
+          "endSec": 1702.81
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And I'm Alex. Have a good Monday, and we'll see you tomorrow on The Morning Commute.",
+          "startSec": 1702.81,
+          "endSec": 1707.53
+        }
+      ],
+      "startSec": 1666.7
+    }
+  ]
+}

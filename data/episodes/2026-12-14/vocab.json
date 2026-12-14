@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-14",
+ "cards": [
+  {
+   "id": "2026-12-14-tl-1",
+   "lang": "Tagalog",
+   "word": "pagkakasala",
+   "pinyin": "",
+   "pronunciation": "pag-ka-ka-sa-LÁ",
+   "tones": "",
+   "meaning": "guilt; culpability — the state of being at fault",
+   "example": "Sa Huwebes ng hapon, boboto na ang mga senador kung napatunayan ang kanyang pagkakasala.",
+   "examplePinyin": "",
+   "exampleMeaning": "On Thursday afternoon, the senators will vote on whether her guilt has been proven.",
+   "note": "Ugat: sala. Pormal, pang-korte at pang-simbahan. Iba sa 'kasalanan' (ang gawa, pang-araw-araw): ang pagkakasala ay ang pananagutan sa gawa. Iba rin sa 'hatol' (ang desisyon) — ang pagkakasala ang pinatutunayan bago ang hatol.",
+   "tiesTo": "VP Sara Duterte impeachment verdict set for Dec 17"
+  },
+  {
+   "id": "2026-12-14-tl-2",
+   "lang": "Tagalog",
+   "word": "pangwakas",
+   "pinyin": "",
+   "pronunciation": "pang-WA-kas",
+   "tones": "",
+   "meaning": "closing; concluding — meant to bring a matter to an end",
+   "example": "Sa pangwakas na araw ng bicam, doon karaniwang lumilitaw ang mga isiningit na pondo.",
+   "examplePinyin": "",
+   "exampleMeaning": "It's on the closing day of the bicam that inserted funds usually appear.",
+   "note": "Ugat: wakas. Pormal: pangwakas na argumento / ulat / salita. Iba sa 'huli' (nasa dulo lang ng pagkakasunod-sunod): ang pangwakas ay sinadyang magsara ng usapin.",
+   "tiesTo": "Bicam on the P7.2T 2027 budget; impeachment closing arguments"
+  },
+  {
+   "id": "2026-12-14-zh-1",
+   "lang": "Mandarin",
+   "word": "增速放缓",
+   "pinyin": "zēngsù fànghuǎn",
+   "pronunciation": "dzung-soo fahng-hwahn",
+   "tones": "1 · 4 · 4 · 3",
+   "meaning": "growth slows (still growing, but more slowly)",
+   "example": "尽管出口不错，经济增速还是放缓了。",
+   "examplePinyin": "Jǐnguǎn chūkǒu búcuò, jīngjì zēngsù háishi fànghuǎn le.",
+   "exampleMeaning": "Even though exports were decent, economic growth still slowed.",
+   "note": "书面语 abstract collocation, staple of economic reporting: 信贷增速放缓 / 经济增长放缓 / 步伐放缓. Contrast 下滑 (the level itself falls): 放缓 = still rising, just slower. Pairs naturally with 尽管…还是.",
+   "tiesTo": "China November credit: TSF misses, loan growth slows to 4.6%"
+  },
+  {
+   "id": "2026-12-14-zh-2",
+   "lang": "Mandarin",
+   "word": "到期",
+   "pinyin": "dàoqī",
+   "pronunciation": "dow-chee",
+   "tones": "4 · 1",
+   "meaning": "to fall due; to mature (bond, loan, contract, visa)",
+   "example": "这笔债券下周到期，公司必须筹到钱。",
+   "examplePinyin": "Zhè bǐ zhàiquàn xià zhōu dàoqī, gōngsī bìxū chóudào qián.",
+   "exampleMeaning": "This bond matures next week, and the company has to raise the money.",
+   "note": "Neutral register, banking + prospectus: 债券到期 / 到期偿还 / 即将到期 / 到期日. Contrast 期满 (more formal, a term ending: 任期期满, not 任期到期). Combine with 一旦…就: 一旦到期无法偿还，就算违约.",
+   "tiesTo": "Vanke MTN004 bondholders reject extension"
+  }
+ ]
+}

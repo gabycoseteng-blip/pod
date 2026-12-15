@@ -1,0 +1,21 @@
+{ "date": "2026-12-15", "asOf": "Monday, December 14 close",
+  "groups": [
+    {"name": "US Indices", "rows": [
+      {"label": "S&P 500", "value": "6,984.58", "change": "-1.15%", "dir": "down"},
+      {"label": "Nasdaq Composite", "value": "23,308.75", "change": "-1.18%", "dir": "down"},
+      {"label": "Dow Jones", "value": "48,499.55", "change": "-1.01%", "dir": "down"},
+      {"label": "Russell 2000", "value": "2,620.58", "change": "-0.97%", "dir": "down"} ]},
+    {"name": "Global Indices", "rows": [
+      {"label": "FTSE 100", "value": "10,757", "change": "-0.31%", "dir": "down"},
+      {"label": "DAX", "value": "25,358", "change": "+0.17%", "dir": "up"},
+      {"label": "Nikkei 225", "value": "58,683.56", "change": "+1.94%", "dir": "up"},
+      {"label": "PSEi", "value": "5,580.13", "change": "+0.10%", "dir": "up"} ]},
+    {"name": "Rates", "rows": [{"label": "UST 10Y", "value": "4.86%", "change": "-2 bps", "dir": "down"}]},
+    {"name": "Commodities", "rows": [
+      {"label": "Brent", "value": "84.78", "change": "+0.01%", "dir": "flat"},
+      {"label": "WTI", "value": "77.52", "change": "+0.4%", "dir": "up"},
+      {"label": "Gold (Feb fut.)", "value": "3,689.60", "change": "-1.45%", "dir": "down"} ]},
+    {"name": "FX", "rows": [
+      {"label": "USD/PHP", "value": "64.18", "change": "+0.105", "dir": "up"},
+      {"label": "USD/JPY", "value": "161.6", "change": "+0.14%", "dir": "up"} ]} ],
+  "note": "Prior-session close (Monday) — hand-compiled from AP/Reuters/BusinessWorld wraps; FMP unavailable this run." }

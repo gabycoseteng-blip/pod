@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-15",
+ "cards": [
+  {
+   "id": "2026-12-15-tl-1",
+   "lang": "Tagalog",
+   "word": "panukala",
+   "pinyin": "",
+   "pronunciation": "pa-nu-KA-la",
+   "tones": "",
+   "meaning": "a formal proposal; a bill (panukalang batas) moving through an institution",
+   "example": "Inaprubahan na ng pinagsamang komite ang panukalang badyet para sa 2027.",
+   "examplePinyin": "",
+   "exampleMeaning": "The joint committee has approved the proposed 2027 budget.",
+   "note": "Pormal at pang-institusyon: panukalang batas, panukalang badyet. Iba sa 'mungkahi' (magaan, pang-araw-araw na suhestiyon) — ang panukala ay may bigat at dumadaan sa proseso bago maging batas.",
+   "tiesTo": "Bicam approves the P7.2T 2027 budget"
+  },
+  {
+   "id": "2026-12-15-tl-2",
+   "lang": "Tagalog",
+   "word": "inihain",
+   "pinyin": "",
+   "pronunciation": "i-ni-ha-IN",
+   "tones": "",
+   "meaning": "filed; formally submitted (a motion, case or bill) — literally 'served up'",
+   "example": "Inihain ni Bise Presidente Sara Duterte ang mosyon sa Korte Suprema.",
+   "examplePinyin": "",
+   "exampleMeaning": "Vice President Sara Duterte filed the motion with the Supreme Court.",
+   "note": "Ugat: hain (paghahain ng pagkain sa mesa). Sa korte at Kongreso: ihain ang mosyon, kaso, panukala. Mas legal at may pagkilos kaysa 'isinumite', na pang-opisina.",
+   "tiesTo": "Duterte's Supreme Court motion on the 16-vote conviction threshold"
+  },
+  {
+   "id": "2026-12-15-zh-1",
+   "lang": "Mandarin",
+   "word": "而…则",
+   "pinyin": "ér…zé",
+   "pronunciation": "er…dzuh",
+   "tones": "2 · 2",
+   "meaning": "whereas — formal contrast connective setting two facts side by side",
+   "example": "一线城市房价上涨，而三线城市则继续下跌。",
+   "examplePinyin": "Yīxiàn chéngshì fángjià shàngzhǎng, ér sānxiàn chéngshì zé jìxù xiàdiē.",
+   "exampleMeaning": "Home prices in first-tier cities rose, whereas third-tier cities kept falling.",
+   "note": "书面语 — research notes, official reports. 则 sits right before the verb of the second clause. Unlike 但是/可是 (口语, imply an objection or surprise), 而…则 is a neutral side-by-side contrast.",
+   "tiesTo": "China November home prices split by city tier"
+  },
+  {
+   "id": "2026-12-15-zh-2",
+   "lang": "Mandarin",
+   "word": "受…影响",
+   "pinyin": "shòu…yǐngxiǎng",
+   "pronunciation": "show…ying-shyahng",
+   "tones": "4 · 3 · 3",
+   "meaning": "affected by; under the influence of (an outside force)",
+   "example": "受房地产低迷影响，投资继续下滑。",
+   "examplePinyin": "Shòu fángdìchǎn dīmí yǐngxiǎng, tóuzī jìxù xiàhuá.",
+   "exampleMeaning": "Affected by the property slump, investment kept sliding.",
+   "note": "Neutral-to-formal abstract collocation. Contrast 因为 (plainly states a cause): 受X影响 is softer and passive, framing X as circumstance — the standard way official reports explain a bad number. Often 受…的影响.",
+   "tiesTo": "China November activity data misses"
+  }
+ ]
+}

@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-16",
+  "title": "Wednesday, December 16, 2026",
+  "day": "Wednesday",
+  "audio": "https://pub-d6fd5a517bd2450893d1f6eef792a2b4.r2.dev/2026-12-16.mp3",
+  "durationSec": 1593,
+  "segments": [
+    {
+      "raw": "COLD OPEN",
+      "label": "Cold Open",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Good morning, this is The Morning Commute. Wednesday, December 16. I'm Sam.",
+          "startSec": 0.0,
+          "endSec": 4.26
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And I'm Alex. The first stage of the prisoner exchange announced at the G20 has happened, and overnight Russian missiles hit Kyiv anyway.",
+          "startSec": 4.26,
+          "endSec": 12.04
+        }
+      ],
+      "startSec": 0.0
+    },
+    {
+      "raw": "SEGMENT ONE — HEADLINES",
+      "label": "Headlines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "The swap took place in Belarus: 500 prisoners of war in each direction, 1,000 people in total, the single largest exchange of the war. Jared Kushner and Steve Witkoff oversaw it on the American side, and the target announced at Doral is 3,400 in total, so this is less than a third of the deal.",
+          "startSec": 12.04,
+          "endSec": 28.74
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And within hours Russian ballistic missiles struck Kyiv overnight into Tuesday. At least 7 people were killed and 12 wounded, heating was cut in 2 districts in the middle of December, and 1 more person was killed in Dnipro. Zelenskyy says Russia is undermining the deal it signed up to. The pattern is now familiar: the humanitarian track moves, because both sides want their soldiers back, while the military track carries on as if nothing were agreed. The Christmas truce, December 24 to 26, is the next test, and a truce that coexists with ballistic strikes the week before it begins is a truce with a very short shelf life.",
+          "startSec": 28.74,
+          "endSec": 64.36
+        },
+        {
+          "speaker": "SAM",
+          "text": "To Venezuela. Acting president Delcy Rodríguez has pardoned more than 1,000 people over political unrest and called it the largest pardon in the country's history. Releases began within hours.",
+          "startSec": 64.36,
+          "endSec": 75.26
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The fine print shrinks the headline. Only around 300 of those people were actually in prison; most of the rest were living under court restrictions such as reporting requirements and travel bans. The human rights group Foro Penal had counted 319 political prisoners before the announcement, so if the releases are real, the jails could genuinely be emptied of political detainees. The question for Washington, which has been deciding how far to normalise with a post-Maduro government, is whether a pardon also ends the restrictions, or whether people are simply moved from a cell to a leash.",
+          "startSec": 75.26,
+          "endSec": 108.89
+        },
+        {
+          "speaker": "SAM",
+          "text": "And in Sudan, army drone strikes late on Monday hit a Rapid Support Forces training camp near Nyala, the paramilitary's stronghold in South Darfur. Officials told the Associated Press at least 160 people were killed and around 200 wounded, nearby civilians among them. There is no independent count and the RSF has said nothing. The army says the fighters were preparing to deploy to Kordofan and Blue Nile, the 2 fronts where the war is now being decided.",
+          "startSec": 108.89,
+          "endSec": 134.79
+        }
+      ],
+      "startSec": 12.0
+    },
+    {
+      "raw": "SEGMENT ONE — U.S. BUSINESS",
+      "label": "U.S. Business",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "The number that moved markets yesterday: producer prices. November's headline PPI fell 0.1% on the month, dragged down by a 15.6% drop in gasoline, and the annual rate cooled to 5.7% from 6.3%. But core rose 0.4% against 0.2% expected, and services were up 0.5%.",
+          "startSec": 134.79,
+          "endSec": 149.68
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the split the Fed cares about. Energy deflation is flattering the headline, while the services that feed into core PCE are still running hot, and annual core PPI is 4.9%. Futures now price roughly an 83 to 85% chance of another hike in January, after the move to 4.00 to 4.25% last week. Retail sales come out this morning, and a strong number there would make the January hike close to a done deal.",
+          "startSec": 149.68,
+          "endSec": 172.74
+        },
+        {
+          "speaker": "SAM",
+          "text": "And a big pharma deal. AstraZeneca is buying Rhythm Pharmaceuticals, which makes drugs for rare genetic forms of obesity, for $128 a share in cash, about $10.1 billion, plus a contingent value right worth $14 a share, taking the total to as much as $11.2 billion. That's a 48% premium upfront, 64% with the CVR. It's funded with new debt, closes in the first half of 2027, and AstraZeneca says it dilutes core earnings through 2029. Some holders are disappointed, because Lilly reportedly made an approach at $150 a share.",
+          "startSec": 172.74,
+          "endSec": 202.39
+        }
+      ],
+      "startSec": 134.8
+    },
+    {
+      "raw": "SEGMENT ONE — INTERNATIONAL BUSINESS & POLITICS",
+      "label": "International Business & Politics",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Iraq. Kataib Hezbollah, the most powerful Iran-aligned militia in the country, ignored Prime Minister Ali al-Zaidi's Tuesday deadline to leave Jurf al-Sakhar, its fortified base about 60 kilometres south of Baghdad. Zaidi has responded by ordering 3 Kataib Hezbollah-linked brigades of the Popular Mobilisation Forces disbanded, with 72 hours to report to designated camps, and he's threatening to cut their state funding.",
+          "startSec": 202.39,
+          "endSec": 226.36
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That last threat is the real weapon. The PMF brigades are on the government payroll, so disbanding them means stopping salaries to thousands of fighters. Kataib Hezbollah says it wants until June 30, 2027 to leave. No Iraqi prime minister has tried to take Jurf al-Sakhar back since the militia seized it in 2014, so Zaidi is staking his authority on a site that has been effectively off limits to the Iraqi state for 12 years.",
+          "startSec": 226.36,
+          "endSec": 250.61
+        },
+        {
+          "speaker": "SAM",
+          "text": "And in London, the Financial Conduct Authority has abandoned its £9.1 billion redress scheme for mis-sold car finance and says it will no longer defend the legal challenges against it, citing flaws in how the data was categorised. Lenders are still expected to pay customers at least what the scheme would have paid, but now lender by lender. Bank shares fell: Barclays down 3.7%, Standard Chartered 3.2%, Lloyds 3%, HSBC 2.9%. Lloyds says it won't add to its £1.95 billion provision, but without a single scheme nobody can say what the final bill is.",
+          "startSec": 250.61,
+          "endSec": 281.91
+        }
+      ],
+      "startSec": 202.4
+    },
+    {
+      "raw": "SEGMENT TWO — MARKET OVERVIEW",
+      "label": "Market Overview",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "One number cleared the bar yesterday. The Dow fell 1.62%, or 786 points, to 47,713.51, its 5th straight losing session, and that wiped out its entire gain for 2026. The S&P closed at its lowest level since April and is now down 6.1% this month. The rest is on the Markets tab.",
+          "startSec": 281.91,
+          "endSec": 297.59
+        },
+        {
+          "speaker": "SAM",
+          "text": "The odd thing is that the rally in Treasuries went the opposite way to the PPI print. The 10-year briefly jumped toward 4.87% straight after the data, then reversed to close about 2 basis points lower, near 4.83%.",
+          "startSec": 297.59,
+          "endSec": 309.69
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the market telling you which risk it's more afraid of. A hotter core number should push yields up, and for an hour it did. Then the equity selloff took over and bonds caught a haven bid, which is what happens when investors think the Fed will keep hiking into a slowdown and break something. Short rates fell more than long rates, with the 2-year down about 5 basis points. That's a growth scare, not an inflation scare.",
+          "startSec": 309.69,
+          "endSec": 333.94
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the inside of the tape was telling. Megacaps led the decline, while Oracle rose about 10% after its results and Cloudflare about 11% after it disclosed a 7-year, $8.6 billion compute contract with an unnamed AI company.",
+          "startSec": 333.94,
+          "endSec": 346.61
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the AI trade turning selective. In 2025 the market paid for anyone near the buildout. Now it's paying for contracted revenue and punishing the ones that have to fund the capex themselves. My read is that this correction is less about AI collapsing than about the cost of capital going up underneath it. When the policy rate is rising, a 20-year payback looks very different from a 10-year one. The other number to watch is oil: Brent fell 1.9% to $83.17, its lowest since early August, which is part of why headline PPI looked benign.",
+          "startSec": 346.61,
+          "endSec": 373.06
+        }
+      ],
+      "startSec": 281.9
+    },
+    {
+      "raw": "SEGMENT THREE — DEEP DIVE",
+      "label": "Deep Dive",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Our deep dive today comes from Monday's Economist Today email. The most-read piece on the site was headlined \"David Lisnard's surge is upending France's presidential race,\" and the figure of the day was striking: 71% of French voters under 25 would back Lisnard in a run-off against Marine Le Pen. The full article is behind the paywall, so we're working from the email and the polling it draws on.",
+          "startSec": 373.06,
+          "endSec": 392.52
+        },
+        {
+          "speaker": "ALEX",
+          "text": "For anyone who hasn't followed him: Lisnard is the mayor of Cannes and the former head of France's association of mayors. He left Les Républicains in March over how the party chooses its presidential candidate, and he runs under his own movement, Nouvelle Énergie, which claims between 180,000 and 200,000 paying members. That's the movement's own figure, so treat it with care.",
+          "startSec": 392.52,
+          "endSec": 411.0
+        },
+        {
+          "speaker": "SAM",
+          "text": "The rise is steep. In Ifop's first-round polling he was on 7% in late October. He's now on 18%. In that same poll Le Pen is on 32%, Jean-Luc Mélenchon on 18.5%, Édouard Philippe on 7%, Gabriel Attal on 3%, and Bruno Retailleau, who was supposed to be the candidate of the centre-right, on 2%. OpinionWay has Lisnard and Mélenchon tied at 18%.",
+          "startSec": 411.0,
+          "endSec": 427.72
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And the run-off numbers explain why The Economist is calling it a shake-up. Odoxa, on December 8, had Lisnard beating Le Pen 53 to 47. OpinionWay has him on 51%, Elabe 50.5%, and Harris and Ifop have it 50-50. At the end of November, Ifop had Le Pen winning that same matchup 53 to 47. So in about 2 weeks the hypothetical second round flipped from a comfortable Le Pen win to a coin toss.",
+          "startSec": 427.72,
+          "endSec": 446.74
+        },
+        {
+          "speaker": "SAM",
+          "text": "The platform is the part that gets him called the French Milei. He wants to cut public spending by €200 to €300 billion, eliminate 400,000 to 500,000 civil-service jobs through attrition, put new teachers on fixed-term contracts, cut taxes and red tape, and cap residence permits at 100,000 a year, asylum included. At his April launch of the spending plan he brought out a paper shredder. Milei himself has shared coverage of him.",
+          "startSec": 446.74,
+          "endSec": 467.81
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Here's what I think is genuinely new. For 10 years the French election has been modelled as a populist right against everyone else, and lately as Le Pen against Mélenchon, 2 candidates who both promise more state, not less. Lisnard is the first candidate in a long time to offer a liberal, shrink-the-state right, and the youth number is the surprise. The standard assumption has been that young French voters split between the RN and the far left. 71% of under-25s choosing a small-government mayor over Le Pen breaks that assumption, at least in a hypothetical run-off.",
+          "startSec": 467.81,
+          "endSec": 495.73
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the bond market has noticed. Finimize reported the spread between French and German 10-year yields narrowed to about 128 basis points from a peak of 178 in October, its tightest since late September, partly on his polling. Some of that has reversed as the budget fight in Paris resumed.",
+          "startSec": 495.73,
+          "endSec": 509.91
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the second-order read for anyone with euro exposure. The French risk premium has been a bet on fiscal drift under either populist, and a credible fiscal hawk in the run-off is the first thing in a year that changes the distribution of outcomes. A 50-basis-point move in the spread on a France that borrows close to €300 billion a year is real money.",
+          "startSec": 509.91,
+          "endSec": 527.32
+        },
+        {
+          "speaker": "SAM",
+          "text": "The rivals are already reacting. Jordan Bardella's line is that the establishment thinks it has found its new Macron, and people around Retailleau's campaign have reportedly discussed backing Lisnard. His rally in Chassieu, outside Lyon, on Saturday reportedly drew around 15,000 people, though there's no independent count.",
+          "startSec": 527.32,
+          "endSec": 543.16
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Now the case against. First, the run-off leads are inside the margin of error, and they're hypothetical: he has to make the top 2 in the first round on April 18, 2027, and he's still about 14 points behind Le Pen there, tied with Mélenchon. Elabe finds he reaches 21% only if he's the single candidate of the right and centre, which requires Philippe and Retailleau to stand aside.",
+          "startSec": 543.16,
+          "endSec": 561.79
+        },
+        {
+          "speaker": "SAM",
+          "text": "Second, Le Pen's own position is unresolved. The Court of Cassation is due to rule on her eligibility by early January. If she's barred and Bardella runs instead, every one of these polls needs redoing.",
+          "startSec": 561.79,
+          "endSec": 571.66
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And third, the numbers in the plan are thin. He hasn't said which 400,000 jobs go first, and he wants to strengthen defence and policing while cutting taxes, which is exactly the arithmetic that sank the last 3 French budgets. Le Temps argues he's radicalising to stay relevant. Le Pen's response is that she has watched plenty of poll surges fizzle, and she's not wrong: Éric Zemmour polled in the high teens in late 2021 and finished on 7%.",
+          "startSec": 571.66,
+          "endSec": 593.27
+        },
+        {
+          "speaker": "SAM",
+          "text": "So the honest framing is that France has, for now, a 3-way race where it had a 2-way one, and the youngest voters are the ones moving fastest.",
+          "startSec": 593.27,
+          "endSec": 600.22
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And for the rest of Europe, it's a test of whether the Milei model travels. Argentina adopted it from a fiscal crisis. France would be adopting it pre-emptively, from a deficit of about 5% of GDP and a debt ratio above 115%. That's a harder sell to voters who haven't yet felt the crisis, and the next 4 months will tell us whether the under-25s are an early signal or a December mood.",
+          "startSec": 600.22,
+          "endSec": 619.04
+        }
+      ],
+      "startSec": 373.1
+    },
+    {
+      "raw": "SEGMENT FOUR — ENERGY / DATA CENTERS / UTILITIES",
+      "label": "Energy / Data Centers / Utilities",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Energy, and the inbox was thin this week, so today's segment is sourced mostly from the trade press. The lead is the order Texas regulators signed last Thursday on Amazon and Comanche Peak.",
+          "startSec": 619.04,
+          "endSec": 628.28
+        },
+        {
+          "speaker": "ALEX",
+          "text": "All 5 commissioners of the Public Utility Commission of Texas signed the order in Docket 59399. It lets Amazon Web Services take up to 1,200 megawatts from Vistra's 2.4 gigawatt Comanche Peak nuclear plant through a net-metering arrangement, behind a 20-year power purchase agreement with up to 20 years of extensions. The price wasn't disclosed. The load ramps from about 100 megawatts in October 2027 to the full 1,200 in October 2031.",
+          "startSec": 628.28,
+          "endSec": 649.65
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the conditions are the story.",
+          "startSec": 649.65,
+          "endSec": 651.26
+        },
+        {
+          "speaker": "ALEX",
+          "text": "They are. The commission kept all 6 conditions ERCOT proposed and rejected the companies' own, softer commitments. The co-located load has to fully curtail within 30 minutes of an ERCOT emergency instruction. Amazon can't bid that load into demand response, so it can't get paid for the flexibility it's being forced to provide. Comanche Peak has to keep the dispatchable capacity it offered the grid before the deal. And the conditions come back for review between 36 and 60 months after the order, so the rules can be rewritten before the load is even fully ramped. Commission staff estimated the deal cuts the planning reserve margin by between 0.09 and 0.83 percentage points from fall 2027 to the winter of 2030.",
+          "startSec": 651.26,
+          "endSec": 690.15
+        },
+        {
+          "speaker": "SAM",
+          "text": "So what has Amazon actually bought?",
+          "startSec": 690.15,
+          "endSec": 692.05
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Nuclear-PPA economics for power that ranks as the first load shed in an emergency. That's the second-order read. Texas has made co-located firm nuclear interruptible by default. For real uptime, AWS still needs onsite backup, whether batteries or gas, behind the meter, so the all-in cost of a co-located nuclear megawatt in ERCOT just went up. And because Texas has written the most detailed template yet, expect the same curtail-first conditions to show up in every other co-location docket, including the Talen-Susquehanna follow-ons in PJM.",
+          "startSec": 692.05,
+          "endSec": 721.55
+        },
+        {
+          "speaker": "SAM",
+          "text": "Colorado moved the same direction. On Friday its commission approved Xcel's large-load tariff and cut the threshold from 50 megawatts to 25, and it counts incremental additions cumulatively.",
+          "startSec": 721.55,
+          "endSec": 731.86
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That cumulative rule closes the phasing loophole, where a developer files 3 projects of 40 megawatts to stay under the line. Large loads that skip Xcel's resource-optimisation pathway will pay a $2 per megawatt-hour system-optimisation charge. Eligibility for the clean transition tariff was deferred. The direction across states is clear: data centers are being moved from a pass-through cost to a separately priced customer class.",
+          "startSec": 731.86,
+          "endSec": 755.29
+        },
+        {
+          "speaker": "SAM",
+          "text": "PJM. The bidding window for the 2029-30 capacity auction closed yesterday. No firm date for results yet.",
+          "startSec": 755.29,
+          "endSec": 760.93
+        },
+        {
+          "speaker": "ALEX",
+          "text": "For context, the last auction cleared 138,318 megawatts of unforced capacity at the $325 per megawatt-day cap and still came up short of the reliability requirement. Maryland and other states asked for a delay and are now relying on FERC to curb data-center-driven cost increases. And PJM's Members Committee meets today, with stakeholders voting on proposals around whether large new loads must bring their own generation. If that passes in any form, it's the Texas logic spreading to the biggest market in the country.",
+          "startSec": 760.93,
+          "endSec": 789.14
+        },
+        {
+          "speaker": "SAM",
+          "text": "Some deal flow. DealFlow's week counted 21 deals worth $5.2 billion covering 11 gigawatts. Meridiam is buying Lightshift Energy, which owns storage contracted to public power utilities, pending FERC approval under Section 203, with closing in early 2027.",
+          "startSec": 789.14,
+          "endSec": 802.91
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And Linea Energy closed a $350 million facility from 6 banks, $325 million of it letters of credit. That's a useful tell. In today's market, collateral for interconnection deposits and PPA security is often a bigger constraint on developers than construction debt.",
+          "startSec": 802.91,
+          "endSec": 817.23
+        },
+        {
+          "speaker": "SAM",
+          "text": "Executive moves worth knowing. At Constellation, Dan Eggers, its first CFO and the architect of its hyperscaler power deals and the Calpine integration, becomes president and chief operating officer on January 1, clearly number 2 to Joe Dominguez. At DTE, Matt Paul becomes group president and chief commercial officer, taking over large-load and data-center contracting.",
+          "startSec": 817.23,
+          "endSec": 837.35
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And 2 items from outside the US. LatinFinance reports that the US Export-Import Bank has issued a letter of interest for up to $3.5 billion toward a $10 billion AI campus at Pampa Energía's 780 megawatt Loma de la Lata gas plant in Neuquén, Argentina, starting at 35 megawatts in 2027. That's from a single source, so treat it as reported. And CATL has begun batch shipments of sodium-ion cells to a 100 megawatt, 400 megawatt-hour hybrid project pairing sodium-ion with lithium iron phosphate, which is the first time sodium-ion has shown up at grid scale rather than in a pilot.",
+          "startSec": 837.35,
+          "endSec": 868.81
+        }
+      ],
+      "startSec": 619.0
+    },
+    {
+      "raw": "SEGMENT FIVE — TAGALOG VOCAB",
+      "label": "Tagalog Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Bokabularyo sa Tagalog. Ang unang salita ngayong umaga: palakasan.",
+          "startSec": 868.81,
+          "endSec": 872.39
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ang palakasan ay ang sistemang kung sino ang malapit sa may kapangyarihan, siya ang nakikinabang. Hindi ito tungkol sa husay o pangangailangan, kundi sa koneksyon. Mabigat ang dating nito, at madalas itong lumalabas sa mga editoryal at sa kuwentuhan sa kanto.",
+          "startSec": 872.39,
+          "endSec": 886.44
+        },
+        {
+          "speaker": "SAM",
+          "text": "Kaiba ito sa suhol. Ang suhol ay pera o regalong iniaabot kapalit ng pabor. Ang palakasan ay mas malawak: ito ang kalakaran mismo, kung saan ang pondo ay napupunta sa malakas, hindi sa nangangailangan.",
+          "startSec": 886.44,
+          "endSec": 897.34
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Halimbawa: Kapag walang pangalan ang proyekto sa badyet, bukas ang pinto sa palakasan. O kaya, sa opisina: Hindi siya na-promote dahil magaling siya, palakasan lang iyon.",
+          "startSec": 897.34,
+          "endSec": 906.56
+        },
+        {
+          "speaker": "SAM",
+          "text": "Ang pangalawang salita: ipatupad.",
+          "startSec": 906.56,
+          "endSec": 908.35
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ang ipatupad ay ang pagpapairal ng batas, utos, o warrant, ang paggawa sa sinabi ng papel. Pormal ito at karaniwan sa balita at sa gobyerno. Pansinin ang panahunan: ipatutupad, para sa mangyayari pa; ipinatupad, para sa nangyari na.",
+          "startSec": 908.35,
+          "endSec": 920.94
+        },
+        {
+          "speaker": "SAM",
+          "text": "Kaiba ito sa sundin. Ang sumusunod ay ang taong sakop ng batas. Ang nagpapatupad ay ang may hawak ng kapangyarihan, ang pulis, ang korte, ang ahensya.",
+          "startSec": 920.94,
+          "endSec": 929.07
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Halimbawa: Ipatutupad ng NBI ang warrant kapag lumabas ang senador. At isa pa: Maganda ang batas, pero kung hindi ipinatutupad, papel lang iyan.",
+          "startSec": 929.07,
+          "endSec": 936.88
+        }
+      ],
+      "startSec": 868.8
+    },
+    {
+      "raw": "SEGMENT SIX — PHILIPPINES",
+      "label": "Philippines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Pilipinas. Lumabas ng pulong ang mga tagabantay ng badyet matapos ibalik ng bicameral committee ang 42.33 bilyong pisong proyekto ng DPWH na walang pangalan. Para sa kanila, ito mismo ang palakasan na ipinangakong wawakasan. Samantala, sinabi ng CIDG, NBI at PNP na ipatutupad nila ang mga warrant laban kina Senador Bato dela Rosa at Loren Legarda kapag dumalo sila sa botohan bukas.",
+          "startSec": 936.88,
+          "endSec": 957.71
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The budget numbers behind that walkout: restoring those unnamed projects takes the Public Works department to 649.06 billion pesos. The medical assistance programme rises to 40.37 billion from 24.23 billion in the executive's proposal, the AICS cash aid programme to 64.24 billion from 33.28 billion, and the TUPAD emergency jobs programme to 25 billion. PhilHealth is cut from 96 billion to 77 billion. Representative Antonio Tinio flagged the DPWH line, and the People's Budget Coalition called it a betrayal of the Senate's position. Ratification is targeted for December 23, and the Palace has no signing date yet.",
+          "startSec": 957.71,
+          "endSec": 991.23
+        },
+        {
+          "speaker": "SAM",
+          "text": "Those aid programmes are the ones critics call soft pork, because legislators can steer who receives the money. Expanding them in an election-cycle budget, while cutting health insurance, is exactly the trade the flood-control scandal was supposed to end.",
+          "startSec": 991.23,
+          "endSec": 1005.97
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The senators story, in English. Ahead of Thursday's Senate vote on Vice President Sara Duterte, law enforcement says it will arrest Bato dela Rosa on the ICC warrant from the drug war and Loren Legarda on a Sandiganbayan warrant over allegedly anomalous solar projects, if either appears in the chamber. The NBI chief says the warrants are enforceable but the bureau will respect the Supreme Court's temporary restraining order covering dela Rosa. The practical point: the Senate makes quorum with 12 senators even without dela Rosa and Jinggoy Estrada, so the vote can proceed. Police are on full alert ahead of rival rallies in Quezon City.",
+          "startSec": 1005.97,
+          "endSec": 1043.1
+        },
+        {
+          "speaker": "SAM",
+          "text": "Business. Vista Land, the Villar family's property developer, has had its bond rating cut 21 notches. It missed a 3.17 billion peso retail bond payment due December 7, and on Saturday PhilRatings downgraded its 6 billion pesos of bonds from PRS Aaa, the top grade, to PRS Ca minus, near default, citing a breach of representation.",
+          "startSec": 1043.1,
+          "endSec": 1062.18
+        },
+        {
+          "speaker": "ALEX",
+          "text": "One report says Vista paid on Monday, the last day of its 5-business-day cure period, using advances from shareholders. PhilRatings hasn't confirmed that or acted since. The next tests: 8.2 billion pesos of notes due December 29, where bank refinancing is reportedly arranged, and a 420 million dollar bond in July 2027. A Aaa issuer missing a retail payment by 8 days and paying with family money is a governance story as much as a credit one, and every Philippine retail bond investor will be repricing what Aaa means.",
+          "startSec": 1062.18,
+          "endSec": 1092.24
+        },
+        {
+          "speaker": "SAM",
+          "text": "Then the macro. Cash remittances in October were 3.268 billion dollars, up 3% year on year and a 10-month high, helped by pre-Christmas sending and a peso near 64. But January to October is up only 2.4%, the slowest pace since the pandemic recovery.",
+          "startSec": 1092.24,
+          "endSec": 1106.64
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That softness matters for tomorrow. The BSP meets on Thursday, and a Reuters poll has about 80% of economists expecting a 25-basis-point hike to 5.75%, then a hold through 2027. The peso closed at 64.08 yesterday, just off its record low of 64.195. The BSP is hiking to defend the currency against a Fed that's still raising rates, while the remittance cushion that usually steadies the peso is growing at its slowest pace in 4 years. That's the bind.",
+          "startSec": 1106.64,
+          "endSec": 1132.72
+        }
+      ],
+      "startSec": 936.9
+    },
+    {
+      "raw": "SEGMENT SEVEN — MANDARIN VOCAB",
+      "label": "Mandarin Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Mandarin vocabulary. The first word is 尚未.",
+          "startSec": 1132.72,
+          "endSec": 1135.33
+        },
+        {
+          "speaker": "ALEX",
+          "text": "尚未 means not yet, something still pending. It's firmly 书面语, the written, official register: you'll see it in ministry statements, court documents, and financial reports. The spoken equivalent is 还没有. Both mean not yet, but 尚未 sounds like an official notice, while 还没有 sounds like a conversation.",
+          "startSec": 1135.33,
+          "endSec": 1153.59
+        },
+        {
+          "speaker": "SAM",
+          "text": "And it's different from 有待, which we taught last week. 有待 means something remains to be done and puts the focus on the task. 尚未 simply states the fact that it hasn't happened yet.",
+          "startSec": 1153.59,
+          "endSec": 1164.5
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Example: 这笔收入尚未下放给地方政府。(This revenue has not yet been handed down to local governments.) And from a company announcement: 交易尚未完成。(The transaction has not yet been completed.)",
+          "startSec": 1164.5,
+          "endSec": 1176.31
+        },
+        {
+          "speaker": "SAM",
+          "text": "The second item is a collocation: 与…挂钩.",
+          "startSec": 1176.31,
+          "endSec": 1178.85
+        },
+        {
+          "speaker": "ALEX",
+          "text": "挂钩 literally means to hook together, like railway carriages. In policy and business language, 与X挂钩 means to link something to X so that one depends on the other. Pay linked to performance is 薪酬与业绩挂钩. It's formal and very common in media and policy documents.",
+          "startSec": 1178.85,
+          "endSec": 1194.88
+        },
+        {
+          "speaker": "SAM",
+          "text": "The contrast is with 联系, which describes any general connection. 挂钩 implies a mechanism: when X moves, the other thing moves with it.",
+          "startSec": 1194.88,
+          "endSec": 1202.94
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Example: 地方财政收入将与当地消费挂钩。(Local fiscal revenue will be linked to local consumption.) And one more: 尽管工资与业绩挂钩，员工还是很满意。(Although pay is tied to performance, the employees are still satisfied.)",
+          "startSec": 1202.94,
+          "endSec": 1216.73
+        }
+      ],
+      "startSec": 1132.7
+    },
+    {
+      "raw": "SEGMENT EIGHT — CHINA",
+      "label": "China",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "消费税征收环节后移，地方收入与消费挂钩，但收入尚未下放。(The consumption tax is moving to the retail stage, linking local revenue to consumption, but the revenue has not yet been handed down.)",
+          "startSec": 1216.73,
+          "endSec": 1228.71
+        },
+        {
+          "speaker": "ALEX",
+          "text": "China announced on Monday that from January 1, the consumption tax on cars, motorcycles, yachts and high-value jewelry will be collected at the point of sale instead of at the factory or the port. The revenue stays with the central government for now, and handing it to local governments will be considered later, depending on regional finances. The rate on some precious metals drops from 10% to 5%.",
+          "startSec": 1228.71,
+          "endSec": 1251.84
+        },
+        {
+          "speaker": "SAM",
+          "text": "Why does the stage of collection matter so much?",
+          "startSec": 1251.84,
+          "endSec": 1254.62
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Because of the hole it's meant to fill. Local governments ran on land sales, and land-sale revenue fell 25.8% in the first 10 months of the year to 1.85 trillion yuan. Taxing at the factory rewards provinces that build plants, which is how China ended up with overcapacity. Taxing at the till rewards provinces where people spend money. That's the two-speed economy in one reform: Beijing is trying to point local incentives from production to consumption.",
+          "startSec": 1254.62,
+          "endSec": 1280.98
+        },
+        {
+          "speaker": "SAM",
+          "text": "But Citi calls it largely revenue-neutral, and more cautious than expected.",
+          "startSec": 1280.98,
+          "endSec": 1285.32
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the catch. The tax moves, the money doesn't, at least not yet. Meanwhile the local-government debt market is under real pressure: average yields on AA-rated onshore bonds rose 27 basis points in November, which Bloomberg data shows was the worst selloff in about 4 years, and onshore issuance by local financing vehicles was the lowest in more than 9 years. And yesterday the central bank set the yuan's daily fixing weaker than expected, at 6.7061, which reads as tolerance for a softer currency after weak November data. A reform that changes incentives without changing cash flows doesn't help a local government that has to roll its debt next quarter.",
+          "startSec": 1285.32,
+          "endSec": 1323.6
+        }
+      ],
+      "startSec": 1216.7
+    },
+    {
+      "raw": "SEGMENT NINE — ARTS & CULTURE",
+      "label": "Arts & Culture",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Arts. In Vienna, the Kunsthistorisches Museum has opened \"Bernini: Painter and Sculptor\" at the Palais Lobkowitz, running until April 4. The centrepiece is a painting most of the art world has never seen.",
+          "startSec": 1323.6,
+          "endSec": 1335.39
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It's called \"Portrait of an Old Man.\" It entered the museum's collection in 1920 as a work by Philippe de Champaigne. It was later proposed as the work of Baciccio, Bernini's protégé, and spent years in storage. The museum now attributes it to Bernini himself, around 1670. Fewer than 20 paintings by Bernini are accepted as authentic, so if this one holds, it adds to a very small group of late works, from a period when he was painting for himself rather than for patrons.",
+          "startSec": 1335.39,
+          "endSec": 1362.8
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the field hasn't signed off yet.",
+          "startSec": 1362.8,
+          "endSec": 1364.88
+        },
+        {
+          "speaker": "ALEX",
+          "text": "No, and that's what makes the show worth watching. A museum attributing a work in its own collection, in a show built around it, has an obvious interest, and the 10 major loans are there partly to make the case through comparison. Seeing it in person next to the sculpted portrait heads is what the scholars will argue over. It's a rare thing: an exhibition whose central question is still open.",
+          "startSec": 1364.88,
+          "endSec": 1385.3
+        },
+        {
+          "speaker": "SAM",
+          "text": "In classical music, the MDR Symphony Orchestra in Leipzig has named Stephanie Childress, 27, as its chief conductor from the 2027-28 season, succeeding Dennis Russell Davies.",
+          "startSec": 1385.3,
+          "endSec": 1394.3
+        },
+        {
+          "speaker": "ALEX",
+          "text": "She'll be the first woman to lead the orchestra and the youngest artistic director in its history. Founded in 1923, it's the oldest radio orchestra in Germany. Childress is Franco-British, was principal guest conductor in Barcelona from 2024 to 2026, and only debuted with this orchestra in May 2025. A 103-year-old German institution choosing a 27-year-old after 1 concert is a deliberate signal. Radio orchestras across Germany are fighting budget cuts and mergers, and choosing a young chief who'll draw a new audience is a way of arguing for the orchestra's future. She opens her tenure in October 2027.",
+          "startSec": 1394.3,
+          "endSec": 1425.69
+        }
+      ],
+      "startSec": 1323.6
+    },
+    {
+      "raw": "SEGMENT TEN — OP-EDS & COMMENTARY",
+      "label": "Op-Eds & Commentary",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Op-eds, and the first fits neatly after our deep dive. Jorge Castañeda, Mexico's former foreign minister, asks in Project Syndicate: is there really a right-wing wave?",
+          "startSec": 1425.69,
+          "endSec": 1434.32
+        },
+        {
+          "speaker": "ALEX",
+          "text": "His steelman: the global right-wing wave story is too easy. It hides the left's wins. Lula took a 4th term in Brazil after narrowly trailing Flávio Bolsonaro in the first round. It also ignores how hard the right finds it to deliver. Milei's re-election next October is far from assured, and the European results are mixed, with setbacks for the left in some places and incumbents holding on in others. Castañeda's point is that voters are punishing whoever governs, not choosing an ideology.",
+          "startSec": 1434.32,
+          "endSec": 1459.76
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the counter-take?",
+          "startSec": 1459.76,
+          "endSec": 1460.85
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Count heads of government and the wave is real, at least in Latin America: José Antonio Kast in Chile, Rodrigo Paz ending about 20 years of socialist rule in Bolivia, a right turn in Honduras. Castañeda's best evidence, Kast's approval falling from about 50% to under 30%, proves the right struggles to govern, not that voters haven't moved right. And the anti-incumbent story and the right-wing story can both be true: the right is simply the opposition in more places. Lisnard is a good example: he's anti-incumbent and on the right, and his rise fits both explanations.",
+          "startSec": 1460.85,
+          "endSec": 1490.43
+        },
+        {
+          "speaker": "SAM",
+          "text": "The second piece is from Yi Fuxian, the University of Wisconsin demographer, also in Project Syndicate, titled \"AI's Lost Generations.\"",
+          "startSec": 1490.43,
+          "endSec": 1497.41
+        },
+        {
+          "speaker": "ALEX",
+          "text": "His argument: the productivity gains from AI hide a demographic cost. He argues AI is likely to accelerate fertility decline, with an effect that could rival industrialisation or the contraceptive pill, and that it erodes the very population base that economies, and AI's own future demand, depend on. He has long argued China's fertility rate will struggle to stabilise even around 0.8. The wider debate adds companion chatbots competing with dating and marriage, and China has already restricted chatbots designed to foster emotional dependency.",
+          "startSec": 1497.41,
+          "endSec": 1525.69
+        },
+        {
+          "speaker": "SAM",
+          "text": "The counter-take is about timing.",
+          "startSec": 1525.69,
+          "endSec": 1527.4
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Fertility was falling across East Asia for decades before generative AI, so it's hard to assign AI a causal role. AI could also lower the cost of raising a child, through cheaper care, tutoring and healthcare, and help economies cope with a shrinking workforce, which is the exact problem he's worried about. And it's fair to note that Yi has described almost every fertility trend as inevitable for 20 years. On China, he has often been right on direction and too early on magnitude. The essay is a useful warning, but a weak forecast.",
+          "startSec": 1527.4,
+          "endSec": 1555.11
+        }
+      ],
+      "startSec": 1425.7
+    },
+    {
+      "raw": "SEGMENT ELEVEN — ONE GOOD THING",
+      "label": "One Good Thing",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "One good thing. In Yannan village, in the hills above Yueqing in Zhejiang province, an 86-year-old woman refused to move to town. She wanted to stay in her mountain home, but the path was too steep for her to walk.",
+          "startSec": 1555.11,
+          "endSec": 1566.18
+        },
+        {
+          "speaker": "ALEX",
+          "text": "So her 5 children, led by her daughter Huang Zhulian, who is 58, built her a staircase. From August to October they hand-poured 430 steps up the cliff, in 11 switchbacks, mixing the concrete on site. Their mother put in 50,000 yuan of her own savings.",
+          "startSec": 1566.18,
+          "endSec": 1579.16
+        },
+        {
+          "speaker": "SAM",
+          "text": "Huang said that when they were small, their mother held their hands on the way down the mountain, and now it's their turn to hold hers. Herb gatherers and hikers use the stairs too.",
+          "startSec": 1579.16,
+          "endSec": 1588.52
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the show. Thanks for riding with us. We'll see you tomorrow on The Morning Commute.",
+          "startSec": 1588.52,
+          "endSec": 1593.17
+        }
+      ],
+      "startSec": 1555.1
+    }
+  ]
+}

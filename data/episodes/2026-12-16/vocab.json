@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-16",
+ "cards": [
+  {
+   "id": "2026-12-16-tl-1",
+   "lang": "Tagalog",
+   "word": "palakasan",
+   "pinyin": "",
+   "pronunciation": "pa-la-KA-san",
+   "tones": "",
+   "meaning": "favoritism; patronage — a system where who you know, not merit or need, gets you the money or the post",
+   "example": "Kapag walang pangalan ang proyekto sa badyet, bukas ang pinto sa palakasan.",
+   "examplePinyin": "",
+   "exampleMeaning": "When a project in the budget has no name, the door is open to patronage.",
+   "note": "Mabigat at negatibo; ginagamit sa editoryal at sa kuwentuhan. Iba sa 'suhol' (isang tiyak na pabayad kapalit ng pabor) — ang palakasan ay ang buong kalakaran ng koneksyon.",
+   "tiesTo": "Budget watchdogs walk out over restored unnamed DPWH projects and soft pork"
+  },
+  {
+   "id": "2026-12-16-tl-2",
+   "lang": "Tagalog",
+   "word": "ipatupad",
+   "pinyin": "",
+   "pronunciation": "i-pa-tu-PAD",
+   "tones": "",
+   "meaning": "to enforce; to implement (a law, order or warrant)",
+   "example": "Ipatutupad ng NBI ang warrant kapag lumabas ang senador.",
+   "examplePinyin": "",
+   "exampleMeaning": "The NBI will enforce the warrant if the senator shows up.",
+   "note": "Pormal, pang-balita at pang-gobyerno. Ipatutupad (gagawin pa) vs ipinatupad (nagawa na). Iba sa 'sundin': ang sumusunod ay sakop ng batas; ang nagpapatupad ay may kapangyarihan.",
+   "tiesTo": "Law enforcement vows to arrest dela Rosa and Legarda on the eve of the Duterte vote"
+  },
+  {
+   "id": "2026-12-16-zh-1",
+   "lang": "Mandarin",
+   "word": "尚未",
+   "pinyin": "shàngwèi",
+   "pronunciation": "shahng-way",
+   "tones": "4 · 4",
+   "meaning": "not yet; still pending",
+   "example": "这笔收入尚未下放给地方政府。",
+   "examplePinyin": "Zhè bǐ shōurù shàngwèi xiàfàng gěi dìfāng zhèngfǔ.",
+   "exampleMeaning": "This revenue has not yet been handed down to local governments.",
+   "note": "书面语 — ministry statements, court filings, company announcements (交易尚未完成). Spoken equivalent: 还没(有). Contrast 有待 (focuses on the task remaining to be done); 尚未 simply states it hasn't happened.",
+   "tiesTo": "China moves the consumption tax to the retail stage"
+  },
+  {
+   "id": "2026-12-16-zh-2",
+   "lang": "Mandarin",
+   "word": "与…挂钩",
+   "pinyin": "yǔ…guàgōu",
+   "pronunciation": "yoo…gwah-go",
+   "tones": "3 · 4 · 1",
+   "meaning": "to link X to Y so that one depends on the other",
+   "example": "地方财政收入将与当地消费挂钩。",
+   "examplePinyin": "Dìfāng cáizhèng shōurù jiāng yǔ dāngdì xiāofèi guàgōu.",
+   "exampleMeaning": "Local fiscal revenue will be linked to local consumption.",
+   "note": "Formal / media register; literally 'hook together' like rail carriages. Pattern: A与B挂钩 (薪酬与业绩挂钩). Contrast 联系 (any general connection) — 挂钩 implies a mechanism: when B moves, A moves.",
+   "tiesTo": "China moves the consumption tax to the retail stage"
+  }
+ ]
+}

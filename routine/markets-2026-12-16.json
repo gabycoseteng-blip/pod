@@ -1,0 +1,18 @@
+{ "date": "2026-12-16", "asOf": "Tuesday, December 15 close",
+  "groups": [
+    {"name": "US Indices", "rows": [
+      {"label": "S&P 500", "value": "6,893.46", "change": "-1.30%", "dir": "down"},
+      {"label": "Nasdaq Composite", "value": "23,106.43", "change": "-0.87%", "dir": "down"},
+      {"label": "Dow Jones", "value": "47,713.51", "change": "-1.62%", "dir": "down"},
+      {"label": "Russell 2000", "value": "2,585.55", "change": "-1.34%", "dir": "down"} ]},
+    {"name": "Global Indices", "rows": [
+      {"label": "FTSE 100", "value": "10,604.86", "change": "-1.42%", "dir": "down"},
+      {"label": "DAX", "value": "25,141.77", "change": "-0.85%", "dir": "down"} ]},
+    {"name": "Rates", "rows": [{"label": "UST 10Y", "value": "4.83%", "change": "-2 bps", "dir": "down"}]},
+    {"name": "Commodities", "rows": [
+      {"label": "Brent", "value": "83.17", "change": "-1.9%", "dir": "down"},
+      {"label": "WTI", "value": "76.08", "change": "-1.9%", "dir": "down"} ]},
+    {"name": "FX", "rows": [
+      {"label": "USD/PHP", "value": "64.08", "change": "-0.10", "dir": "down"},
+      {"label": "USD/JPY", "value": "161.8", "change": "+0.2%", "dir": "up"} ]} ],
+  "note": "Prior-session close (Tuesday) — hand-compiled from AP/Reuters/CNBC wraps; FMP unavailable. Asian index levels and gold omitted (closing levels unverified)." }

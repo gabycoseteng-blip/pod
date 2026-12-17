@@ -1,0 +1,605 @@
+{
+  "date": "2026-12-17",
+  "title": "Thursday, December 17, 2026",
+  "day": "Thursday",
+  "audio": "https://pub-d6fd5a517bd2450893d1f6eef792a2b4.r2.dev/2026-12-17.mp3",
+  "durationSec": 1676,
+  "segments": [
+    {
+      "raw": "COLD OPEN",
+      "label": "Cold Open",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Good morning, this is The Morning Commute. Thursday, December 17. I'm Sam.",
+          "startSec": 0.0,
+          "endSec": 4.22
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And I'm Alex. We start in southern Syria, where an Israeli artillery shell has hit a United Nations peacekeeping post inside the buffer zone on the Golan frontier.",
+          "startSec": 4.22,
+          "endSec": 13.52
+        }
+      ],
+      "startSec": 0.0
+    },
+    {
+      "raw": "SEGMENT ONE — HEADLINES",
+      "label": "Headlines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "The post belonged to UNDOF, the observer force that has patrolled the line between Israel and Syria since 1974, and the soldiers hit were Nepali. Secretary-General Guterres says 2 peacekeepers were killed and 12 wounded; several outlets, including Reuters, are reporting 4 dead. The Israeli military says the post was struck inadvertently, and Prime Minister Eisenkot has ordered an investigation.",
+          "startSec": 13.52,
+          "endSec": 36.16
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The timing is what makes this more than a tragic accident. UNDOF's mandate expires on December 31, and the Security Council votes on the renewal this week. Israeli troops have been sitting inside the buffer zone since late 2024, Damascus is now formally demanding they leave, and Nepal has called the strike utterly unacceptable. So a routine 6-month rollover has become a vote on whether the Council is willing to say anything about Israel's presence in a zone the force was created to keep empty. Expect the renewal to pass, but watch the language: if the text names the Israeli deployment, that's a shift Washington has spent 2 years preventing.",
+          "startSec": 36.16,
+          "endSec": 73.11
+        },
+        {
+          "speaker": "SAM",
+          "text": "Same building, different problem. The Council's 11th straw poll for the next Secretary-General ended in deadlock on Tuesday. Rebeca Grynspan of Costa Rica had 10 encourage votes but 2 discourage votes from permanent members, which is effectively a veto. Lana Nusseibeh, backed by the United Arab Emirates, had 8 encourage and 1 discourage. Friday is the Council's last working day before the holidays, and Guterres leaves on December 31.",
+          "startSec": 73.11,
+          "endSec": 98.03
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Which means the UN is likely to start 2027 with a caretaker. The Charter is silent on what happens when there's no successor; the nearest precedent is 1961, when U Thant was appointed acting Secretary-General after Dag Hammarskjöld died. An acting chief, a liquidity crisis that has already forced hiring freezes, and wars in Ukraine, Sudan and the Gulf is not the institution anyone wanted heading into next year.",
+          "startSec": 98.03,
+          "endSec": 121.65
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the Gulf is where the shipping war is widening. At least 9 vessels have been hit in and around the Strait of Hormuz in the 4 days to Wednesday, and the Revolutionary Guards say 4 more tankers caught fire on Wednesday alone, 2 of them during ship-to-ship transfers and 2 that Tehran says struck mines. The attacks have spread to Iraqi waters off Basra and as far as the Gulf of Aden near Djibouti. None of the ships has been independently identified, and Central Command said only last Saturday that the main lanes were clear of mines.",
+          "startSec": 121.65,
+          "endSec": 152.33
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The geography is the new part. Iran is hitting just as Hormuz flows had recovered to pre-war levels, and spreading the attacks to Basra and the Red Sea approaches means insurers can no longer price one choke point; they're pricing a whole basin. That's what you saw in Brent yesterday, and we'll come to the number in a moment.",
+          "startSec": 152.33,
+          "endSec": 170.98
+        }
+      ],
+      "startSec": 13.5
+    },
+    {
+      "raw": "SEGMENT ONE — U.S. BUSINESS",
+      "label": "U.S. Business",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "To US business, and a deal that tells you where the tariff money is going. Apple is paying Micron 8.5 billion dollars to produce LPDDR5X memory for Apple's in-house 5G modems at Micron's plant in Manassas, Virginia. It's the first time that type of memory will be made in the United States. Output runs from 2028 to beyond 2030, Micron adds more than 1 billion dollars of capex there, taking the Virginia total past 3.5 billion, and about 3,100 jobs. Apple says the money comes out of its tariff refunds.",
+          "startSec": 170.98,
+          "endSec": 199.72
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That last line is the tell. Apple is recycling refunds into an onshore supply commitment that also happens to look excellent in Washington, and Micron gets a multi-year take-or-pay style anchor customer the day before it reports. Micron rose 7.9% and dragged the whole chip complex with it: AMD up more than 9%, Nvidia up 3.4%. The test comes tonight, when Micron's fiscal first quarter lands after the close with options implying an 8% move either way.",
+          "startSec": 199.72,
+          "endSec": 225.55
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the other end of the economy. Lennar's fiscal fourth quarter was a clean miss: adjusted earnings of 79 cents a share against roughly 1 dollar 43 expected, revenue of 7.65 billion against about 8.7 billion, and deliveries of 19,448 homes, down 16% and below the company's own guidance of 22,000 to 23,000. Orders fell 20%, and gross margin on home sales was 12.2%, against 17% a year ago. The guide for next quarter is around 11%. The chief executive said the market had continued to materially deteriorate, and the stock fell as much as 9% after hours, below its 52-week low.",
+          "startSec": 225.55,
+          "endSec": 258.57
+        }
+      ],
+      "startSec": 171.0
+    },
+    {
+      "raw": "SEGMENT ONE — INTERNATIONAL BUSINESS & POLITICS",
+      "label": "International Business & Politics",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Brussels. The European Union and India signed their free trade agreement on Wednesday, after roughly 20 years of on-and-off talks. Narendra Modi, Ursula von der Leyen and António Costa were in the room. The deal removes or cuts tariffs on 96.6% of EU goods exports to India; India says 99.5% of its own exports by value get preferential access. Wine duties fall from 150% to between 20 and 30%, and car tariffs from as high as 110% to 10% within quotas.",
+          "startSec": 258.57,
+          "endSec": 284.41
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The cars and wine are the headline; the politics is the story. The European Parliament still has to consent, so the cuts realistically arrive around the middle of 2027, and Indian opposition parties are already warning about steel, pharmaceuticals and autos. But for Brussels, signing the year's biggest trade pact covering about 2 billion people is a statement that it can still close deals while Washington runs trade by tariff letter. It also landed on a day when the EU summit itself was cut to a dinner and talks on the 2028 to 2034 budget were pushed to January because Spain has only a caretaker government.",
+          "startSec": 284.41,
+          "endSec": 319.43
+        },
+        {
+          "speaker": "SAM",
+          "text": "And in Chile, the central bank raised rates by 25 basis points to 4.75%, even though the OECD expects the economy to shrink 0.6% this year. The bank sees inflation around 5% in the coming months and has pushed its return to the 3% target out to mid-2028. Separately, the UN's Latin America commission cut its regional growth forecast for 2026 to 1.9% from 2.2%. A hike into a contraction is a stagflation call, and Chile is now making the same bet the Fed did last week.",
+          "startSec": 319.43,
+          "endSec": 346.23
+        }
+      ],
+      "startSec": 258.6
+    },
+    {
+      "raw": "SEGMENT TWO — MARKET OVERVIEW",
+      "label": "Market Overview",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Markets. The number that clears the bar is oil: Brent rose 3.6% to 86 dollars 18, and traded near 88 dollars early this morning.",
+          "startSec": 346.23,
+          "endSec": 353.53
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Two catalysts stacked on each other: the tanker strikes we just discussed, and a surprise draw in US crude inventories. What matters for the rest of the tape is that an oil spike now is an inflation problem layered onto central banks that are already hiking. The dollar index rose to its highest since March 2025, and the euro lost nearly 1% against it, because markets think the Fed will keep its rates above everyone else's; a January hike is priced at better than 80%.",
+          "startSec": 353.53,
+          "endSec": 380.8
+        },
+        {
+          "speaker": "SAM",
+          "text": "US equities bounced after a 5-day slide, led by the chip rally, while London and Frankfurt fell, with the DAX closing back below 25,000. It's all on the Markets tab. Tokyo is the overnight standout: the Nikkei rose about 3%, its best day in 3 weeks.",
+          "startSec": 380.8,
+          "endSec": 395.22
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The interesting thing today is the calendar. The Bank of England decides at noon London time, with a hike to 4.25% about 80% priced even after UK inflation cooled to 3.6%. The ECB follows with what would be its third hike of the year, and the Bank of Japan decides tomorrow. My read: the market has stopped asking whether central banks will tighten into weakness and started asking which one blinks first. With oil at 86 dollars, nobody blinks this week. And the Philippines has already gone, which we'll get to.",
+          "startSec": 395.22,
+          "endSec": 424.86
+        }
+      ],
+      "startSec": 346.2
+    },
+    {
+      "raw": "SEGMENT THREE — DEEP DIVE",
+      "label": "Deep Dive",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Our deep dive this morning comes from The Economist. This week's Schumpeter column, called Why nobody wants luxury stocks this Christmas, has the columnist walking up Madison Avenue to work out why owning luxury stocks has become, in the column's words, the most masochistic thing an investor can do.",
+          "startSec": 424.86,
+          "endSec": 442.23
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And the market wrote the column a fresh paragraph the same day. On Wednesday the STOXX Luxury 10 index fell 2.6% to its lowest level since November 2022, which leaves it almost 40% below its record from early 2025. Brunello Cucinelli dropped around 8%. Burberry, Kering and EssilorLuxottica were each down more than 3%, Moncler 2.6%, and LVMH fell to around 358 euros, a 6-year low. Over just the last month, Kering is down 16%, Hermès 13% and LVMH 10%.",
+          "startSec": 442.23,
+          "endSec": 468.46
+        },
+        {
+          "speaker": "SAM",
+          "text": "And what's striking is that it isn't just cheap: it's cheap and nobody is buying. LVMH trades at about 16 times forward earnings, near the bottom of its 10-year range. Usually that's where the value crowd steps in.",
+          "startSec": 468.46,
+          "endSec": 480.85
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Because the analyst flow is still pointing down. This week Morgan Stanley and Banca Akros cut targets on Kering, Moncler and Ferragamo, AlphaValue cut LVMH from 512 euros to 442, and Bernstein flagged that US demand has weakened since mid-November while China has deteriorated further. America was supposed to be the one region holding up this year.",
+          "startSec": 480.85,
+          "endSec": 501.06
+        },
+        {
+          "speaker": "SAM",
+          "text": "So what is actually happening to the business? The blurb talks about experiences.",
+          "startSec": 501.06,
+          "endSec": 505.74
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the structural point, and the Bain-Altagamma numbers from November make it concrete. Total luxury spending this year is about 1.53 trillion euros, roughly flat to up 2%. Personal luxury goods, the bags, clothes and watches, come to about 367 billion. But the experiential side, hotels, fine dining, wine, cruises, jets and yachts, is now about 533 billion and the fastest-growing part. People with money are buying a week in Lapland, not another handbag.",
+          "startSec": 505.74,
+          "endSec": 532.44
+        },
+        {
+          "speaker": "SAM",
+          "text": "And the number of people buying at all is shrinking. Bain says the luxury consumer base fell from about 330 million to 315 million. The ones who remain spend more, but 15 million customers walking away is the aspirational buyer giving up.",
+          "startSec": 532.44,
+          "endSec": 546.22
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And Bain is unusually blunt about why. After years of price increases well above inflation, aspirational shoppers feel, Bain's word, betrayed, and there's now a complete void at the entry price points. The industry spent 2021 to 2024 raising prices on the assumption that scarcity was infinite and the customer had no alternative. The customer found two alternatives: experiences, and the resale market.",
+          "startSec": 546.22,
+          "endSec": 569.55
+        },
+        {
+          "speaker": "SAM",
+          "text": "Which is the line in the blurb about the second-hand brand on Hermès's tail.",
+          "startSec": 569.55,
+          "endSec": 573.95
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The most likely reference is the Rebag Clair report out on December 9, which tracks how much of its retail price a bag keeps on resale. Goyard now tops the ranking at 121%, just ahead of Hermès at 120%. A year ago Hermès was at 138%, so that's an 18-point fall in 12 months. The Row crossed 100% for the first time. And the icon itself is softening: according to Bernstein data reported by Reuters, a Birkin 25's resale premium has fallen from about 2.6 times retail at the 2022 peak to about 1.7 times by the third quarter of this year.",
+          "startSec": 573.95,
+          "endSec": 605.04
+        },
+        {
+          "speaker": "SAM",
+          "text": "That's the scarcity premium visibly leaking out. If the Birkin is just a very expensive bag rather than a store of value, the investment case changes.",
+          "startSec": 605.04,
+          "endSec": 613.73
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Exactly the case UBS made in October when it cut Hermès to sell and took its target from 1,695 euros to 1,168. The argument was that the scarcity effect is fading and Hermès is turning into a cyclical company like the rest. That's the heart of the masochism line. For a decade, luxury stocks sold on three promises: pricing power, the Chinese middle class, and scarcity that made the product a quasi-asset. Pricing power is now exhausted, China is growing about 1%, and the resale market is publishing a daily mark-to-market on the scarcity.",
+          "startSec": 613.73,
+          "endSec": 645.05
+        },
+        {
+          "speaker": "SAM",
+          "text": "Steelman the bulls, though. Jewellery is still growing 8 to 10%, Richemont has held up, and the Americas grew 7 to 9% this year in Bain's numbers. That's not a dying industry.",
+          "startSec": 645.05,
+          "endSec": 655.18
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Fair, and it's why the sector is splitting rather than collapsing. Hard luxury, jewellery and watches, and the very top clients are fine. The problem is that the big houses built their valuations on the middle of the pyramid, the aspirational buyer who bought one bag a year, and that's the customer who left. Whoever wins next is the house that rebuilds an entry point without cheapening the brand, and nobody has shown how to do that yet.",
+          "startSec": 655.18,
+          "endSec": 680.66
+        },
+        {
+          "speaker": "SAM",
+          "text": "There's a link to the rest of today's show, too. Lennar is cutting prices to move homes, luxury houses can't cut prices without breaking the spell, and both are discovering the same thing: the premium they charged was borrowed from a cycle that's over.",
+          "startSec": 680.66,
+          "endSec": 695.25
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And for anyone holding these stocks over Christmas, the uncomfortable point is that a cheap multiple isn't a catalyst. Until resale prices stop falling and the entry customer comes back, 16 times earnings can easily become 13.",
+          "startSec": 695.25,
+          "endSec": 708.33
+        }
+      ],
+      "startSec": 424.9
+    },
+    {
+      "raw": "SEGMENT FOUR — ENERGY / DATA CENTERS / UTILITIES",
+      "label": "Energy / Data Centers / Utilities",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Energy, and the lead is a warning PJM has never issued in public before.",
+          "startSec": 708.33,
+          "endSec": 712.5
+        },
+        {
+          "speaker": "ALEX",
+          "text": "PJM told the Associated Press it may have to curtail data centers on the hottest days of summer 2027 to avoid rolling blackouts around Washington: parts of Maryland, northern Virginia and the District. PJM has held Department of Energy emergency authority since earlier this year to order large loads onto their backup generation, and it has never used it. Chief executive David Mills said doing so typically involves running diesel backups. The head of system operations, Dave Souder, put it plainly: we need to get the transmission and generation built.",
+          "startSec": 712.5,
+          "endSec": 745.65
+        },
+        {
+          "speaker": "SAM",
+          "text": "So a grid operator is naming data center load shed as its planned reliability tool for a specific zone, in Data Center Alley of all places.",
+          "startSec": 745.65,
+          "endSec": 753.96
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And the second-order read is commercial. If the firm interconnection you signed in northern Virginia can be curtailed onto diesel during a heat wave, then firm service is worth less than everyone priced it at, and genuinely flexible load, the operator that can ride through on its own batteries or shift compute, becomes worth more. It also hands ammunition to the 13 PJM governors pushing for more control over the organisation's board. And it lands days before the base residual auction for 2029 to 2030 posts on December 22, with a collar of about 182 to 338 dollars per megawatt-day. The market monitor reckons this auction adds another 5 to 10 billion dollars in data center driven costs, on top of 29.4 billion over the last 4 auctions.",
+          "startSec": 753.96,
+          "endSec": 798.28
+        },
+        {
+          "speaker": "SAM",
+          "text": "The financing story of the day: Fervo Energy has a 4.8 billion dollar conditional loan commitment from the Department of Energy for its Cape Station geothermal project in Beaver County, Utah. That's 4.3 billion for project costs plus up to 500 million of capitalised interest, for 1 gigawatt.",
+          "startSec": 798.28,
+          "endSec": 815.72
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The structure is what interests me. There's a separate 2.9 billion dollar tranche reserved for a 600 megawatt expansion, which Fervo has to elect by September 30, 2027, and that lines up neatly with Google's option to add about 600 megawatts on top of its existing 396 megawatt power purchase agreement. The 8-K puts phase 1 capex at about 7,000 dollars per kilowatt, with phase 2 guided to about 5,500. Fervo's parent guarantee is capped at just 60 million dollars. It is conditional and may not close, but a 1,500 dollar per kilowatt learning curve between phases is the number enhanced geothermal needed to show.",
+          "startSec": 815.72,
+          "endSec": 852.46
+        },
+        {
+          "speaker": "SAM",
+          "text": "Next, Wired reports that Meta will miss its target for self-built data center capacity this year: 2.1 gigawatts across about 30 sites it builds itself rather than leases. At an internal review in mid-October the shortfall was 847 megawatts, about 40%, with 659 megawatts held up by what Meta calls blockers: specification changes, late purchase orders and supplier backlogs. The gap has since narrowed to around 300 megawatts, and the company says it isn't massively short.",
+          "startSec": 852.46,
+          "endSec": 880.71
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The useful detail is the cause. That's not a power shortfall; it's execution: procurement, switchgear lead times, design churn. The industry talks about power as the binding constraint, but at Meta's scale, the ability to place orders on time and freeze a design is binding first.",
+          "startSec": 880.71,
+          "endSec": 897.44
+        },
+        {
+          "speaker": "SAM",
+          "text": "Today's regulatory calendar: FERC's open meeting this morning has PJM co-location rehearing on the agenda, item E-1, with 7 requests for rehearing of the June co-location order, plus PJM's large-load dockets, including a proposed Fast Energization Process.",
+          "startSec": 897.44,
+          "endSec": 912.73
+        },
+        {
+          "speaker": "ALEX",
+          "text": "In MISO, FERC sent deficiency letters on the large-load fast-track proposal, which would study loads of 250 megawatts or more paired with contracted generation, with firm offtake and full site control required. Meanwhile MISO's expedited resource program accepted 47 projects, about 28 gigawatts and mostly gas, in its fourth cycle, and MISO forecasts data center peak demand rising from 1.2 gigawatts this year to 20.5 gigawatts in 2030. And tomorrow, final bids are due in Dominion's Virginia request for up to 7.3 gigawatts of dispatchable generation. Dominion reports 47 gigawatts of contracted data center demand. Put that next to PJM's curtailment warning and you have the whole problem in 2 numbers.",
+          "startSec": 912.73,
+          "endSec": 954.91
+        }
+      ],
+      "startSec": 708.3
+    },
+    {
+      "raw": "SEGMENT FIVE — TAGALOG VOCAB",
+      "label": "Tagalog Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Bokabularyong Tagalog. Ang unang salita ngayong umaga ay patalsikin.",
+          "startSec": 954.91,
+          "endSec": 958.97
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ang patalsikin ay ang pag-alis sa isang tao mula sa kanyang puwesto nang sapilitan, hindi dahil kusa siyang umalis. Mabigat ang salitang ito. Kapag sinabing pinatalsik, may kapangyarihang nagpasya, at walang pagpipilian ang inalis.",
+          "startSec": 958.97,
+          "endSec": 972.77
+        },
+        {
+          "speaker": "SAM",
+          "text": "Iba ito sa magbitiw. Ang nagbibitiw ay kusang umaalis; ang pinatalsik ay inalis ng iba. Iba rin sa sibakin, na mas pang-araw-araw at kadalasang ginagamit sa trabaho, gaya ng sinibak ang empleyado. Ang patalsikin ay mas malakas at mas pampulitika: pinatalsik ang diktador, pinatalsik sa partido.",
+          "startSec": 972.77,
+          "endSec": 990.33
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Halimbawa: Hindi lang pinatalsik sa puwesto ang opisyal; ipinagbawal pa siyang tumakbo habambuhay. Pansinin ang anyo: patalsikin kung gagawin pa, pinatalsik kung nangyari na, at napatalsik kung ang diin ay sa taong nawalan ng puwesto.",
+          "startSec": 990.33,
+          "endSec": 1004.31
+        },
+        {
+          "speaker": "SAM",
+          "text": "Ang ikalawang salita ay tumupad. Ang tumupad ay ang pagsasakatuparan ng isang pangako, kasunduan o tungkulin, ang paggawa ng ipinangako mo.",
+          "startSec": 1004.31,
+          "endSec": 1012.61
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Karaniwan itong may kasamang sa: tumupad sa pangako, tumupad sa kontrata, tumupad sa tungkulin. Pormal ito at madalas marinig sa balita at sa negosyo. Ang kabaligtaran ay hindi tumupad o sumira sa pangako. Iba ito sa sumunod: ang sumusunod ay sumusunod sa utos ng iba, pero ang tumutupad ay nagbabayad ng sarili niyang obligasyon.",
+          "startSec": 1012.61,
+          "endSec": 1032.32
+        },
+        {
+          "speaker": "SAM",
+          "text": "Halimbawa: Sa wakas ay tumupad ang kumpanya sa obligasyon nito sa mga may-hawak ng bono, kahit lampas na sa takdang araw. At kapag tinupad mo na, tapos na; kapag tutuparin pa lang, pangako pa rin.",
+          "startSec": 1032.32,
+          "endSec": 1044.03
+        }
+      ],
+      "startSec": 954.9
+    },
+    {
+      "raw": "SEGMENT SIX — PHILIPPINES",
+      "label": "Philippines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Pilipinas. Pinatalsik ng Senado bilang impeachment court si Bise Presidente Sara Duterte, matapos siyang hatulang nagkasala sa ikalawang artikulo, tungkol sa hindi maipaliwanag na yaman at maling deklarasyon sa kanyang SALN.",
+          "startSec": 1044.03,
+          "endSec": 1057.41
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Labinlima ang bumoto ng guilty, apat ang pumabor sa pagpapawalang-sala, at isa ang nag-abstain, ayon sa bilang ng Rappler at Inquirer. Labing-apat ang kailangan, kaya isang boto lang ang sobra. Bukod sa pagkatanggal sa puwesto, habambuhay na rin siyang hindi makahahawak ng anumang pampublikong katungkulan.",
+          "startSec": 1057.41,
+          "endSec": 1075.75
+        },
+        {
+          "speaker": "SAM",
+          "text": "The arithmetic is the story. The court set the threshold at 14, two-thirds of the 20 senators ruled able to sit, after 4 were deemed unable to take part, and the Supreme Court rejected her challenge to that threshold on December 9. The 4 votes to acquit came from Bong Go, Imee Marcos, Robin Padilla and Camille Villar. Alan Peter Cayetano, who had pushed for a mistrial, abstained, and the surprise was his sister Pia Cayetano, long a Duterte ally, voting guilty. One caveat: the Manila Times has the tally at 14 to 4 to 1, so the margin may be even thinner.",
+          "startSec": 1075.75,
+          "endSec": 1109.1
+        },
+        {
+          "speaker": "ALEX",
+          "text": "She's the first vice president in Philippine history to be removed. She has again called it political persecution by the Marcos administration, and her only remaining route is the Supreme Court, which has just ruled against her on the main procedural point. The bigger consequence is for 2028: the perpetual disqualification removes the presumptive Duterte candidate from the race, and the vacancy goes to President Marcos, who nominates a new vice president for confirmation by a majority of both houses. He now picks the person standing nearest the presidency for the rest of his term.",
+          "startSec": 1109.1,
+          "endSec": 1144.12
+        },
+        {
+          "speaker": "SAM",
+          "text": "The other big decision came from the central bank. The Bangko Sentral raised its policy rate by 25 basis points to 5.75%, its 5th straight hike and 150 basis points of tightening since April. 19 of 22 economists in BusinessWorld's poll expected it.",
+          "startSec": 1144.12,
+          "endSec": 1158.91
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The forecast is the interesting part. November inflation was 7.4%, down from 7.8%, but core is stuck at 5.4%, well above the 2 to 4% target. The bank cut its 2027 inflation forecast to 5.2% from 6%, and Governor Remolona said a pause in the first half of 2027 is in the realm of possibility. That's a central bank signalling the top while GDP growth was just 2.1% in the third quarter. UOB still expects one more hike to 6% in the first quarter. The peso, which is down more than 8% this year, slipped back to around 64 to the dollar.",
+          "startSec": 1158.91,
+          "endSec": 1190.77
+        },
+        {
+          "speaker": "SAM",
+          "text": "And a postscript to the Vista Land bond scare. The Villar-group developer has completed payment on its 3.17 billion peso retail bonds, which matured on December 7, just inside a grace period that ended on December 15. It did, in the end, honour the bonds, but PhilRatings had already cut the issue all the way from triple-A to Ca minus, and trading in its 2027 and 2028 bonds has been halted since December 9. A developer that pays on the last day of grace doesn't get its rating back overnight, and there are 2.83 billion pesos of bonds due in 2028.",
+          "startSec": 1190.77,
+          "endSec": 1223.58
+        },
+        {
+          "speaker": "ALEX",
+          "text": "On the budget, both chambers are expected to ratify the 7.2 trillion peso 2027 spending bill on December 23, with the President expected to sign it by January 1. No storm signals are up this morning.",
+          "startSec": 1223.58,
+          "endSec": 1235.45
+        }
+      ],
+      "startSec": 1044.0
+    },
+    {
+      "raw": "SEGMENT SEVEN — MANDARIN VOCAB",
+      "label": "Mandarin Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Mandarin vocabulary. The first word is 跌破.",
+          "startSec": 1235.45,
+          "endSec": 1238.14
+        },
+        {
+          "speaker": "ALEX",
+          "text": "跌破 means to fall through a level, to break below a threshold. It's the finance desk's word for a line being crossed on the way down, and it almost always takes a number or a 关口, a psychological level, as its object. 跌破1.5%, 跌破7, 跌破发行价, below the issue price. It's neutral-to-formal; you'll see it in every market headline.",
+          "startSec": 1238.14,
+          "endSec": 1258.59
+        },
+        {
+          "speaker": "SAM",
+          "text": "The contrast is with 下跌, which just means to fall. 下跌 describes the movement; 跌破 describes the moment a meaningful line gives way. The mirror image is 突破, to break through on the way up.",
+          "startSec": 1258.59,
+          "endSec": 1270.45
+        },
+        {
+          "speaker": "ALEX",
+          "text": "中国十年期国债收益率首次跌破1.5%。(China's 10-year government bond yield fell below 1.5% for the first time.)",
+          "startSec": 1270.45,
+          "endSec": 1277.4
+        },
+        {
+          "speaker": "SAM",
+          "text": "The second is a connective: 就算…也. It means even if, and it's the spoken, 口语 counterpart to the more formal 即使…也. Same structure: 就算 introduces a hypothetical concession, and 也 delivers the result that holds regardless.",
+          "startSec": 1277.4,
+          "endSec": 1291.45
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The register is the point. In a written policy report you'd see 即使; in conversation, on a trading floor, in a podcast, people say 就算. It also carries a little more attitude, a sense of even so, it won't matter.",
+          "startSec": 1291.45,
+          "endSec": 1304.36
+        },
+        {
+          "speaker": "SAM",
+          "text": "就算利率再低，企业也不愿意借钱。(Even if rates go lower still, companies won't want to borrow.)",
+          "startSec": 1304.36,
+          "endSec": 1310.51
+        }
+      ],
+      "startSec": 1235.5
+    },
+    {
+      "raw": "SEGMENT EIGHT — CHINA",
+      "label": "China",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "中国十年期国债收益率跌破1.5%；就算央行明年降息，私营企业也未必愿意借钱。(China's 10-year yield has fallen below 1.5%; even if the central bank cuts rates next year, private firms may not want to borrow.)",
+          "startSec": 1310.51,
+          "endSec": 1323.74
+        },
+        {
+          "speaker": "SAM",
+          "text": "The yield hit a record low of 1.49% on Tuesday and has stayed there, with the 30-year near 1.94%. Bets on easing picked up after last week's policy meetings promised a range of monetary tools for 2027, meaning reserve-requirement and interest-rate cuts. BNP Paribas sees a decent chance of a 10 basis point policy-rate cut.",
+          "startSec": 1323.74,
+          "endSec": 1343.01
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The level is the market's verdict on the two-speed economy. November retail sales grew just 0.5%, credit demand from households and private firms is weak, and a sub-1.5% 10-year is the bond market pricing Japan-style deflation for years, not quarters. Low yields help one side of the economy: local governments and state firms refinance cheaply. The private sector, which needs demand rather than cheaper money, gets little from it. That's the trap in the sentence we opened with: cutting the price of credit doesn't help when the problem is nobody wants to borrow. The yuan is telling the same story, sliding to about 6.71 per dollar, a 2-month low, after the central bank set a weaker-than-expected fixing.",
+          "startSec": 1343.01,
+          "endSec": 1385.24
+        }
+      ],
+      "startSec": 1310.5
+    },
+    {
+      "raw": "SEGMENT NINE — ARTS & CULTURE",
+      "label": "Arts & Culture",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Arts and culture, and today, a dead artist's last mural is being finished by 500 New Yorkers. In 1997, the year he died, Roy Lichtenstein made a study for a commission at the Bellagio in Las Vegas that was never executed. The Whitney, the Lichtenstein estate and the agency BBDO are turning it into a mural 13 feet by 19, and today volunteers are applying pre-assigned Ben-Day dots outside Moynihan Train Hall. It goes on view in the Farley Building from tomorrow, alongside the Whitney's show Roy Lichtenstein: Like New.",
+          "startSec": 1385.24,
+          "endSec": 1416.32
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It's a clever piece of public programming and a real authorship question at the same time. Lichtenstein's dots were always a mock-mechanical joke: hand-painted imitations of cheap printing, made by an assistant-heavy studio. So having strangers stick on the dots is weirdly faithful to the method. But it's still a composition the artist never approved at scale, finished by people he never met, and the estate is the one deciding it counts as his. It's a gentle version of the question the market keeps asking about posthumous editions.",
+          "startSec": 1416.32,
+          "endSec": 1448.36
+        },
+        {
+          "speaker": "SAM",
+          "text": "The tougher story is a New York Times investigation into the Guggenheim. More than 20 current and former staff say the Abu Dhabi project, more than 1 billion dollars over 20 years, drained the New York flagship; one said New York was floundering while all eyes were on Abu Dhabi. The museum drew about 40 million dollars from its endowment over 4 years while running negative operating cash flow.",
+          "startSec": 1448.36,
+          "endSec": 1469.49
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And the dependence cuts both ways. Abu Dhabi fees have brought in at least 90 million dollars, about 12% of operating revenue since 2018, and that income ends in roughly a decade. An Abu Dhabi official has even floated renaming the museum, which the Guggenheim says was news to it. The franchise model always assumed the brand was the scarce asset; it turns out the paying partner can decide it doesn't need the name.",
+          "startSec": 1469.49,
+          "endSec": 1491.75
+        },
+        {
+          "speaker": "SAM",
+          "text": "And one from the darker side of the art market. Ukraine's security service and Spanish prosecutors have charged a former cleric of the Moscow-aligned Ukrainian Orthodox Church, a church rector from Zhytomyr and a businessman from Bukovina with smuggling 82 pieces of ancient Scythian gold into the EU between 2014 and 2020, falsely registered as parish property. 13 pieces worth more than 1 million euros have been recovered in Madrid.",
+          "startSec": 1491.75,
+          "endSec": 1514.96
+        }
+      ],
+      "startSec": 1385.2
+    },
+    {
+      "raw": "SEGMENT TEN — OP-EDS & COMMENTARY",
+      "label": "Op-Eds & Commentary",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Op-eds. First, Kenneth Rogoff in Project Syndicate asks whether an AI bust would cause a severe global recession, and his answer is that the market is too relaxed about it.",
+          "startSec": 1514.96,
+          "endSec": 1524.14
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The steelman: the consensus view is that an AI crash would be worse than the dot-com bust but much milder than 2008, because it's an equity story, not a banking story. Rogoff argues that underrates the spillovers, through capex that suddenly stops, through the wealth effect on the richest households that now drive consumption, through energy and construction supply chains built for a boom. In his telling, a tech collapse is the single biggest risk to the world economy in 2027.",
+          "startSec": 1524.14,
+          "endSec": 1549.81
+        },
+        {
+          "speaker": "SAM",
+          "text": "The counter-take comes, ironically, from Rogoff's own research with Carmen Reinhart. Their work shows the deep, long recessions follow credit booms that end up on bank balance sheets. Most of the AI build has been paid for out of hyperscaler cash flow and equity. If it bursts, the losses land on shareholders who are wealthy enough to keep spending, which is what happened in 2001: a sharp but shallow recession. The real question is the growing slice funded by private credit and data center debt, and that's where I'd look before predicting 2008.",
+          "startSec": 1549.81,
+          "endSec": 1579.11
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And today's Lennar and luxury numbers suggest the wealth effect is already doing some of the slowing without a crash. Second, Marc Champion in Bloomberg Opinion, under the headline Burnham Is Absolutely Right About Russia's Strategic Defeat. At the G20 in Miami, Andy Burnham, speaking for Britain, said it seeks neither escalation nor Russia's strategic defeat. Champion's argument is that the West's maximalist war aim was always a mistake: Ukraine's defence never required Russia's defeat, and the slogan fed the Kremlin's claim that the war is existential for Russia. He notes the head of MI6 has said much the same.",
+          "startSec": 1579.11,
+          "endSec": 1612.2
+        },
+        {
+          "speaker": "SAM",
+          "text": "The counter-take is about timing, not principle. Boris Johnson called it a catastrophic and unnecessary U-turn, and the sharper version of his point is this: dropping the goal publicly in the middle of prisoner swaps and Christmas truce talks gives Moscow something for nothing. Even if the aim was always rhetorical, you don't give away rhetoric at the negotiating table without getting something back. Champion is right about the goal and possibly wrong about when to say it.",
+          "startSec": 1612.2,
+          "endSec": 1637.65
+        }
+      ],
+      "startSec": 1515.0
+    },
+    {
+      "raw": "SEGMENT ELEVEN — ONE GOOD THING",
+      "label": "One Good Thing",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "One good thing. On November 20, Deloy Kunz, a foreman with the Idaho Transportation Department, was on his day off when a blizzard closed the highway. An ambulance needed to get a newborn girl to specialist care in Pocatello, about 100 miles away.",
+          "startSec": 1637.65,
+          "endSec": 1650.83
+        },
+        {
+          "speaker": "ALEX",
+          "text": "So Kunz got in his plough and drove ahead of the ambulance, clearing about 50 miles of closed highway through the storm so it could get through, on a day he wasn't even supposed to be working.",
+          "startSec": 1650.83,
+          "endSec": 1661.08
+        },
+        {
+          "speaker": "SAM",
+          "text": "The baby's mother has thanked him publicly, and she and her daughter are now home and well. Somewhere in Idaho, a little girl will grow up with a story about the man who cleared the road for her.",
+          "startSec": 1661.08,
+          "endSec": 1671.49
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the show. Thanks for riding with us. We'll see you tomorrow on The Morning Commute.",
+          "startSec": 1671.49,
+          "endSec": 1676.29
+        }
+      ],
+      "startSec": 1637.7
+    }
+  ]
+}

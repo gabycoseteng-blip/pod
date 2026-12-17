@@ -1,0 +1,25 @@
+{ "date": "2026-12-17", "asOf": "Wednesday, December 16 close",
+  "groups": [
+    {"name": "US Indices", "rows": [
+      {"label": "S&P 500", "value": "6,974.08", "change": "+1.17%", "dir": "up"},
+      {"label": "Nasdaq Composite", "value": "23,448.50", "change": "+1.48%", "dir": "up"},
+      {"label": "Dow Jones", "value": "47,916.42", "change": "+0.43%", "dir": "up"},
+      {"label": "Russell 2000", "value": "2,606.77", "change": "+0.82%", "dir": "up"} ]},
+    {"name": "Global Indices", "rows": [
+      {"label": "FTSE 100", "value": "10,496.61", "change": "-1.02%", "dir": "down"},
+      {"label": "DAX", "value": "24,823.37", "change": "-1.27%", "dir": "down"},
+      {"label": "Nikkei 225 (Thu)", "value": "59,765.96", "change": "+2.99%", "dir": "up"},
+      {"label": "Shanghai Composite", "value": "3,622.14", "change": "-0.15%", "dir": "down"},
+      {"label": "PSEi", "value": "5,522.55", "change": "-1.46%", "dir": "down"} ]},
+    {"name": "Rates", "rows": [
+      {"label": "UST 10Y", "value": "4.89%", "change": "+5 bps", "dir": "up"},
+      {"label": "UST 30Y", "value": "5.30%", "change": "+6 bps", "dir": "up"} ]},
+    {"name": "Commodities", "rows": [
+      {"label": "Brent", "value": "86.18", "change": "+3.6%", "dir": "up"},
+      {"label": "WTI", "value": "78.34", "change": "+3.0%", "dir": "up"} ]},
+    {"name": "FX", "rows": [
+      {"label": "DXY", "value": "106.59", "change": "+0.72%", "dir": "up"},
+      {"label": "EUR/USD", "value": "1.0667", "change": "-0.88%", "dir": "down"},
+      {"label": "USD/JPY", "value": "162.0", "change": "flat", "dir": "flat"},
+      {"label": "USD/PHP", "value": "63.99", "change": "-0.09", "dir": "down"} ]} ],
+  "note": "Prior-session close (Wednesday) — hand-compiled from Reuters/CNBC/investingLive wraps; FMP unavailable. Gold and Hang Seng omitted (closing levels unverified)." }

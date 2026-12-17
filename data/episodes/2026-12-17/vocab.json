@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-17",
+ "cards": [
+  {
+   "id": "2026-12-17-tl-1",
+   "lang": "Tagalog",
+   "word": "patalsikin",
+   "pinyin": "",
+   "pronunciation": "pa-tal-SI-kin",
+   "tones": "",
+   "meaning": "to oust; to remove someone from a post by force or authority",
+   "example": "Hindi lang pinatalsik sa puwesto ang opisyal; ipinagbawal pa siyang tumakbo habambuhay.",
+   "examplePinyin": "",
+   "exampleMeaning": "The official wasn't just removed from office; she was also barred from running for life.",
+   "note": "Mabigat at pampulitika. Iba sa 'magbitiw' (kusang umalis) at sa 'sibakin' (mas pang-araw-araw, karaniwan sa trabaho). Patalsikin / pinatalsik / napatalsik.",
+   "tiesTo": "Senate impeachment court convicts and removes VP Sara Duterte"
+  },
+  {
+   "id": "2026-12-17-tl-2",
+   "lang": "Tagalog",
+   "word": "tumupad",
+   "pinyin": "",
+   "pronunciation": "tu-mu-PAD",
+   "tones": "",
+   "meaning": "to fulfill or honor (a promise, contract, duty or obligation)",
+   "example": "Sa wakas ay tumupad ang kumpanya sa obligasyon nito sa mga may-hawak ng bono.",
+   "examplePinyin": "",
+   "exampleMeaning": "The company finally honored its obligation to its bondholders.",
+   "note": "Pormal; laging may 'sa': tumupad sa pangako / kontrata / tungkulin. Iba sa 'sumunod' (sumusunod sa utos ng iba) — ang tumutupad ay gumagawa ng sariling obligasyon. Tinupad (nagawa na) vs tutuparin (pangako pa).",
+   "tiesTo": "Vista Land completes payment on its P3.17B retail bonds at the end of the grace period"
+  },
+  {
+   "id": "2026-12-17-zh-1",
+   "lang": "Mandarin",
+   "word": "跌破",
+   "pinyin": "diēpò",
+   "pronunciation": "dyeh-pwo",
+   "tones": "1 · 4",
+   "meaning": "to fall through / break below a level or threshold",
+   "example": "中国十年期国债收益率首次跌破1.5%。",
+   "examplePinyin": "Zhōngguó shí nián qī guózhài shōuyìlǜ shǒucì diēpò bǎi fēn zhī yī diǎn wǔ.",
+   "exampleMeaning": "China's 10-year government bond yield fell below 1.5% for the first time.",
+   "note": "Finance-desk / 书面语-leaning; takes a number or 关口 as object (跌破发行价, 跌破7). Contrast 下跌 (describes the fall) vs 跌破 (the moment a meaningful line gives way). Mirror: 突破 (break through upward).",
+   "tiesTo": "China's 10-year yield breaks below 1.5% for the first time"
+  },
+  {
+   "id": "2026-12-17-zh-2",
+   "lang": "Mandarin",
+   "word": "就算…也",
+   "pinyin": "jiùsuàn…yě",
+   "pronunciation": "jyo-swan…yeh",
+   "tones": "4 · 4 … 3",
+   "meaning": "even if … still (concessive hypothetical)",
+   "example": "就算利率再低，企业也不愿意借钱。",
+   "examplePinyin": "Jiùsuàn lìlǜ zài dī, qǐyè yě bú yuànyì jiè qián.",
+   "exampleMeaning": "Even if rates go lower still, companies won't want to borrow.",
+   "note": "口语 counterpart of 即使…也 (formal/written); carries a shade of 'even so, it won't matter'. Pattern: 就算 + hypothetical, (subject) 也 + result that holds regardless.",
+   "tiesTo": "China's 10-year yield breaks below 1.5% as easing bets grow"
+  }
+ ]
+}

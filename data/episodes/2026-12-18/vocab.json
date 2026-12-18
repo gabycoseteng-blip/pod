@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-18",
+ "cards": [
+  {"id": "2026-12-18-tl-1", "lang": "Tagalog", "word": "kahalili", "pinyin": "", "pronunciation": "ka-ha-LI-li", "tones": "",
+   "meaning": "successor; the person who takes over a post, especially a vacated one",
+   "example": "Si Marcos ang pipili ng kahalili, pero ang Kongreso ang magpapasya kung tatanggapin.",
+   "examplePinyin": "", "exampleMeaning": "Marcos will choose the successor, but Congress will decide whether to accept.",
+   "note": "Pormal at halos laging tao (opisina, simbahan, trono). Iba sa 'kapalit' na mas pangkaraniwan at puwedeng bagay. Pandiwa: humalili — ang humalili sa kanya.",
+   "tiesTo": "Marcos yet to name a vice-presidential nominee after Sara Duterte's removal"},
+  {"id": "2026-12-18-tl-2", "lang": "Tagalog", "word": "tinanggap", "pinyin": "", "pronunciation": "ti-nang-GAP", "tones": "",
+   "meaning": "accepted (a verdict, decision, gift); from tanggapin",
+   "example": "Tinanggap ko ang hatol, pero hindi ako naniniwalang makatarungan ito.",
+   "examplePinyin": "", "exampleMeaning": "I accepted the verdict, but I don't believe it was just.",
+   "note": "Ang pagtanggap ay hindi pagsang-ayon — hindi ka na lalaban, pero hindi mo sinasabing tama ito (iba sa 'sumang-ayon'). Kaugnay: katanggap-tanggap / hindi katanggap-tanggap (pormal na pagtutol).",
+   "tiesTo": "Sara Duterte says she has accepted the Senate verdict"},
+  {"id": "2026-12-18-zh-1", "lang": "Mandarin", "word": "推迟", "pinyin": "tuīchí", "pronunciation": "", "tones": "1 · 2",
+   "meaning": "to postpone; to push back (to a later date)",
+   "example": "公司决定推迟发债。", "examplePinyin": "Gōngsī juédìng tuīchí fāzhài.",
+   "exampleMeaning": "The company decided to postpone its bond sale.",
+   "note": "Neutral-to-formal; pairs with scheduled things: 推迟发行 / 推迟会议 / 推迟到明年. vs 拖延 (to stall, drag one's feet — critical). 延期 is more administrative (deadlines, visas).",
+   "tiesTo": "Local state firms postpone bond sales amid Huafa contagion"},
+  {"id": "2026-12-18-zh-2", "lang": "Mandarin", "word": "既…又…", "pinyin": "jì… yòu…", "pronunciation": "", "tones": "4 · 4",
+   "meaning": "both … and … (two qualities or demands at once)",
+   "example": "地方政府既要还债，又要保民生。", "examplePinyin": "Dìfāng zhèngfǔ jì yào huánzhài, yòu yào bǎo mínshēng.",
+   "exampleMeaning": "Local governments must both repay debt and protect people's livelihoods.",
+   "note": "书面语-leaning connective; in policy writing often signals a tension between two demands. More formal than 又…又… (口语: 又便宜又好吃). Don't confuse with 既然…就… (since/given that).",
+   "tiesTo": "LGFV squeeze: repaying debt while stabilising growth"}
+ ]
+}

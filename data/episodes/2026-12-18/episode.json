@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-18",
+  "title": "Friday, December 18, 2026",
+  "day": "Friday",
+  "audio": "https://pub-d6fd5a517bd2450893d1f6eef792a2b4.r2.dev/2026-12-18.mp3",
+  "durationSec": 1755,
+  "segments": [
+    {
+      "raw": "COLD OPEN",
+      "label": "Cold Open",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Good morning, this is The Morning Commute. Friday, December 18. I'm Sam.",
+          "startSec": 0.0,
+          "endSec": 4.1
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And I'm Alex. We start at Guantánamo Bay, where the Pentagon is preparing to send potentially hundreds more troops in the coming weeks, and Havana is saying out loud that it fears an invasion.",
+          "startSec": 4.1,
+          "endSec": 15.04
+        }
+      ],
+      "startSec": 0.0
+    },
+    {
+      "raw": "SEGMENT ONE — HEADLINES",
+      "label": "Headlines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "The reporting comes from NBC, citing 3 US officials. The deployment is described as training, special operations forces and National Guard units, and part of the point is to show that forces can be moved onto the island quickly if the President orders it. No operation has been ordered, and roughly 3,000 personnel are already on the base. The Pentagon declined to confirm or deny.",
+          "startSec": 15.04,
+          "endSec": 36.74
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The reaction in Havana is what moves this from a logistics story to a political one. Cuba's deputy foreign minister, Carlos Fernández de Cossío, said an invasion is a danger that exists and we cannot ignore it, and he confirmed there is no dialogue with Washington right now. President Trump, asked about using force, said not quite yet. A rehearsal meant to be seen is pressure in itself, and with no channel open between the 2 capitals, there's no easy way to signal that it's only a rehearsal.",
+          "startSec": 36.74,
+          "endSec": 64.99
+        },
+        {
+          "speaker": "SAM",
+          "text": "Second, a lawsuit with no precedent. The attorneys general of 4 states, Rhode Island, Kentucky, New Hampshire and New Mexico, a bipartisan group, have sued the leading frontier AI developers in federal court in Rhode Island. The defendants include OpenAI, Anthropic, Meta, SpaceX and Google, plus 4 Chinese labs, Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+          "startSec": 64.99,
+          "endSec": 85.09
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And the ask is unusual. They aren't seeking damages. They want independent safety oversight of what they call high-risk frontier models, strict liability for catastrophic harms, and a ban on non-disclosure agreements that gag whistleblowers. New Mexico's attorney general, Raúl Torrez, told NPR the states are acting because Congress hasn't. Anthropic disputes the claims, and both Anthropic and OpenAI say they support government oversight in principle. The legal question is whether a court can impose a regulator by injunction. Naming Chinese labs alongside American ones is a deliberate move to blunt the argument that state action only handicaps the home team.",
+          "startSec": 85.09,
+          "endSec": 122.97
+        },
+        {
+          "speaker": "SAM",
+          "text": "And in India, the toll from the Chinakuri coal mine disaster in West Bengal has reached 33. A suspected methane explosion tore through the Chinakuri Number 3 underground mine at Kulti, near Asansol, on the evening of December 13. Rescue teams from Eastern Coalfields recovered 15 more bodies on Thursday, and dozens of miners are still unaccounted for; estimates range from 29 to 38. Police have arrested 2 officials of the private operator for negligence.",
+          "startSec": 122.97,
+          "endSec": 148.94
+        }
+      ],
+      "startSec": 15.0
+    },
+    {
+      "raw": "SEGMENT ONE — U.S. BUSINESS",
+      "label": "U.S. Business",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "To US business, and the number of the night. Micron reported fiscal first-quarter revenue of 63.61 billion dollars, up 17% from the prior quarter and up 366% from a year ago, against expectations of 62.16 billion. Adjusted earnings were 39 dollars 93 cents a share against 38.44 expected, gross margin was 87%, and operating cash flow was 48.25 billion. Guidance for the next quarter is 68 billion, plus or minus 1.5 billion.",
+          "startSec": 148.94,
+          "endSec": 173.15
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And the stock fell about 8% after hours, to around 790 dollars, having closed up more than 7% at 859.81. The reason is one sentence from the CFO, Mark Murphy: start-up costs on new fabs rise in the second and third quarters, so margins stay roughly flat for the rest of the fiscal year. When gross margin is already 87%, the market isn't buying the level anymore; it's buying the slope, and the slope just went flat. First-half capex of about 24 billion, trimmed from 25, is the other quiet tell. That after-hours drop is the drag on futures this morning.",
+          "startSec": 173.15,
+          "endSec": 204.76
+        },
+        {
+          "speaker": "SAM",
+          "text": "The other end of the consumer. Nike's fiscal second-quarter revenue fell 11% to about 11.02 billion dollars, just short of the 11.10 billion expected, with earnings of 37 cents against 38. Net income was down 31% to 543 million. Greater China fell 29% to 1.01 billion, North America fell 8% to 5.21 billion, and every major region was down. By category, Sportswear fell 16%, Jordan 13%, and Performance only 1%. Elliott Hill reaffirmed the full-year guide, revenue down high single digits and adjusted earnings of 1.15 to 1.35 dollars, and called it an achievable plan. Performance at minus 1 is the one line that supports his turnaround.",
+          "startSec": 204.76,
+          "endSec": 241.1
+        }
+      ],
+      "startSec": 148.9
+    },
+    {
+      "raw": "SEGMENT ONE — INTERNATIONAL BUSINESS & POLITICS",
+      "label": "International Business & Politics",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Internationally, the surprise of the central-bank week came from London. The Bank of England held Bank Rate at 4% on Thursday, by a vote of 5 to 4, when markets had priced roughly an 80% chance of a hike to 4.25%.",
+          "startSec": 241.1,
+          "endSec": 253.23
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Governor Bailey called it a close decision, which is an understatement. What swung it was the forecast: the Bank now sees inflation peaking at 4% next year rather than 5%, because energy prices have come off. A February hike remains possible, and the next meeting is February 4. Contrast Frankfurt the same day. The ECB raised its deposit rate 25 basis points to 2.75%, its third hike of 2026, on the same energy shock. Two central banks, the same oil price, opposite calls, and a 5 to 4 split in London that tells you the committee itself is barely holding together.",
+          "startSec": 253.23,
+          "endSec": 285.53
+        },
+        {
+          "speaker": "SAM",
+          "text": "And this morning in Tokyo, the Bank of Japan raised its policy rate 25 basis points to 1.5%, the highest since 1995, on a 7 to 2 vote, with board members Asada and Sato dissenting. Governor Ueda said there is no preset path and the Bank will reassess in January, flagging next spring's wage talks and the consumption-tax cut planned for 2027. The yen gave back its early gains, with the dollar around 161.3 yen.",
+          "startSec": 285.53,
+          "endSec": 308.94
+        }
+      ],
+      "startSec": 241.1
+    },
+    {
+      "raw": "SEGMENT TWO — MARKET OVERVIEW",
+      "label": "Market Overview",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "The markets, and this is a day where the numbers earn their airtime. The S&P 500 rose 3.19% to 7,196.60, its second-biggest gain of 2026. The Nasdaq Composite jumped 4.14%, and the Dow gained 2.21%, which puts it back in positive territory for the year. Every level is on the Markets tab.",
+          "startSec": 308.94,
+          "endSec": 325.34
+        },
+        {
+          "speaker": "SAM",
+          "text": "The engine was chips. Nvidia rose almost 12% and AMD more than 11%, after Commerce Secretary Lutnick told the Senate Banking Committee that roughly 127,000 Nvidia H200s have been licensed for sale to China, with the government taking a 25% cut. After weeks of selling on fears about how the AI build-out is being financed, the market heard a revenue line, not a risk line.",
+          "startSec": 325.34,
+          "endSec": 346.53
+        },
+        {
+          "speaker": "ALEX",
+          "text": "My read is that this was a positioning rally more than a fundamental one. The S&P is still about 8% below its record, the selling had been relentless, and today is quad witching, the largest options expiry of the year, with the S&P rebalance and the Nasdaq-100 reconstitution at the close. That's where Anthropic joins the Nasdaq-100 through fast entry, with JPMorgan estimating about 12.7 billion dollars of passive buying, and CoreWeave drops out. Flows that size can flatter a tape for a few sessions.",
+          "startSec": 346.53,
+          "endSec": 373.96
+        },
+        {
+          "speaker": "SAM",
+          "text": "The other genuinely big move is oil, for a second straight day. Brent rose about 3% to around 89 dollars, and WTI gained about 3.4% to roughly 81, on Iran's widening tanker attacks and a US crude draw of 2.1 million barrels against an expected build.",
+          "startSec": 373.96,
+          "endSec": 387.57
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And that's the tension in this market. Treasury 10-year yields rose about 8 basis points to near 5%, the highest since December 10, so equities rallied straight into higher yields and dearer oil. A 3% equity day against a 5% 10-year is a market betting that earnings outrun the discount rate. The University of Michigan survey this morning, and especially its 1-year inflation expectation, is the first test of whether the bond market or the stock market has it right.",
+          "startSec": 387.57,
+          "endSec": 413.05
+        }
+      ],
+      "startSec": 308.9
+    },
+    {
+      "raw": "SEGMENT THREE — DEEP DIVE",
+      "label": "Deep Dive",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Our Deep Dive today comes from The Economist's Christmas double issue, which landed in the inbox yesterday. The editor's note describes it this way: our health editor went to Uganda to watch how our closest primate relations collaborate to kill, and to learn what this reveals about humans. The piece is titled What a chimp war reveals about humans, with the line our primate cousins have divisive politics, too.",
+          "startSec": 413.05,
+          "endSec": 435.47
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The email gives us the premise, not the article, so let's build the substance from the science the piece is reporting on. It's the Ngogo community in Kibale National Park in western Uganda, the largest community of wild chimpanzees known to science, close to 200 animals, observed continuously for about 30 years. In April, a paper in Science led by Aaron Sandel of the University of Texas at Austin, with Jacob Negrey of the University of Arizona, documented something that has been seen only once before: a single, stable chimpanzee society splitting permanently into 2 groups, which then went to war.",
+          "startSec": 435.47,
+          "endSec": 468.29
+        },
+        {
+          "speaker": "SAM",
+          "text": "And they could date the split precisely, because the researchers had decades of data on which males spent time together. Run a social network analysis on that and you can watch the fracture form. The two factions are now called the Western group, about 83 animals, and the Central group, about 107. The polarisation shows up in June 2015, when the Westerns fled and the Centrals chased them. From 2015 to 2017 the 2 sides avoided each other, and by 2018 the split was permanent.",
+          "startSec": 468.29,
+          "endSec": 494.31
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Then the killing started. Between 2018 and 2024, Western raiding parties killed at least 7 adult males and 17 infants from the Central group. Later reporting by Carl Zimmer in the New York Times put the total at 28 deaths, including 19 infants. Sandel's team has logged at least 2 more attacks since data collection ended. Many of the victims had groomed and hunted with their killers a few years earlier.",
+          "startSec": 494.31,
+          "endSec": 516.36
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The authors point to a cascade. In 2014, 5 adult males died within about a month, probably of a respiratory disease, and they were disproportionately the bridges: the individuals with strong ties to both clusters of the network. In 2015 the alpha male was deposed, which the authors say amplified the division without causing it. Then in January 2017, a respiratory epidemic killed about 25 chimpanzees, including males who still had ties across the divide. Those outbreaks have been traced to 2 viruses of human origin, human metapneumovirus and human respirovirus 3. Add in sheer size and pressure on resources, and the community lost the connective tissue that held it together.",
+          "startSec": 516.36,
+          "endSec": 553.42
+        },
+        {
+          "speaker": "SAM",
+          "text": "The only precedent is Jane Goodall's Four-Year War at Gombe in Tanzania, from 1974 to 1978, when the Kasakela community split and one side wiped out the other. Genetic estimates suggest fissions like this happen roughly once every 500 years in a chimpanzee population, which is why seeing one in real time, with network data, is such a big deal.",
+          "startSec": 553.42,
+          "endSec": 572.2
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Here's the provocative claim, and it's the one The Economist is plainly leaning into. In human conflict, we tend to assume that civil wars need markers: ethnicity, religion, ideology, language. Ngogo had none of those. The animals didn't look different or believe different things. Relationships simply broke down, the bridges were gone, and former friends became enemies. Richard Wrangham at Harvard, who wasn't an author, put it bluntly: you do not need ideology to generate hostilities.",
+          "startSec": 572.2,
+          "endSec": 598.82
+        },
+        {
+          "speaker": "SAM",
+          "text": "Let me push on that, because the researchers themselves push on it. Sandel has said he would caution against anyone calling this a civil war, and he warns against easy human parallels. Chimps don't have states, money or stories about themselves. Isn't it a stretch to draw a line from a forest in Uganda to Lebanon or Sudan?",
+          "startSec": 598.82,
+          "endSec": 616.45
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It's a stretch if you take it literally, and the honest version is narrower. What it shows is that the identity markers we cite may be partly how people justify a split after it has happened, rather than what causes it. The variable that predicted the Ngogo fracture was structural: how many individuals had ties across both groups. That maps onto a large literature in political science on cross-cutting ties, the idea that societies hold together when people's loyalties overlap, through trade unions, churches, marriages or regiments that mix groups. Remove the overlap, and a small shock can do enormous damage.",
+          "startSec": 616.45,
+          "endSec": 649.93
+        },
+        {
+          "speaker": "SAM",
+          "text": "And there's a second debate this reopens. Brian Ferguson at Rutgers has argued for years that lethal raiding among chimpanzees is largely a product of human disruption, habitat loss, provisioning and disease, rather than an evolved strategy. That argument lost ground after a big 2014 study in Nature found the violence adaptive across many sites. Now the deaths that triggered the Ngogo split trace back to human viruses.",
+          "startSec": 649.93,
+          "endSec": 672.9
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Which gives Ferguson's side a real opening, even if Ngogo is one of the least disturbed sites in Africa. Both things can be true. The capacity for coalitional killing looks deep-rooted, but what triggers it may depend on shocks, and in this case the shock came from us. The lesson travels well beyond primatology. A group's stability depends less on how many members it has than on how many people sit in the middle. Lose the brokers, whether to disease, retirement or purges, and the numbers that looked healthy turn out to have been held up by a handful of relationships.",
+          "startSec": 672.9,
+          "endSec": 707.87
+        },
+        {
+          "speaker": "SAM",
+          "text": "A theme you'll hear again this morning, from a 5 to 4 vote in London to a courthouse sit-in in Beirut.",
+          "startSec": 707.87,
+          "endSec": 714.1
+        }
+      ],
+      "startSec": 413.1
+    },
+    {
+      "raw": "SEGMENT FOUR — ENERGY / DATA CENTERS / UTILITIES",
+      "label": "Energy / Data Centers / Utilities",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "Energy, and the lead is Louisiana. The Public Service Commission voted 4 to 1 on Wednesday to let Entergy Louisiana build 7 more gas plants to serve Meta's Hyperion campus in Richland Parish. Entergy's filing prices the generation at about 12.9 billion dollars for 5,278 megawatts, which is roughly 2,400 dollars a kilowatt. Other reporting puts the full package near 16 billion once you add 3 battery systems, a new substation and the transmission lines.",
+          "startSec": 714.1,
+          "endSec": 741.87
+        },
+        {
+          "speaker": "SAM",
+          "text": "And that's on top of the 3 plants approved in August 2025, so Hyperion is now backed by 10 gas plants and roughly 7.5 gigawatts.",
+          "startSec": 741.87,
+          "endSec": 749.68
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Two things matter for practitioners. First, the price: about 2,400 dollars a kilowatt for dedicated combined-cycle capacity is now a public benchmark, and it's far above where gas builds priced 3 years ago, which tells you what turbine scarcity and an EPC market at full stretch cost. The settlement requires quarterly reports on cost and schedule, so we'll see whether that number holds. Second, the precedent. The commission refused to restart the case under the federal no-cost-shift provision in the permitting law signed on December 3. A Baton Rouge judge declined to pause the vote. So the first real state test of that law ended with the state not applying it.",
+          "startSec": 749.68,
+          "endSec": 790.39
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Chair Eric Skrmetta's argument is that Meta bears the costs, and if Meta walks when its commitment ends, Entergy acquires the plants at half cost, so ratepayers inherit discounted assets rather than stranded ones. Commissioner Davante Lewis, the lone no vote, said: we simply don't have that assurance here. The gap between those positions is the whole industry debate in one vote. A half-price plant is only a bargain if the system needs 5 gigawatts of gas in northeast Louisiana in 15 years' time.",
+          "startSec": 790.39,
+          "endSec": 820.85
+        },
+        {
+          "speaker": "SAM",
+          "text": "Ohio is formalising the same question. On Wednesday, the Public Utilities Commission of Ohio ordered FirstEnergy's 3 Ohio utilities, Ohio Edison, the Illuminating Company and Toledo Edison, to file data center tariffs effective January 1, 2027, creating a separate rate class so future costs land on that class. FirstEnergy also has 60 days to file on how data centers get standard-service power.",
+          "startSec": 820.85,
+          "endSec": 845.02
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The final threshold and minimum-demand terms weren't in the coverage, but the benchmark is AEP Ohio's tariff, which requires loads above 25 megawatts to pay for 85% of contracted demand. With FirstEnergy in, every large Ohio utility now has data-center-specific rules, which narrows the room for developers to shop for the softest service territory in the state. The 60-day supply filing is the docket to watch.",
+          "startSec": 845.02,
+          "endSec": 870.11
+        },
+        {
+          "speaker": "SAM",
+          "text": "Now a story from the inbox that doesn't look like an energy story at first. SemiAnalysis's December 17 note dug into Chinese customs data.",
+          "startSec": 870.11,
+          "endSec": 878.53
+        },
+        {
+          "speaker": "ALEX",
+          "text": "From July to October, China exported 2,102 crystal pullers, the furnaces that grow silicon ingots, to the United States, worth 624 million dollars. In the previous 18 months, from January 2025 to June 2026, the total was 15. The US took 94% of China's puller exports by units. Plus 507 wire saws worth 157 million dollars, and 86 squaring grinders worth 68 million in October alone. There were no wafer polishing tools, which is how SemiAnalysis concludes this is a solar supply chain, not a chip fab.",
+          "startSec": 878.53,
+          "endSec": 909.11
+        },
+        {
+          "speaker": "SAM",
+          "text": "And they think they know the buyer.",
+          "startSec": 909.11,
+          "endSec": 911.24
+        },
+        {
+          "speaker": "ALEX",
+          "text": "They infer it's Musk-linked, primarily Tesla, and point to the Crystal Sun campus in Fort Bend County, Texas, a 10.1 billion dollar ingot-to-cell plant, with 8.6 billion of equipment spending from 2026 to 2028, operations from 2029 and 9,712 jobs by 2033. The roughly 860 million dollars of Chinese tools shipped through October would cover about 43% of the 2026 equipment budget. A Tesla job posting talks about 100 gigawatts of solar manufacturing before the end of 2028. Two second-order points. Ingot furnaces are enormous electrical loads, so this is a large ERCOT industrial load that sits outside every data center queue tally; the county contract even excuses delays if ERCOT doesn't approve the interconnection in time. And it's the first real sign of a domestic ingot-to-cell chain forming under the Section 232 solar price floors, built, ironically, on Chinese tools.",
+          "startSec": 911.24,
+          "endSec": 964.83
+        },
+        {
+          "speaker": "SAM",
+          "text": "Briefly, on nuclear. X-energy and Tract, the data center land developer, signed preliminary agreements for up to 2 Xe-100 plants, each with 12 reactors and up to 960 megawatts, so as much as 1.92 gigawatts at Tract campuses in the western US. No sites, budget or tenants, and the buyer is a land developer, not a hyperscaler: nuclear as a feature of powered land, not a contract. Treat it as an option.",
+          "startSec": 964.83,
+          "endSec": 989.37
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And for the calendar: the hard number arrives Monday, December 22, when PJM posts its 2029 to 2030 capacity auction results, with the market monitor counting 27,371 megawatts of data center load in that delivery year.",
+          "startSec": 989.37,
+          "endSec": 1002.61
+        }
+      ],
+      "startSec": 714.1
+    },
+    {
+      "raw": "SEGMENT FIVE — TAGALOG VOCAB",
+      "label": "Tagalog Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Dumako tayo sa ating mga salita sa Tagalog ngayong umaga. Ang una: kahalili.",
+          "startSec": 1002.61,
+          "endSec": 1007.25
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ang kahalili ay ang taong pumapalit sa puwesto ng iba, lalo na kapag nabakante ito. Hindi ito basta kapalit na gamit; tao ito, at kadalasang may bigat ng tungkulin. Ngayong napatalsik si Sara Duterte, ang tanong ng lahat ay kung sino ang magiging kahalili niya bilang bise presidente.",
+          "startSec": 1007.25,
+          "endSec": 1024.59
+        },
+        {
+          "speaker": "SAM",
+          "text": "Mahalaga ang pagkakaiba nito sa salitang kapalit. Ang kapalit ay mas pangkaraniwan at puwedeng tumukoy sa bagay: kapalit na bombilya, kapalit na sapatos. Ang kahalili ay mas pormal at halos laging tao, sa opisina, sa simbahan, sa trono. Mayroon ding pandiwa: humalili, at ang humalili sa kanya. Halimbawa: Si Marcos ang pipili ng kahalili, pero ang Kongreso ang magpapasya kung tatanggapin.",
+          "startSec": 1024.59,
+          "endSec": 1048.39
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ang ikalawang salita: tinanggap. Galing ito sa ugat na tanggap, at ito ang anyong naganap na ng tanggapin. Puwede itong gamitin sa bagay, tinanggap ko ang regalo, pero sa pulitika mas mabigat ang kahulugan nito: ang pagsang-ayon sa isang hatol o pasya, kahit masakit.",
+          "startSec": 1048.39,
+          "endSec": 1064.81
+        },
+        {
+          "speaker": "SAM",
+          "text": "At may mahalagang pagkakaiba sa pagitan ng tinanggap at ng sinang-ayunan. Ang sumang-ayon ay ang pagsasabing tama ang isang bagay. Ang tumanggap ay hindi nangangahulugang sang-ayon ka; ibig sabihin lang ay hindi ka na lalaban. Kaya puwedeng sabihin ng isang tao: tinanggap ko ang hatol, pero hindi ako naniniwalang makatarungan ito.",
+          "startSec": 1064.81,
+          "endSec": 1085.22
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Tama. At pansinin ang kaugnay na salitang katanggap-tanggap, na ibig sabihin ay puwedeng tanggapin. Kapag sinabi ng isang pamahalaan na hindi katanggap-tanggap ang isang pangyayari, iyon ay pormal na pagtutol. Ngayon, pakinggan natin ang dalawang salitang iyan sa balita.",
+          "startSec": 1085.22,
+          "endSec": 1101.88
+        }
+      ],
+      "startSec": 1002.6
+    },
+    {
+      "raw": "SEGMENT SIX — PHILIPPINES",
+      "label": "Philippines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Sa Davao kahapon, sa isang misa ng pasasalamat, nagsalita si Sara Duterte sa unang pagkakataon mula nang siya ay mahatulan at mapatalsik ng Senado. Tinanggap ko na ito, sabi niya, at hindi ko hinikayat ang mga tao na magprotesta.",
+          "startSec": 1101.88,
+          "endSec": 1115.96
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Samantala, wala pang pinapangalanang kahalili si Pangulong Marcos, at sinabi lang niyang gagawin niya ito sa mga susunod na araw. Kailangang aprubahan ng mayorya ng Senado at ng Kamara, nang magkahiwalay, ang sinumang kanyang pipiliin.",
+          "startSec": 1115.96,
+          "endSec": 1130.41
+        },
+        {
+          "speaker": "SAM",
+          "text": "Duterte also said she didn't lobby senators, hasn't decided whether to appeal to the Supreme Court and hasn't yet spoken to her lawyers. Her line on politics was notable: we have not thought about 2028; our bigger problem is 2027, meaning the budget. Her camp says a certiorari petition alleging grave abuse of discretion is still an option, but the Court is on break until January, and the rally at Rizal Park in Davao drew about 300 people, where thousands would once have turned out.",
+          "startSec": 1130.41,
+          "endSec": 1160.3
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The names floated by Philstar for vice president are Senators Sotto, Zubiri and Lapid, House Speaker Faustino Dy III, and Senate President Gatchalian; Senator Escudero says he isn't interested. Marcos needs someone both chambers will confirm quickly, without handing the Duterte bloc a grievance to organise around before the 2027 budget fight.",
+          "startSec": 1160.3,
+          "endSec": 1181.45
+        },
+        {
+          "speaker": "SAM",
+          "text": "On the economy, a striking number from the central bank. The Philippines posted a balance of payments surplus of 4.243 billion dollars in November, the largest since records began in 1997, edging out the 4.236 billion of December 2020. That follows a deficit of about 1.5 billion in October.",
+          "startSec": 1181.45,
+          "endSec": 1199.34
+        },
+        {
+          "speaker": "ALEX",
+          "text": "But read the drivers. The BSP credits government foreign currency deposits, its own reserve management operations and investment income abroad. That's the state moving money, not a turn in trade or capital flows. The January to November deficit narrowed to about 6.3 billion, still wider than the 4.83 billion a year ago, and the BSP still blames the goods trade gap and hot-money outflows. Gross reserves rose to 100.5 billion dollars, which is the useful part: more ammunition to smooth a peso that closed at 64.17 on Thursday, near its record low.",
+          "startSec": 1199.34,
+          "endSec": 1233.16
+        },
+        {
+          "speaker": "SAM",
+          "text": "And in energy, a contested auction. The Department of Energy has declared a San Miguel-led group the only qualified bidder for the Semirara coal contract: Limay Power, Malita Power, SMC Powergen and Delta Earthmoving. DMCI Mining failed the financial evaluation, and a consortium with Indonesia's Petrosea failed both financial and technical. Incumbent Semirara Mining and Power, majority-owned by DMCI, skipped the auction, and the Court of Appeals denied its bid for a restraining order. Financial proposals are due December 21, with the award on December 28, and the current contract runs to July 14, 2027. If it closes, San Miguel controls the fuel for coal plants that compete with its own.",
+          "startSec": 1233.16,
+          "endSec": 1275.89
+        }
+      ],
+      "startSec": 1101.9
+    },
+    {
+      "raw": "SEGMENT SEVEN — MANDARIN VOCAB",
+      "label": "Mandarin Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Mandarin now, and our first word is a verb straight from the finance pages: 推迟, to postpone or push back.",
+          "startSec": 1275.89,
+          "endSec": 1282.55
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It's neutral to slightly formal, and it pairs with things that have a scheduled time: 推迟发行, to postpone an issuance; 推迟会议, to push back a meeting; 推迟到明年, postpone until next year. The contrast worth knowing is with 拖延. 推迟 is a decision to move something to a later date, often for a good reason. 拖延 means dragging your feet, and it's critical. Here's the difference in one pair. 公司决定推迟发债。(The company decided to postpone its bond sale.) 他总是拖延，不肯还钱。(He keeps stalling and won't repay the money.)",
+          "startSec": 1282.55,
+          "endSec": 1316.56
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The second item is a connective: 既…又…, meaning both this and that at the same time. It links 2 qualities or demands that are both true, and in formal writing it often signals tension, two things you have to manage at once. Example: 地方政府既要还债，又要保民生。(Local governments must both repay debt and protect people's livelihoods.)",
+          "startSec": 1316.56,
+          "endSec": 1337.87
+        },
+        {
+          "speaker": "SAM",
+          "text": "Keep it apart from 既然…就…, which we've had before. That one means since or given that, and it introduces a premise. Same first character, different job. 既…又… also feels a little more written than 又…又…, which is everyday speech: 又便宜又好吃。(Cheap and tasty.) Whereas: 这个方案既省钱又安全。(This plan both saves money and is safe.) That second one is the register you'd hear in a policy briefing. Both words are about to come up in the China story.",
+          "startSec": 1337.87,
+          "endSec": 1366.64
+        }
+      ],
+      "startSec": 1275.9
+    },
+    {
+      "raw": "SEGMENT EIGHT — CHINA",
+      "label": "China",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "尽管华发的问题还没有解决，很多地方国企还是决定推迟发债。(Even though Huafa's problems haven't been resolved, many local state firms have decided to postpone their bond sales.)",
+          "startSec": 1366.64,
+          "endSec": 1378.33
+        },
+        {
+          "speaker": "SAM",
+          "text": "The reporting comes from Caixin. Since worries about Huafa, the Zhuhai state-owned developer, surfaced, 108 planned bond sales worth 63.9 billion yuan have been cancelled, and more than half of those were by local government financing vehicles or local state firms. Two companies in Guangzhou's Huangpu district have pushed their sales into 2027.",
+          "startSec": 1378.33,
+          "endSec": 1399.61
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The spread tells you why. Financing-vehicle spreads reached 73 basis points at the end of November, a 21-month high. That's the two-speed economy in one chart. Central government bonds hit record-low yields this week while the local state sector, the part that actually builds things, is being priced as riskier. 地方政府既要还债，又要稳增长。(Local governments must both repay debt and stabilise growth.) When the cheapest borrower in the system and the most indebted are both state entities but get opposite prices, the implicit guarantee that held the system together is being questioned.",
+          "startSec": 1399.61,
+          "endSec": 1436.4
+        },
+        {
+          "speaker": "SAM",
+          "text": "And that's the debt-deflation channel. When financing vehicles postpone issuance, they postpone projects and payments to contractors, which feeds back into weak demand and falling prices. If arrears clearance through local special bonds doesn't reach the counties fast enough, Huafa becomes less a single developer's problem and more a test of how much Beijing will stand behind the local balance sheet.",
+          "startSec": 1436.4,
+          "endSec": 1457.33
+        }
+      ],
+      "startSec": 1366.6
+    },
+    {
+      "raw": "SEGMENT NINE — ARTS & CULTURE",
+      "label": "Arts & Culture",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Arts and culture, and a year-end number from the auction world. Sotheby's says 2026 was its best year ever, with total sales of 9.7 billion dollars, up 36% and 1.7 billion above its previous record from 2022. Auctions were 7.9 billion, including 4.9 billion of fine art, and private sales were 1.8 billion. About a third came from single-owner sales.",
+          "startSec": 1457.33,
+          "endSec": 1475.52
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Two caveats belong next to that headline. First, the total includes 852 million dollars of real estate from Concierge Auctions, so strip that out and it's about 8.8 billion, still above Christie's record of 8.5 billion, but less of a blowout. Second, Sotheby's is private, so these are unaudited figures. The substance is that the high end of the market came back hard, through estates. Single-owner sales are the chimp-network story in reverse: a lifetime of collecting held together by one person, dispersed in an evening.",
+          "startSec": 1475.52,
+          "endSec": 1502.74
+        },
+        {
+          "speaker": "SAM",
+          "text": "The second item is far from the saleroom. In Bolivia's highlands, the church of Santiago de Curahuara de Carangas, often called the Sistine Chapel of the Andes, reopened on December 15 with a Mass after restoration. It dates from the late 16th or early 17th century, and its interior is covered in murals that mix biblical scenes with Andean imagery.",
+          "startSec": 1502.74,
+          "endSec": 1520.92
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The work took 6 to 7 months, led by the architect Josefina Matas. The team rebuilt buttresses, repaired the walls and fixed the leaking thatched roof that had been threatening the paintings. It was funded by a grant of 66,240 dollars from the US Ambassadors Fund for Cultural Preservation. Next to a 9.7 billion dollar sales year, it's the cheapest act of preservation on the docket this week.",
+          "startSec": 1520.92,
+          "endSec": 1541.33
+        }
+      ],
+      "startSec": 1457.3
+    },
+    {
+      "raw": "SEGMENT TEN — OP-EDS & COMMENTARY",
+      "label": "Op-Eds & Commentary",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "Op-eds, and we start in the New York Times, where Alec MacGillis of ProPublica, who wrote The Cynic, a biography of Mitch McConnell, published a verdict on McConnell's career as the senator's portrait was unveiled and he prepares to leave after more than 40 years.",
+          "startSec": 1541.33,
+          "endSec": 1555.05
+        },
+        {
+          "speaker": "SAM",
+          "text": "The steelman goes like this. Over 18 years as Republican leader, McConnell sought power not mainly to shape policy but to position himself and his party for the next election. That approach, MacGillis argues, hollowed out Congress itself: power drained to the executive branch and the courts, the Senate became a place where nothing passed, and that vacuum helped create the conditions for January 6. His sharpest question is whether you can call someone an institutionalist when the institution was so badly degraded on his watch.",
+          "startSec": 1555.05,
+          "endSec": 1582.63
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The counter is that power for its own sake misreads him. Michael Tackett's 2024 biography, The Price of Power, calls that charge not entirely accurate, and the evidence is the courts. McConnell pursued a decades-long project to remake the federal judiciary, including the refusal to consider Merrick Garland and the confirmation of 3 justices, producing a 6 to 3 Supreme Court that will outlast every election he played for. Whatever you think of the result, that's a policy goal pursued with discipline. And in his final years he voted against several of President Trump's nominees and pushed his party back toward its internationalist foreign policy, which is not what a pure opportunist does.",
+          "startSec": 1582.63,
+          "endSec": 1618.73
+        },
+        {
+          "speaker": "SAM",
+          "text": "Both readings can be true. He was a bridge between his party's establishment and its insurgents for a long time. The question for the Senate is what's left once that bridge retires.",
+          "startSec": 1618.73,
+          "endSec": 1628.14
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Second, the Washington Post, and Hussain Abdul-Hussain of the Foundation for Defense of Democracies, under the headline: Lebanon has called Hezbollah's bluff. Now it must hold firm.",
+          "startSec": 1628.14,
+          "endSec": 1637.54
+        },
+        {
+          "speaker": "SAM",
+          "text": "The case behind it: on October 5, the army seized a Hezbollah truck carrying explosives at Dhahr al-Baydar, and 13 members were charged. On December 1, the cabinet referred the case to the Judicial Council, a court whose rulings can't be appealed. Hezbollah responded with road blockades, burning tyres and a sit-in at the courthouse that is now in its second week, and Prime Minister Nawaf Salam says between 111 and about 150 soldiers and police have been injured. The argument is that Lebanon has been here before. In 2008, when the government moved against Hezbollah's telecoms network, the group's fighters took over west Beirut and the cabinet backed down. Backing down again would confirm that street pressure beats the law. And Hezbollah looks weaker: even Speaker Nabih Berri, its closest ally, has told his own supporters to stay home.",
+          "startSec": 1637.54,
+          "endSec": 1681.43
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The counter-take comes from Charbel Antoun in The Hill, who calls the prosecution theatre without teeth. His point is that without going after Hezbollah's financial system, its lender Al-Qard al-Hassan above all, one truck case is a gesture. The army has not cleared the protesters, and Berri, for all his distance, warns that the referral threatens civil peace. Holding firm only means something if the state can enforce what its courts decide, and so far it hasn't shown it can. The two pieces share a theme: an institution is only as strong as the people willing to carry its decisions through.",
+          "startSec": 1681.43,
+          "endSec": 1712.45
+        }
+      ],
+      "startSec": 1541.3
+    },
+    {
+      "raw": "SEGMENT ELEVEN — ONE GOOD THING",
+      "label": "One Good Thing",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Our One Good Thing comes from Erie, Pennsylvania. Tony Grack was in stage 5 kidney failure from a rare disease, and his family went public with an appeal for a living donor. A match came forward anonymously, and the transplant went ahead.",
+          "startSec": 1712.45,
+          "endSec": 1724.81
+        },
+        {
+          "speaker": "ALEX",
+          "text": "On December 10, the family learned who it was. It was Erin, their neighbor on West 36th Street, the woman who has babysat their children since they moved onto the street in 2009. She had looked after their kids for 17 years, and then, without telling anyone, she gave Tony a kidney. Both of them are recovering well.",
+          "startSec": 1724.81,
+          "endSec": 1741.22
+        },
+        {
+          "speaker": "SAM",
+          "text": "Sometimes the person holding everything together has been sitting next door the whole time.",
+          "startSec": 1741.22,
+          "endSec": 1745.95
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the show for Friday, December 18. Have a wonderful weekend, look after your neighbors, and we'll see you on Monday. I'm Alex.",
+          "startSec": 1745.95,
+          "endSec": 1752.81
+        },
+        {
+          "speaker": "SAM",
+          "text": "And I'm Sam. This has been The Morning Commute.",
+          "startSec": 1752.81,
+          "endSec": 1755.25
+        }
+      ],
+      "startSec": 1712.5
+    }
+  ]
+}

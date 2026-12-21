@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-21",
+ "cards": [
+  {"id": "2026-12-21-tl-1", "lang": "Tagalog", "word": "hinirang", "pinyin": "", "pronunciation": "hi-ni-RANG", "tones": "",
+   "meaning": "chosen, appointed (to an honored office)",
+   "example": "Hinirang ni Pangulong Marcos si Tito Sotto bilang bagong pangalawang pangulo.",
+   "examplePinyin": "", "exampleMeaning": "President Marcos named Tito Sotto as the new vice president.",
+   "note": "Pormal at may dangal (Lupang Hinirang). Iba sa 'itinalaga' na administratibo ang dating; ang 'hinirang' ay may kasamang karangalan at tiwala. Bihira sa pang-araw-araw na usapan.",
+   "tiesTo": "Marcos nominates Tito Sotto as vice president"},
+  {"id": "2026-12-21-tl-2", "lang": "Tagalog", "word": "panunungkulan", "pinyin": "", "pronunciation": "pa-nu-nung-KU-lan", "tones": "",
+   "meaning": "tenure; the period someone actually holds an office",
+   "example": "Kung makumpirma, ang kanyang panunungkulan ay tatagal hanggang Hunyo 30, 2028.",
+   "examplePinyin": "", "exampleMeaning": "If confirmed, his tenure will last until June 30, 2028.",
+   "note": "Galing sa 'tungkulin' — pahiwatig ng pananagutan, hindi lang kapangyarihan. Iba sa 'termino' (takdang haba ayon sa batas); ang panunungkulan ay ang aktuwal na panahon — 'naputol ang kanyang panunungkulan'.",
+   "tiesTo": "Sotto would serve as VP until June 30, 2028"},
+  {"id": "2026-12-21-zh-1", "lang": "Mandarin", "word": "适度", "pinyin": "shìdù", "pronunciation": "", "tones": "4 · 4",
+   "meaning": "moderate; to an appropriate degree",
+   "example": "政府表示明年会适度增加财政支出。", "examplePinyin": "Zhèngfǔ biǎoshì míngnián huì shìdù zēngjiā cáizhèng zhīchū.",
+   "exampleMeaning": "The government says it will moderately increase fiscal spending next year.",
+   "note": "书面语; policy staple: 适度宽松的货币政策, 适度增加/调整. vs 适当 (suitable, everyday: 适当休息) and 适中 (just-right state: 价格适中). 适度 calibrates the degree of an action.",
+   "tiesTo": "PBOC promises 'moderately loose' policy but holds the LPR"},
+  {"id": "2026-12-21-zh-2", "lang": "Mandarin", "word": "只不过", "pinyin": "zhǐbúguò", "pronunciation": "", "tones": "3 · 2 · 4",
+   "meaning": "it's just that; merely, only (minimizing connective)",
+   "example": "政策方向是对的，只不过力度还不够。", "examplePinyin": "Zhèngcè fāngxiàng shì duì de, zhǐbúguò lìdù hái bú gòu.",
+   "exampleMeaning": "The policy direction is right, it's just that the strength isn't enough yet.",
+   "note": "口语-leaning; often closes with 而已 (只不过是…而已). vs 不过 (plain 'but', a real turn) and 只是 (more neutral). 只不过 deflates/minimizes the qualifier.",
+   "tiesTo": "LPR unchanged for a 19th month despite easing pledge"}
+ ]
+}

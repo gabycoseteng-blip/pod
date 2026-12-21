@@ -1,0 +1,6 @@
+{
+  "throughline": "the last mile — promises stall at the connection point (bills, bridges, substations, rate cuts)",
+  "stories": ["ndaa-fails-first-time-65yrs", "kerch-bridge-rail-span-hit-pre-truce", "bangladesh-pro-hasina-clashes-dead", "anthropic-2t-cap-nasdaq100-entry-day", "carnival-dividend-hike-record-q4", "russia-cbr-holds-14-hike-signal", "colombia-hikes-12.5-min-wage-shock", "markets-nasdaq-1.9pct-quad-witch-10y-4.98", "economist-economy-of-year-slovenia", "energy-semianalysis-inner-mongolia-34gw", "energy-ercot-cipher-colchis-base-load", "energy-amazon-vistra-beaver-valley-xe100", "energy-pjm-bra-2029-30-preview", "ph-marcos-nominates-sotto-vp", "ph-resign-calls-palace-response", "ph-ayala-sells-imi-to-motherson", "ph-meralco-aboitiz-200mw-psa", "ph-peso-35th-record-low-64.237", "china-lpr-hold-19th-month-mof-fiscal", "arts-kulturkreis-sale-recalls-museum-loans", "arts-guggenheim-lays-off-36", "arts-wally-serote-dies", "oped-bildt-baltic-war-risk", "oped-wapo-victoria-potholes", "good-lucy-taylor-105-prom"],
+  "explainers": ["economy-of-the-year composite: indicator choice decides the winner", "ERCOT Base Load status vs right to draw power", "99.7% vs five-nines availability for training loads", "LPR hold vs bank net interest margins"],
+  "comment": "stories = every distinct item covered; explainers = concepts explained"
+}

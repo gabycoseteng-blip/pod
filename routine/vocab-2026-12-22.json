@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-22",
+ "cards": [
+  {"id": "2026-12-22-tl-1", "lang": "Tagalog", "word": "katahimikan", "pinyin": "", "pronunciation": "ka-ta-hi-MI-kan", "tones": "",
+   "meaning": "silence; quiet; peace and calm",
+   "example": "Sa botohang ito, ang katahimikan ng isang senador ay katumbas ng pagtutol.",
+   "examplePinyin": "", "exampleMeaning": "In this vote, a senator's silence is equivalent to opposition.",
+   "note": "Mula sa 'tahimik'. Ang 'katahimikan' ay kalagayan (payapa o nakabibingi); ang 'pananahimik' ay kilos o pasya ng taong ayaw magsalita. Sa pormal na gamit: 'kapayapaan at katahimikan'. Karaniwang kapareha: 'basagin ang katahimikan'.",
+   "tiesTo": "Abstentions count like a no in the Sotto confirmation vote"},
+  {"id": "2026-12-22-tl-2", "lang": "Tagalog", "word": "pag-agas", "pinyin": "", "pronunciation": "pag-A-gas", "tones": "",
+   "meaning": "flow, outflow (of water; figuratively of money or people)",
+   "example": "Bumibilis ang pag-agas ng dolyar palabas ng bansa dahil sa mahal na langis.",
+   "examplePinyin": "", "exampleMeaning": "The outflow of dollars from the country is accelerating because of expensive oil.",
+   "note": "Mula sa 'agas'. Mas malakas at tuloy-tuloy ang dating kaysa 'daloy', na neutral (daloy ng trapiko). Sa balita, madalas para sa bagay na nawawala: pag-agas ng dolyar, ng kapital, ng dugo.",
+   "tiesTo": "IMF projects a $24B Philippine current account deficit"},
+  {"id": "2026-12-22-zh-1", "lang": "Mandarin", "word": "逐步", "pinyin": "zhúbù", "pronunciation": "", "tones": "2 · 4",
+   "meaning": "step by step; progressively (in planned stages)",
+   "example": "地方政府正在逐步减少债务。", "examplePinyin": "Dìfāng zhèngfǔ zhèngzài zhúbù jiǎnshǎo zhàiwù.",
+   "exampleMeaning": "Local governments are reducing their debt step by step.",
+   "note": "书面语; planned, deliberate stages: 逐步推进, 逐步取消, 逐步实现. vs 逐渐 (gradual change that happens by itself: 天气逐渐变冷) and 渐渐 (softer, narrative). 逐步 needs an actor with a plan.",
+   "tiesTo": "Beijing's staged deadlines to clear hidden local debt by end-2028"},
+  {"id": "2026-12-22-zh-2", "lang": "Mandarin", "word": "到底", "pinyin": "dàodǐ", "pronunciation": "", "tones": "4 · 3",
+   "meaning": "(in a question) really, exactly, after all; to the very end",
+   "example": "这些债务到底是还清了，还是换了一个名字？", "examplePinyin": "Zhèxiē zhàiwù dàodǐ shì huánqīng le, háishi huàn le yí gè míngzi?",
+   "exampleMeaning": "Have these debts really been paid off, or have they just changed their name?",
+   "note": "Presses for the real answer; pattern 到底是A还是B. 口语-friendly, vs 究竟 (more formal, headlines). Not used with 吗 questions. After a verb it means 'to the end': 坚持到底.",
+   "tiesTo": "Is hidden debt being repaid or moved onto the official books?"}
+ ]
+}

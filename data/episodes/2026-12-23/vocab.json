@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-23",
+ "cards": [
+  {"id": "2026-12-23-tl-1", "lang": "Tagalog", "word": "panunumpa", "pinyin": "", "pronunciation": "pa-nu-num-PÂ", "tones": "",
+   "meaning": "oath-taking; the act of swearing an oath",
+   "example": "Pagkatapos ng kanyang panunumpa, nagsimula agad siyang magtrabaho.",
+   "examplePinyin": "", "exampleMeaning": "After taking the oath, they started work right away.",
+   "note": "Mula sa 'sumpa', na puwedeng taimtim na pangako o masamang hangarin (curse); ang 'panunumpa' ay halos laging pangako. Pormal: 'panunumpa sa tungkulin'. Mas mabigat kaysa 'pangako' dahil may saksi at pananagutan.",
+   "tiesTo": "Tito Sotto takes his oath as vice president on December 24"},
+  {"id": "2026-12-23-tl-2", "lang": "Tagalog", "word": "mabigat sa loob", "pinyin": "", "pronunciation": "ma-bi-GAT sa lo-OB", "tones": "",
+   "meaning": "with a heavy heart; done reluctantly",
+   "example": "Mabigat sa loob niyang iwan ang pamilya, pero kailangan niyang magtrabaho sa ibang bansa.",
+   "examplePinyin": "", "exampleMeaning": "It weighs on them to leave the family, but they have to work abroad.",
+   "note": "Ang 'loob' ay damdamin o kalooban. Iba sa 'sama ng loob' (hinanakit sa iba). Kabaligtaran: 'bukal sa loob' (kusa, walang pag-aatubili). Bagay sa pormal at pang-araw-araw na usapan.",
+   "tiesTo": "Lacson casts the lone no vote on the 2027 budget 'with a heavy heart'"},
+  {"id": "2026-12-23-zh-1", "lang": "Mandarin", "word": "差距", "pinyin": "chājù", "pronunciation": "", "tones": "1 · 4",
+   "meaning": "gap; disparity (one side is behind)",
+   "example": "政府希望缩小城市和农村之间的差距。", "examplePinyin": "Zhèngfǔ xīwàng suōxiǎo chéngshì hé nóngcūn zhījiān de chājù.",
+   "exampleMeaning": "The government hopes to narrow the gap between cities and the countryside.",
+   "note": "Neutral to 书面语. Collocations: 缩小差距 (narrow), 拉大差距 (widen), 贫富差距 (rich-poor gap). vs 区别 (a plain difference, no ranking): 差距 implies one side is behind.",
+   "tiesTo": "World Bank: China's poorer provinces have stopped catching up"},
+  {"id": "2026-12-23-zh-2", "lang": "Mandarin", "word": "再…也…", "pinyin": "zài… yě…", "pronunciation": "", "tones": "4 · 3",
+   "meaning": "no matter how…, (still)…; however much…",
+   "example": "价格再低，也没有人买。", "examplePinyin": "Jiàgé zài dī, yě méiyǒu rén mǎi.",
+   "exampleMeaning": "No matter how low the price is, nobody is buying.",
+   "note": "Connective, 口语 and slightly emphatic: subject + 再 + adjective/verb, 也 + result. 再 does not mean 'again' here. Formal equivalent: 无论多么…都….",
+   "tiesTo": "However strong exports are, China's regional gap has stopped narrowing"}
+ ]
+}

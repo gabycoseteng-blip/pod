@@ -1,0 +1,38 @@
+{
+  "throughline": "written on paper vs paid in practice — caps, certificates, statutes and budgets, and who carries the cost",
+  "stories": [
+    "iraq-dhi-qar-drone-kataib-irgc",
+    "peru-san-gaban-landslide",
+    "guinea-first-senate-doumbouya",
+    "us-consumer-confidence-92.2",
+    "roberts-versant-stake-blavatnik",
+    "barrick-reko-diq-force-majeure",
+    "sap-pigment-exclusive-talks",
+    "sp-cuts-nvidia-aa-minus-governance",
+    "markets-chip-rout-cadence-brent-94",
+    "deepdive-economist-tyburn-bloody-code",
+    "energy-pjm-bra-2029-30-short-16gw",
+    "energy-puct-12cp-min-bill",
+    "energy-georgia-psc-large-load-fuel",
+    "energy-ferc-atc-weenergies-microsoft",
+    "ph-sotto-confirmed-16th-vp",
+    "ph-budget-ratified-lacson-lone-no",
+    "ph-infra-spending-oct-rebound",
+    "ph-bsp-ninemonth-profit-211b",
+    "china-worldbank-regional-convergence-stalls",
+    "arts-fake-picasso-kerouzere",
+    "arts-josefa-obidos-agnus-dei",
+    "arts-paris-opera-strike",
+    "arts-william-kennedy-obit",
+    "oped-michel-money-doesnt-buy-elections",
+    "oped-buchholz-booze-bust",
+    "good-thorwart-walmart-poem"
+  ],
+  "explainers": [
+    "Bloody Code: pious perjury, 39-shilling verdicts, uneven enforcement",
+    "PJM uncapped counterfactual: double cost for ~0.5GW",
+    "4CP to 12CP transmission cost allocation in ERCOT",
+    "pocket veto of the chip bill"
+  ],
+  "comment": "stories = every distinct item covered; explainers = concepts explained"
+}

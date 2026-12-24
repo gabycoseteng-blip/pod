@@ -1,0 +1,27 @@
+{ "date": "2026-12-24", "asOf": "Wednesday, December 23 close",
+  "groups": [
+    {"name": "US Indices", "rows": [
+      {"label": "S&P 500", "value": "7,378.44", "change": "+0.82%", "dir": "up"},
+      {"label": "Nasdaq Composite", "value": "25,028.96", "change": "+1.14%", "dir": "up"},
+      {"label": "Dow Jones", "value": "50,106.46", "change": "+0.65%", "dir": "up"},
+      {"label": "Russell 2000", "value": "2,688.78", "change": "+0.45%", "dir": "up"} ]},
+    {"name": "Global Indices", "rows": [
+      {"label": "FTSE 100", "value": "10,907.42", "change": "+0.97%", "dir": "up"},
+      {"label": "DAX", "value": "26,305.62", "change": "+1.41%", "dir": "up"},
+      {"label": "Nikkei 225", "value": "60,196.63", "change": "-1.3%", "dir": "down"},
+      {"label": "Hang Seng", "value": "22,593.49", "change": "+1.6%", "dir": "up"},
+      {"label": "Shanghai Composite", "value": "3,578.63", "change": "-0.7%", "dir": "down"},
+      {"label": "PSEi", "value": "5,662.67", "change": "+1.20%", "dir": "up"} ]},
+    {"name": "Rates", "rows": [
+      {"label": "UST 10Y", "value": "~5.02%", "change": "little changed", "dir": "flat"},
+      {"label": "UST 2Y", "value": "~4.86%", "change": "+2 bps", "dir": "up"} ]},
+    {"name": "Commodities", "rows": [
+      {"label": "Brent", "value": "90.65", "change": "-3.46%", "dir": "down"},
+      {"label": "WTI", "value": "81.29", "change": "-3.62%", "dir": "down"},
+      {"label": "Gold (spot)", "value": "~3,630", "change": "up <1%", "dir": "up"} ]},
+    {"name": "FX", "rows": [
+      {"label": "USD/PHP (Dec 23)", "value": "64.222", "change": "-0.008", "dir": "down"},
+      {"label": "USD/JPY", "value": "~161.84", "change": "+0.16%", "dir": "up"},
+      {"label": "EUR/USD", "value": "~1.0678", "change": "-0.23%", "dir": "down"},
+      {"label": "DXY", "value": "~106.35", "change": "+0.21%", "dir": "up"} ]} ],
+  "note": "Prior-session close (Wed Dec 23) from web wraps; FMP unavailable — '~' marks approximate levels." }

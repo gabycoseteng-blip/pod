@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-24",
+ "cards": [
+  {"id": "2026-12-24-tl-1", "lang": "Tagalog", "word": "tagapamagitan", "pinyin": "", "pronunciation": "ta-ga-pa-ma-gi-TAN", "tones": "",
+   "meaning": "mediator; go-between who helps two sides reach an understanding",
+   "example": "Kapag nag-aaway ang magkapatid, si Lola ang tagapamagitan.",
+   "examplePinyin": "", "exampleMeaning": "When the siblings fight, Grandma is the mediator.",
+   "note": "Mula sa 'gitna' / 'pagitan'. Pormal pero gamit din sa pamilya. Iba sa 'hukom' (humahatol) at sa 'tagapagsalita' (kumakatawan sa isang panig lang). Karaniwang kapares: 'maging tagapamagitan', 'tumayong tagapamagitan'.",
+   "tiesTo": "New VP Tito Sotto casts himself as a unifier and negotiator between the Marcos and Duterte camps"},
+  {"id": "2026-12-24-tl-2", "lang": "Tagalog", "word": "manipis", "pinyin": "", "pronunciation": "ma-ni-PIS", "tones": "",
+   "meaning": "thin; (figuratively) slim, slight — a thin majority, a slim chance",
+   "example": "Manipis ang pag-asa, pero hindi pa rin sila sumuko.",
+   "examplePinyin": "", "exampleMeaning": "Hope was slim, but they still didn't give up.",
+   "note": "Para sa bagay (papel, tela) at sa talinghaga: 'manipis na mayorya', 'manipis na pag-asa', 'manipis ang pasensya'. Iba sa 'payat', na para sa katawan ng tao o hayop. Kabaligtaran: 'makapal' — pero ang 'makapal ang mukha' ay walang hiya.",
+   "tiesTo": "Sotto's exit cuts the Senate majority from 14 to 13"},
+  {"id": "2026-12-24-zh-1", "lang": "Mandarin", "word": "暂时", "pinyin": "zànshí", "pronunciation": "", "tones": "4 · 2",
+   "meaning": "for the time being; temporary, temporarily",
+   "example": "问题暂时解决了，但是原因还在。", "examplePinyin": "Wèntí zànshí jiějué le, dànshì yuányīn hái zài.",
+   "exampleMeaning": "The problem is solved for now, but the cause is still there.",
+   "note": "Neutral, works in 口语 and 书面语. Collocations: 暂时停止, 暂时不…, 暂时的困难. vs 临时 (makeshift, arranged at the last minute: 临时工, 临时决定): 暂时 is about duration, 临时 is about lack of planning.",
+   "tiesTo": "Huafa can still pay its public bonds — for now"},
+  {"id": "2026-12-24-zh-2", "lang": "Mandarin", "word": "一来……二来……", "pinyin": "yì lái… èr lái…", "pronunciation": "", "tones": "4 · 2 … 4 · 2",
+   "meaning": "for one thing…, for another…; firstly…, secondly… (giving reasons)",
+   "example": "我不想换工作，一来同事很好，二来离家近。", "examplePinyin": "Wǒ bù xiǎng huàn gōngzuò, yì lái tóngshì hěn hǎo, èr lái lí jiā jìn.",
+   "exampleMeaning": "I don't want to change jobs: for one thing my colleagues are great, for another it's close to home.",
+   "note": "Connective, 口语. Lists reasons that all point the same way. vs 一方面……另一方面……, which is more formal and can set two opposing sides against each other. Written equivalent: 首先……其次…….",
+   "tiesTo": "Huafa's 2 problems: overdue trust products and court-frozen shares"}
+ ]
+}

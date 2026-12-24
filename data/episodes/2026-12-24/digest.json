@@ -1,0 +1,36 @@
+{
+  "throughline": "a pause is not a settlement — truces, tariff freezes, frozen shares, queue slots; what happens when the clock runs out",
+  "stories": [
+    "ukraine-christmas-truce-takes-effect",
+    "malaysia-king-orders-umno-ministers-stay",
+    "sanaa-camp-strike-saudi-houthi",
+    "hub-group-ey-auditor-exit",
+    "spacex-nvidia-250b-chips",
+    "us-china-truce-extended-july-10",
+    "imperial-brands-backs-40-pound-bid",
+    "markets-chip-rebound-capex-orders-drop",
+    "deepdive-economist-lititz-concert-town",
+    "energy-sea-gpu-clouds-entity-list",
+    "energy-doe-foreign-grid-gear-nopr",
+    "energy-new-era-vistra-odessa-180mw",
+    "energy-ercot-batch-zero-slips-oct-2027",
+    "ph-sotto-sworn-in-troubleshooter",
+    "ph-november-deficit-198b",
+    "ph-cotabato-chapel-blast-marine",
+    "ph-jg-summit-dhl-49pct",
+    "china-huafa-shares-frozen-soe-bonds",
+    "arts-dacorte-marisol-party-opera",
+    "arts-anatsui-prints-play-philadelphia",
+    "arts-elena-langer-obit",
+    "arts-vancouver-motel-studios-evicted",
+    "oped-wapo-doordash-instacart-merger",
+    "oped-pistor-tort-cannot-tame-ai",
+    "good-levi-owl-tree-springfield"
+  ],
+  "explainers": [
+    "why touring production clusters in Lititz; rehearsal as insurance on fixed costs",
+    "Entity List risk moving from chips to the data-center lease",
+    "stacked court freezes exceeding 100% of a shareholder's stake"
+  ],
+  "comment": "stories = every distinct item covered; explainers = concepts explained"
+}

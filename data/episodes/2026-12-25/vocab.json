@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-25",
+ "cards": [
+  {"id": "2026-12-25-tl-1", "lang": "Tagalog", "word": "hinanakit", "pinyin": "", "pronunciation": "hi-na-na-KIT", "tones": "",
+   "meaning": "resentment mixed with hurt, held against someone you expected better from",
+   "example": "Matagal na niyang kinikimkim ang hinanakit sa kapatid niya.",
+   "examplePinyin": "", "exampleMeaning": "They have long kept to themselves the hurt they feel toward their sibling.",
+   "note": "Mula sa 'sakit'. Mas malalim at mas matagal kaysa 'tampo', na lumilipas kapag sinuyo. Iba sa 'galit', na puwede kahit sa hindi mo kakilala. Karaniwang kapares: 'may hinanakit sa', 'magkimkim ng hinanakit', 'maglabas ng hinanakit'.",
+   "tiesTo": "Sara Duterte says on Christmas Day that she can't be friends with President Marcos"},
+  {"id": "2026-12-25-tl-2", "lang": "Tagalog", "word": "panggatong", "pinyin": "", "pronunciation": "pang-GA-tong", "tones": "",
+   "meaning": "fuel, firewood; (figuratively) something that feeds a quarrel",
+   "example": "Huwag mo nang dagdagan ng panggatong ang away nila.",
+   "examplePinyin": "", "exampleMeaning": "Don't add any more fuel to their fight.",
+   "note": "Mula sa 'gatong'. Literal: kahoy, uling, gaas, LPG. Talinghaga: 'panggatong sa away', 'panggatong sa tsismis'. Kaugnay na pandiwa: 'gatungan' — sulsulan o palakihin ang isyu.",
+   "tiesTo": "Malacañang suspends the excise tax on LPG and kerosene"},
+  {"id": "2026-12-25-zh-1", "lang": "Mandarin", "word": "直到……才……", "pinyin": "zhídào… cái…", "pronunciation": "", "tones": "2 · 4 … 2",
+   "meaning": "not until… (did something finally happen)",
+   "example": "他直到最后一天才买圣诞礼物。", "examplePinyin": "Tā zhídào zuìhòu yì tiān cái mǎi Shèngdàn lǐwù.",
+   "exampleMeaning": "He didn't buy Christmas presents until the last day.",
+   "note": "Connective, fine in both 口语 and 书面语. 才 marks the result as later than expected and can't be dropped in this pattern. vs 等……再……, which is a plan for the future (wait until…, then…): 直到……才…… usually looks back at something that has already happened.",
+   "tiesTo": "Shoppers who wait for a subsidy before replacing an appliance"},
+  {"id": "2026-12-25-zh-2", "lang": "Mandarin", "word": "效果", "pinyin": "xiàoguǒ", "pronunciation": "", "tones": "4 · 3",
+   "meaning": "effect; how well something works",
+   "example": "这种药效果很好，但是有点儿贵。", "examplePinyin": "Zhè zhǒng yào xiàoguǒ hěn hǎo, dànshì yǒudiǎnr guì.",
+   "exampleMeaning": "This medicine works very well, but it's a bit expensive.",
+   "note": "Neutral; HSK 4. Collocations: 效果明显, 取得效果, 政策效果, 没有效果. vs 结果 (the outcome, whatever it is) and 影响 (influence, good or bad): 效果 measures a result against what you intended.",
+   "tiesTo": "The fading effect of China's consumer trade-in subsidies"}
+ ]
+}

@@ -1,0 +1,26 @@
+{ "date": "2026-12-28", "asOf": "US: Thursday, December 24 close; Asia: Monday, December 28 close",
+  "groups": [
+    {"name": "US Indices", "rows": [
+      {"label": "S&P 500 (Dec 24)", "value": "7,430.93", "change": "+0.71%", "dir": "up"},
+      {"label": "Nasdaq Composite (Dec 24)", "value": "25,187.15", "change": "+0.63%", "dir": "up"},
+      {"label": "Dow Jones (Dec 24)", "value": "50,539.15", "change": "+0.86%", "dir": "up"},
+      {"label": "Russell 2000 (Dec 24)", "value": "2,701.40", "change": "+0.47%", "dir": "up"} ]},
+    {"name": "Global Indices", "rows": [
+      {"label": "Nikkei 225", "value": "59,947.27", "change": "-0.49%", "dir": "down"},
+      {"label": "Kospi", "value": "5,139.09", "change": "-2.05%", "dir": "down"},
+      {"label": "Hang Seng", "value": "~22,384", "change": "-1.4%", "dir": "down"},
+      {"label": "Shanghai Composite", "value": "3,553.67", "change": "-0.1%", "dir": "down"},
+      {"label": "DAX (early Dec 28)", "value": "26,388.17", "change": "+0.3%", "dir": "up"},
+      {"label": "FTSE 100 (Dec 24; shut Dec 28)", "value": "10,946.32", "change": "+0.36%", "dir": "up"},
+      {"label": "PSEi", "value": "5,696.27", "change": "+0.59%", "dir": "up"} ]},
+    {"name": "Rates", "rows": [
+      {"label": "UST 10Y (Dec 24)", "value": "~5.03%", "change": "-1 bp early Mon", "dir": "down"} ]},
+    {"name": "Commodities", "rows": [
+      {"label": "Brent (early Dec 28)", "value": "~88.23", "change": "n/a", "dir": "flat"},
+      {"label": "WTI (early Dec 28)", "value": "~80.96", "change": "n/a", "dir": "flat"},
+      {"label": "Gold (Dec 27)", "value": "~3,637", "change": "little changed", "dir": "flat"} ]},
+    {"name": "FX", "rows": [
+      {"label": "USD/PHP", "value": "64.30", "change": "+0.078", "dir": "up"},
+      {"label": "USD/JPY", "value": "~162.5", "change": "n/a", "dir": "flat"},
+      {"label": "EUR/USD", "value": "~1.068", "change": "n/a", "dir": "flat"} ]} ],
+  "note": "From web wraps; FMP unavailable — '~' marks approximate levels. New York reopens Monday, December 28; London is shut." }

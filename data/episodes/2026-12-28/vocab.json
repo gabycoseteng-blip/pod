@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "cards": [
+  {"id": "2026-12-28-tl-1", "lang": "Tagalog", "word": "singil", "pinyin": "", "pronunciation": "si-NGIL", "tones": "",
+   "meaning": "a charge or amount demanded; (as a verb, maningil/singilin) to collect what is owed",
+   "example": "Nahihiya akong maningil sa kaibigan ko, kahit matagal na ang utang niya.",
+   "examplePinyin": "", "exampleMeaning": "I'm embarrassed to collect from my friend, even though the debt is long overdue.",
+   "note": "Iba sa 'presyo', na nakadikit sa paninda: ang singil ay hinihingi sa iyo. Karaniwang kapares: 'singil sa kuryente', 'singil sa tubig', 'maningil ng utang'. Talinghaga: 'maniningil ang panahon' — darating ang araw ng pananagutan.",
+   "tiesTo": "VP Sotto says the previous OVP leadership must answer for P70.2 million in questioned funds"},
+  {"id": "2026-12-28-tl-2", "lang": "Tagalog", "word": "bulung-bulungan", "pinyin": "", "pronunciation": "bu-lung-bu-LU-ngan", "tones": "",
+   "meaning": "a whispered rumour going around, with no one admitting to being the source",
+   "example": "May bulung-bulungan sa opisina na magbabawas daw ng tao.",
+   "examplePinyin": "", "exampleMeaning": "There's a rumour going around the office that they'll be cutting staff.",
+   "note": "Mula sa 'bulong'. Mas mabigat ang paksa kaysa 'tsismis', na madalas ay tungkol sa buhay ng iba. Halos laging may kasamang 'daw/raw', dahil walang tiyak na pinanggalingan.",
+   "tiesTo": "Malacañang denies the rumour that President Marcos had a stroke"},
+  {"id": "2026-12-28-zh-1", "lang": "Mandarin", "word": "拿……来说", "pinyin": "ná… lái shuō", "pronunciation": "", "tones": "2 … 2 · 1",
+   "meaning": "take… for example; as far as… is concerned",
+   "example": "做饭其实不难，拿西红柿炒鸡蛋来说，十分钟就能做好。", "examplePinyin": "Zuòfàn qíshí bù nán, ná xīhóngshì chǎo jīdàn lái shuō, shí fēnzhōng jiù néng zuò hǎo.",
+   "exampleMeaning": "Cooking isn't actually hard. Take scrambled eggs with tomatoes: you can make it in ten minutes.",
+   "note": "Discourse frame, 口语 and slightly persuasive. The 书面语 equivalent is 以……为例 (reports, presentations). Not the same as 对……来说, which gives a point of view (for me, for them).",
+   "tiesTo": "China's 2026 industrial profits as a case of growth concentrated in one sector"},
+  {"id": "2026-12-28-zh-2", "lang": "Mandarin", "word": "其中", "pinyin": "qízhōng", "pronunciation": "", "tones": "2 · 1",
+   "meaning": "among them; of which",
+   "example": "我们班有二十个学生，其中一半是外国人。", "examplePinyin": "Wǒmen bān yǒu èrshí ge xuésheng, qízhōng yíbàn shì wàiguó rén.",
+   "exampleMeaning": "There are twenty students in our class, and half of them are foreigners.",
+   "note": "Neutral to 书面语; HSK 4 and very common in financial news. The group or total must be mentioned first. Collocations: 其中之一, 其中包括. vs 里面, which is physical or conversational.",
+   "tiesTo": "Electronics supplied about two thirds of China's industrial profit growth"}
+ ]
+}

@@ -1,0 +1,683 @@
+{
+  "date": "2026-12-29",
+  "title": "Tuesday, December 29, 2026",
+  "day": "Tuesday",
+  "audio": "https://pub-d6fd5a517bd2450893d1f6eef792a2b4.r2.dev/2026-12-29.mp3",
+  "durationSec": 1764,
+  "segments": [
+    {
+      "raw": "COLD OPEN",
+      "label": "Cold Open",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Good morning, this is The Morning Commute. Tuesday, December 29. I'm Sam.",
+          "startSec": 0.0,
+          "endSec": 3.9
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And I'm Alex. Cuba has broken off its remaining diplomatic ties with the United States, a day after American jets bombed the port of Havana. US diplomats have been told to leave, and deportation flights to the island are suspended.",
+          "startSec": 3.9,
+          "endSec": 16.23
+        }
+      ],
+      "startSec": 0.0
+    },
+    {
+      "raw": "SEGMENT ONE — HEADLINES",
+      "label": "Headlines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Yesterday we had no casualty figures. Now there's one, and it comes from Havana. President Díaz-Canel says 1 person was injured. He calls the strike limited, but completely unjustified. The UN Security Council meets on it at 10 this morning, New York time, at Cuba's request, with China and Russia asking as well. The Secretary-General has already called it a breach of international law.",
+          "startSec": 16.23,
+          "endSec": 36.94
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The legal argument has shifted to one word, which is imminent. President Trump says there was no evidence that Cuba was about to attack. He says the drones could have reached America in minutes, and that this was enough. The senior Democrats on the intelligence committees, Jim Himes and Mark Warner, say they'd seen nothing pointing to an imminent threat. Hakeem Jeffries plans to bring a war powers resolution next week, when Democrats take over the House. Trump could veto it, but Republicans would have to vote on the record first. As for more strikes, he says, we're not finished.",
+          "startSec": 36.94,
+          "endSec": 68.17
+        },
+        {
+          "speaker": "SAM",
+          "text": "Vladimir Putin has admitted that the cruise missile shot down over Finland last week was Russian. He told President Stubb so by phone yesterday, and blamed a technical fault. Stubb says he apologised. According to Stubb, the Russians had tried to bring it down themselves over Lake Ladoga, and failed. Moscow doesn't often put its name to this kind of thing. But admitting a malfunction also means admitting that you can lose control of a cruise missile next door to NATO.",
+          "startSec": 68.17,
+          "endSec": 93.37
+        },
+        {
+          "speaker": "ALEX",
+          "text": "There was no such softness on Ukraine. Foreign Minister Lavrov says there'll be no permanent ceasefire, and that the military work goes on whatever happens in the talks. Overnight Ukraine counted 169 drones, and says it stopped 130. At least 4 people were killed on Monday in the Kharkiv region, when drones hit 2 cars. A second holiday truce is due to start on Thursday.",
+          "startSec": 93.37,
+          "endSec": 113.18
+        },
+        {
+          "speaker": "SAM",
+          "text": "In South Asia, Bangladesh's ousted prime minister, Sheikh Hasina, tried to walk back into the country yesterday, and found the gates locked. She was turned around at the main land crossing with India. At least 7 people died in violence around her home district. She's been in India since August 2024, and she faces a death sentence at home. Dhaka called in India's envoy this morning, described the whole thing as carefully staged, and asked again for her extradition. We haven't found a public answer from Delhi.",
+          "startSec": 113.18,
+          "endSec": 140.57
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And Sudan has declared Ethiopia an aggressor state. Khartoum's army says fighters from the Rapid Support Forces attacked the border town of Gallabat on Christmas Day, from the Ethiopian side. It's recalled its ambassador and the crossing is closed. Ethiopia denies any part in it, and neither side's account of who holds the town has been verified. The UN's migration agency says about 5,000 people fled in a single day.",
+          "startSec": 140.57,
+          "endSec": 162.99
+        }
+      ],
+      "startSec": 16.2
+    },
+    {
+      "raw": "SEGMENT ONE — U.S. BUSINESS",
+      "label": "U.S. Business",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "162.7 billion dollars. That was America's trade gap in goods for November, and it's a record. Economists had expected something nearer 146. Imports rose 1.8%, and exports fell 3.",
+          "startSec": 162.99,
+          "endSec": 172.49
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The line to look at is capital goods. Those imports came to 181.5 billion, up 77% in a year, and the coverage puts that down largely to equipment for AI. In the national accounts, an imported server counts as investment and then gets subtracted again as an import, so a lot of that spending adds very little to American growth. The Atlanta Fed's running estimate has the fourth quarter growing at 0.8%, after 4.3% in the third. One caution is that the trade figure isn't adjusted for prices, and the full report comes on January 7.",
+          "startSec": 172.49,
+          "endSec": 200.84
+        },
+        {
+          "speaker": "SAM",
+          "text": "UnitedHealth wants to buy Surgery Partners, and it's arrived late to someone else's wedding. The company already has a deal with HealthSpan Partners at 25 dollars a share. UnitedHealth is offering 28 in cash, plus up to 2 more if the process drags on. The special committee says that could well turn into a better offer, so it's allowed to talk. The awkward guest is Bain Capital, which owns nearly 40% and has already promised its votes to HealthSpan. The shares closed at 27.53, a little under the new bid. UnitedHealth already owns a large chain of surgery centers, so the market is leaving some room for the regulators.",
+          "startSec": 200.84,
+          "endSec": 234.1
+        }
+      ],
+      "startSec": 163.0
+    },
+    {
+      "raw": "SEGMENT ONE — INTERNATIONAL BUSINESS & POLITICS",
+      "label": "International Business & Politics",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "Japan's second-largest bank may be about to take control of an Indian one. Reuters reports that Sumitomo Mitsui is considering lifting its stake in Yes Bank from just under 25% to about 51. Nikkei puts the cost above 1.3 trillion yen, or around 8 billion dollars. Nothing's been announced, and other estimates of the size differ quite a lot.",
+          "startSec": 234.1,
+          "endSec": 252.3
+        },
+        {
+          "speaker": "SAM",
+          "text": "The catch is in Indian banking law. However much of a bank you own, your votes are capped at 26%. So Sumitomo Mitsui could pay for half the company and get roughly a quarter of the say. That tells you how much they want to be in India, and how little growth there is in lending at home. The Reserve Bank of India would have to approve it, and the Yes Bank board meets tomorrow about raising money.",
+          "startSec": 252.3,
+          "endSec": 273.5
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And President Trump says he'll ban Americans from sending money to Somalia, by executive order. We haven't seen a signed one. He cites terrorism and fraud, without offering evidence. Money sent home from abroad came to about 3.1 billion dollars last year, which is 24% of Somalia's economy. The American share is smaller than you'd guess. The Center for Global Development puts it at about 7%. But banks tend to run from this kind of risk, and if the big ones stop handling Somali transfers altogether, the other 93% gets harder to send as well.",
+          "startSec": 273.5,
+          "endSec": 302.59
+        }
+      ],
+      "startSec": 234.1
+    },
+    {
+      "raw": "SEGMENT TWO — MARKET OVERVIEW",
+      "label": "Market Overview",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "The first trading day after an American strike on Cuba, and the S&P 500 hardly moved. The levels are on the Markets tab. The reaction was all in the details. The cruise lines fell, with Norwegian down 3% and Royal Caribbean more than 2. That's the market treating a bombing as a travel advisory.",
+          "startSec": 302.59,
+          "endSec": 318.34
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I'd say that's rational, as far as it goes. Cuba isn't in anyone's earnings. But look at what didn't happen. Oil fell on Monday and gold fell too, by more than 1%. In a proper scare you'd expect at least one of them to rise. The money that wanted shelter went into the dollar, which is near its highest in 21 months.",
+          "startSec": 318.34,
+          "endSec": 335.21
+        },
+        {
+          "speaker": "SAM",
+          "text": "And it didn't go into Treasuries, which is the uncomfortable part. We said yesterday that the auctions would tell us who's willing to lend to Washington. The answer is, people who want paying. The 2-year notes went at 4.86%, the highest yield at that auction since May 2024, and demand was the weakest since March. The 5-year sale was a little soft as well.",
+          "startSec": 335.21,
+          "endSec": 356.01
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Soft, but not a failure. Every bond found a home, and it's the week between Christmas and New Year, when half the buyers are on a ski lift. What bothers me is the combination. The 10-year is above 5%. The Fed raised rates this month. And growth, on that Atlanta estimate, has slowed to less than 1%. Normally a slowdown brings yields down and gives share prices a cushion. If inflation won't let that happen, then bonds stop being the thing that protects you.",
+          "startSec": 356.01,
+          "endSec": 382.75
+        },
+        {
+          "speaker": "SAM",
+          "text": "The case against worrying is that the growth number is being dragged down by imports, and the imports are machines. It isn't obviously a country in trouble.",
+          "startSec": 382.75,
+          "endSec": 391.84
+        },
+        {
+          "speaker": "ALEX",
+          "text": "But somebody has to finance the machines, and everyone else borrows at a price above the government's. We'll meet one of them in the energy segment. Today it's 44 billion dollars of 7-year notes. Tomorrow at 2 we get the minutes of the Fed's December meeting. The vote was unanimous, so I'd read them for the arguments that didn't make it to a vote.",
+          "startSec": 391.84,
+          "endSec": 412.18
+        }
+      ],
+      "startSec": 302.6
+    },
+    {
+      "raw": "SEGMENT THREE — DEEP DIVE",
+      "label": "Deep Dive",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "The Deep Dive starts in your kitchen. The Economist Today, in the listener's inbox on Saturday, had this headline: The rocky geopolitics of Himalayan pink salt. And under it: Mined in Pakistan, marketed by India, taking over the world. We haven't read the full article. But Adam Tooze's Chartbook quoted several paragraphs of it yesterday, so we'll tell you which facts are The Economist's, and the rest is our own research.",
+          "startSec": 412.18,
+          "endSec": 436.88
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The first of theirs spoils the label. The salt doesn't come from the Himalayas. It comes from a range of hills in Pakistani Punjab, about 300 kilometres to the south. The head of the mine at Khewra told The Economist that there isn't a single kilogram of pink rock salt out of the Himalayas.",
+          "startSec": 436.88,
+          "endSec": 453.84
+        },
+        {
+          "speaker": "SAM",
+          "text": "Legend says it was discovered by a horse. Alexander the Great's army came through in 326 BC, and one of the animals started licking the rocks. The salt itself is what was left behind by a sea that dried up more than half a billion years ago. The pink is iron. It's a trace of rust, more or less.",
+          "startSec": 453.84,
+          "endSec": 471.03
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And for a long time a coloured salt was a bad salt. The Economist quotes Mark Kurlansky, who wrote the well-known history of the stuff. We spent hundreds of years, he says, trying to make salt regular and white and cheap. Now if it's another colour or another shape, you can market that.",
+          "startSec": 471.03,
+          "endSec": 487.75
+        },
+        {
+          "speaker": "SAM",
+          "text": "So who did the marketing? For years it was India. 50 or 60 trucks a day crossed the border, carrying salt at less than 30 dollars a tonne. Indian companies cleaned it, ground it, packed it for the West, and sold it for 10 to 20 times as much.",
+          "startSec": 487.75,
+          "endSec": 501.85
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And they left something off the packet. A Pakistani salt exporter remembers buyers saying, please don't put Product of Pakistan anywhere near it. Some of the Indian packs said Product of India. So you've got a rock from one country, a label from another, and the name of a mountain range that isn't involved.",
+          "startSec": 501.85,
+          "endSec": 519.8
+        },
+        {
+          "speaker": "SAM",
+          "text": "In 2019 a campaign to stop selling to India went viral in Pakistan. One exporter told NPR he got about 40 dollars a tonne from India, and 300 from Europe.",
+          "startSec": 519.8,
+          "endSec": 528.77
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Then politics did what the campaign couldn't. India put a 200% tariff on Pakistani goods in 2019. After the massacre of tourists at Pahalgam in April 2025, it banned imports from Pakistan completely, and Pakistan closed its own side. The trucks stopped.",
+          "startSec": 528.77,
+          "endSec": 543.51
+        },
+        {
+          "speaker": "SAM",
+          "text": "And here's something I wouldn't have thought of. The ban reached the dinner table in India, for religious reasons. Observant Hindus don't use sea salt when they fast for the Navratri festival. They need rock salt, and India has very little of its own. Traders in Kolkata told Al Jazeera that prices went up by 15 to 20%.",
+          "startSec": 543.51,
+          "endSec": 562.16
+        },
+        {
+          "speaker": "ALEX",
+          "text": "When there's demand and a ban, you get a detour. In October India's customs intelligence service announced something it called Operation Deep Manifest. It says it found 295 containers, more than 7,000 tonnes of salt, that had come through Colombo with false papers claiming it was from the Emirates. 4 people were arrested. Those are the agency's allegations, and we haven't found a court ruling.",
+          "startSec": 562.16,
+          "endSec": 585.23
+        },
+        {
+          "speaker": "SAM",
+          "text": "I like how they say they found it. Sri Lanka's own customs filings listed the origin as Pakistan and the destination as India. If the agency's right, everyone lied except the clerk in the middle.",
+          "startSec": 585.23,
+          "endSec": 596.59
+        },
+        {
+          "speaker": "ALEX",
+          "text": "So did the ban hurt Pakistan? On the official numbers, it did the opposite. Pakistan's salt exports went from 26 million dollars to nearly 36 million in 2 years. And the average price went from 180 dollars a tonne to 241. There's also a minimum export price now, and Punjab is offering interest-free loans to people who want to build processing plants.",
+          "startSec": 596.59,
+          "endSec": 617.1
+        },
+        {
+          "speaker": "SAM",
+          "text": "I'd be careful about the word because, though. Demand may simply have been growing. And you can find much bigger export figures in the press that don't match the ministry's. But the direction makes sense. If you can't sell the raw rock to your neighbour, you've got a good reason to learn how to use a packing machine.",
+          "startSec": 617.1,
+          "endSec": 635.63
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Now the name. In 2022 Pakistan registered Khewra Pink Rock Salt as a protected geographical name, the way Champagne is protected. It's a proper legal asset, and it has one problem, which is that no shopper on earth is looking for the word Khewra. They're looking for Himalayan.",
+          "startSec": 635.63,
+          "endSec": 651.77
+        },
+        {
+          "speaker": "SAM",
+          "text": "And a court has already ruled on that. In 2016 Germany's highest civil court said that selling this as Himalaya salt was misleading, even if a geologist could argue that the hills are connected to the mountains. 6 years later an appeal court in Cologne went further. Printing from Punjab, Pakistan on the pack wasn't enough to fix it.",
+          "startSec": 651.77,
+          "endSec": 671.23
+        },
+        {
+          "speaker": "ALEX",
+          "text": "So think about what an honest label would do. The most valuable word on the packet is the one that isn't true. If every country enforced the German rule, Pakistan would finally get its name on the salt, and might find that the salt was worth less.",
+          "startSec": 671.23,
+          "endSec": 685.62
+        },
+        {
+          "speaker": "SAM",
+          "text": "Then there's health, which is the other half of the price. The claim is that it's full of minerals. Australian researchers tested 31 samples in 2020. To get a meaningful amount of those minerals, you'd have to eat about 6 teaspoons a day, and by then the sodium is a far bigger problem. One sample was over the national limit for lead.",
+          "startSec": 685.62,
+          "endSec": 705.14
+        },
+        {
+          "speaker": "ALEX",
+          "text": "There's a quieter cost too. Pink salt usually isn't iodised. Ordinary table salt very often is, and that's one of the cheapest public health measures ever invented. A small Australian study found very low iodine levels in women who'd switched. It's small, so don't panic. But if it's the only salt in the house, that's worth knowing, especially in pregnancy.",
+          "startSec": 705.14,
+          "endSec": 725.09
+        },
+        {
+          "speaker": "SAM",
+          "text": "What I take from it is that nobody was ever paid for the salt. It's sodium chloride with a bit of rust. People were paid for the story, and the story went to whoever owned the packing line and the shelf space.",
+          "startSec": 725.09,
+          "endSec": 736.73
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And that's true well beyond salt. The miner had the only thing that couldn't be copied, and earned the least. If you supply something essential and your customer's name is on the front, you're being paid by the tonne. As for my own kitchen, I'm keeping the pink one. It looks nice. But I've stopped thinking of it as a mountain.",
+          "startSec": 736.73,
+          "endSec": 755.01
+        }
+      ],
+      "startSec": 412.2
+    },
+    {
+      "raw": "SEGMENT FOUR — ENERGY / DATA CENTERS / UTILITIES",
+      "label": "Energy / Data Centers / Utilities",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Energy, and first the weather, because a storm is hitting the biggest data center state. A nor'easter had left around 680,000 homes and businesses without power by 5 yesterday afternoon. Virginia had the most, and has declared a state of emergency. Appalachian Power had about 144,000 customers out on Monday morning, most of them in Virginia.",
+          "startSec": 755.01,
+          "endSec": 774.12
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Remember that the next time a commission is asked to fund transmission for large loads before it hardens the local grid. Every one of those customers is a ratepayer with a long memory.",
+          "startSec": 774.12,
+          "endSec": 784.37
+        },
+        {
+          "speaker": "SAM",
+          "text": "Now to that borrower. TeraWulf confirmed yesterday that it's closed a 5.25 billion dollar bond for its campus at Hawesville, in Kentucky, where the tenant is Anthropic on 20-year leases. The coupon is 10.25%, and it was sold at 97 and a half, so the yield is close to 11.",
+          "startSec": 784.37,
+          "endSec": 799.47
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And the tenant is paying part of the interest. Of that 10.25, TeraWulf carries about 8.56 points, and Anthropic carries the other 1.69. By my arithmetic that's about 89 million dollars a year. Tenants usually stand behind the lease. This one is helping with the landlord's mortgage. It tells you that at 11% the project didn't work without help, and that the tenant wanted the building badly enough to give it.",
+          "startSec": 799.47,
+          "endSec": 822.32
+        },
+        {
+          "speaker": "SAM",
+          "text": "There's a lot more of this to come. Needham says 5 operators need to raise about 23 billion dollars in the first half of next year, for 3.3 gigawatts. It says borrowing costs are already higher than developers expected a month ago. And it counts Anthropic as the end user for about 46% of all the capacity leased at the public operators it covers.",
+          "startSec": 822.32,
+          "endSec": 841.65
+        },
+        {
+          "speaker": "ALEX",
+          "text": "That's the number for a credit committee. On paper those are separate landlords in separate states. In practice nearly half of it depends on one company's willingness to keep paying. You've diversified the concrete and concentrated the credit. If you have a site with a different kind of tenant, I'd say so on page 1 of the pitch.",
+          "startSec": 841.65,
+          "endSec": 860.04
+        },
+        {
+          "speaker": "SAM",
+          "text": "TeraWulf's other Kentucky project has hit a delay. Yesterday we said its collateral would rise once the state approved a jump from 500 megawatts to 1,000. The Public Service Commission has suspended that amended contract until the middle of May, with hearings at the end of April. The original 500 megawatts stands, and this isn't a rejection.",
+          "startSec": 860.04,
+          "endSec": 879.15
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Look at what comes attached, though. Kentucky Power wants to build a gas plant of up to 769 megawatts at Big Sandy, for about 2.8 billion dollars. That's roughly 3,650 dollars a kilowatt, and it wouldn't arrive until 2031. To cover the gap it would take about 693 megawatts from an affiliate, from plants that already exist. So nothing new gets built for the bridge. It's capacity that's changing hands inside a region that's just come up 16 gigawatts short at auction.",
+          "startSec": 879.15,
+          "endSec": 905.28
+        },
+        {
+          "speaker": "SAM",
+          "text": "In Texas, ERCOT has written down how it would switch large loads over to their own generators in an emergency. It's an interim procedure under Senate Bill 6. Once the grid reaches the second level of emergency, qualifying sites get 30 minutes. To count, your backup has to cover at least half of your on-site demand, and it can't be able to export.",
+          "startSec": 905.28,
+          "endSec": 924.67
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And ERCOT says that so far it hasn't identified a single customer that qualifies. So the emergency lever exists on paper, and it isn't connected to anything yet. I'd watch that 50% line. If your backup covers 49%, you're outside this procedure, and somebody will do that calculation before they order the generators. There's a workshop on January 13. ERCOT has also restarted the approvals it paused in August, for base load that's been verified. The deadline for withdrawing or cutting a request is January 29, and there's no extension.",
+          "startSec": 924.67,
+          "endSec": 954.59
+        },
+        {
+          "speaker": "SAM",
+          "text": "Israel is rethinking its gas exports because of data centers. The energy minister ordered an urgent review yesterday, due in 45 days. Requests to connect data centers have reached 27,000 megawatts, about 3 times what the whole country uses on average.",
+          "startSec": 954.59,
+          "endSec": 968.58
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Requests, not projects. You and I know what a queue is worth. But this one is now influencing what happens to gas in the ground. Existing contracts are said to be safe, including the 35 billion dollar deal with Egypt. It's the next contract that gets harder. If you're planning to buy Israeli gas in the 2030s, part of your supply risk is now a spreadsheet full of speculative server farms.",
+          "startSec": 968.58,
+          "endSec": 990.31
+        }
+      ],
+      "startSec": 755.0
+    },
+    {
+      "raw": "SEGMENT FIVE — TAGALOG VOCAB",
+      "label": "Tagalog Vocab",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "Dalawang salita sa Tagalog. Ang una ay lagda.",
+          "startSec": 990.31,
+          "endSec": 992.81
+        },
+        {
+          "speaker": "SAM",
+          "text": "Ang lagda ay ang pangalan mong isinulat ng sarili mong kamay, bilang patunay na sang-ayon ka. Kapareho ito ng pirma, pero magkaiba ang bihis nila. Ang pirma ay galing sa Espanyol, at pang-araw-araw. Pirma sa resibo, pirma sa report card. Ang lagda ay para sa mga bagay na may bigat, gaya ng batas, kontrata, at kasunduan.",
+          "startSec": 992.81,
+          "endSec": 1010.7
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Halimbawa: Binasa muna niya ang buong kontrata bago niya ito nilagdaan. Kapag pirma ang ginamit mo roon, tama pa rin naman. Pero sa lagda, parang nakasuot ng barong ang pangungusap.",
+          "startSec": 1010.7,
+          "endSec": 1020.78
+        },
+        {
+          "speaker": "SAM",
+          "text": "Bagay din ito sa linggong ito, dahil bukas ay Araw ni Rizal. May mga sinulat siyang hindi niya nilagdaan ng tunay niyang pangalan. Ang ginamit niya ay Laong Laan, at Dimasalang. Minsan, delikado ang maglagay ng lagda.",
+          "startSec": 1020.78,
+          "endSec": 1032.88
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Ang ikalawa ay udyok. Ito ang tulak na nagpapakilos sa iyo, galing man sa sarili mong loob o sa ibang tao. Halimbawa: Sa udyok ng mga kaibigan niya, sumali siya sa paligsahan.",
+          "startSec": 1032.88,
+          "endSec": 1042.63
+        },
+        {
+          "speaker": "SAM",
+          "text": "Puwede itong mabuti o masama. Ang mas madilim niyang pinsan ay ang sulsol, na laging masama at madalas ay pabulong. Ang hikayat naman ay mas magalang, dahil may kasamang paliwanag. Ang kaibigang nanghihikayat ay nangangatwiran. Ang nanunulsol ay nagpapainit lang ng ulo.",
+          "startSec": 1042.63,
+          "endSec": 1057.67
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Sa usapang legal, ang udyok ang ginagamit. Kaya ang tawag sa kaso ay pag-uudyok sa sedisyon. Mabigat na paratang iyan, at doon na tayo papunta.",
+          "startSec": 1057.67,
+          "endSec": 1065.94
+        }
+      ],
+      "startSec": 990.3
+    },
+    {
+      "raw": "SEGMENT SIX — PHILIPPINES",
+      "label": "Philippines",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Ipinatawag ng NBI ang 6 na vlogger dahil sa mga ikinalat nila tungkol sa kalusugan ni Pangulong Marcos, at pinag-aaralan ngayon kung may pag-uudyok sa sedisyon.",
+          "startSec": 1065.94,
+          "endSec": 1075.18
+        },
+        {
+          "speaker": "ALEX",
+          "text": "They have to appear on January 5. The bureau is also looking at the cyberlibel and anti-terrorism laws, and at whether the posts were coordinated. Nothing has been filed, and some of the 6 are reported to be abroad. Yesterday we said that the simplest answer to a rumour is to be seen in public, and he still has that chance. He's listed to lead the ceremony for José Rizal at 7 tomorrow morning. I'd just note the timing. Rizal was shot after a trial in which sedition was one of the charges. It's an odd week for the state to reach for that word.",
+          "startSec": 1075.18,
+          "endSec": 1106.86
+        },
+        {
+          "speaker": "SAM",
+          "text": "Bago naman lagdaan ng Pangulo ang pambansang badyet sa Enero 4, hinihiling ng ilang grupo na i-veto niya ang mga proyektong walang malinaw na dokumento.",
+          "startSec": 1106.86,
+          "endSec": 1115.64
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The budget is 7.2 trillion pesos. The People's Budget Coalition has flagged 183 billion pesos of cash aid that it calls soft pork, with the 2028 elections in view. Another watchdog, BetterGov, counts about 613 items worth almost 21 billion that were added in the final negotiations between the 2 chambers. Other counts are lower. The president can strike out single lines without touching the rest. The Palace has invited the public to point out suspicious items, but it hasn't said where to send them.",
+          "startSec": 1115.64,
+          "endSec": 1144.66
+        },
+        {
+          "speaker": "SAM",
+          "text": "Vice President Sotto has been in office less than a week, and an ally of Sara Duterte is already looking for a way to remove him. The lawyer Jimmy Bondoc is considering a petition called quo warranto, which asks by what right somebody holds an office. He says the Senate confirmed Sotto by acclamation, with only 9 of the 24 senators in the room, and that Sotto left a company link out of his asset declaration. Those are allegations, and nothing's been filed. But it isn't a silly tool. It's how Chief Justice Sereno lost her job in 2018. Sotto's answer was, bring it on.",
+          "startSec": 1144.66,
+          "endSec": 1177.72
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The Ombudsman's count on the flood-control scandal is now 88 cases since October last year, against 98 people, including a sitting senator. The state is trying to recover 12.3 billion pesos. It hasn't got it yet, and that's the figure to come back to next December.",
+          "startSec": 1177.72,
+          "endSec": 1193.04
+        },
+        {
+          "speaker": "SAM",
+          "text": "At may kaunting ginhawa sa presyo. Ayon sa Bangko Sentral, malamang na bumagal ang implasyon ngayong Disyembre.",
+          "startSec": 1193.04,
+          "endSec": 1199.45
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The forecast is between 6.1 and 7.1%, down from 7.4 in November. Fuel, rice and vegetables got cheaper, while electricity, meat and fish went up. The official number is due on January 5, which is going to be a busy Tuesday. The peso finished its last session of the year at 64.28 to the dollar, 2 centavos better than Monday's record low. But it touched 64.485 during the day, weaker than it's ever been. So inflation is easing while the currency isn't, and that limits how soon the central bank can relax.",
+          "startSec": 1199.45,
+          "endSec": 1228.7
+        }
+      ],
+      "startSec": 1065.9
+    },
+    {
+      "raw": "SEGMENT SEVEN — MANDARIN VOCAB",
+      "label": "Mandarin Vocab",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Mandarin vocab, and the first word is 按时. It means on time, in the sense of keeping to a schedule that was already agreed.",
+          "startSec": 1228.7,
+          "endSec": 1235.94
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Here it is with something we've all failed at: 医生让他按时吃药，可是他常常忘记。(The doctor told him to take his medicine on schedule, but he often forgets.) The usual partners are taking medicine, finishing work, and paying back a loan, 按时还款.",
+          "startSec": 1235.94,
+          "endSec": 1250.91
+        },
+        {
+          "speaker": "SAM",
+          "text": "There are 2 near-synonyms that trip people up. 准时 is punctual to the minute, so it's for trains and meetings. 会议九点准时开始。(The meeting starts at nine on the dot.) And 及时 means soon enough to make a difference. 你来得很及时。(You came at just the right moment.) You can be 及时 without any schedule at all. And in a contract you'll often see 按期, which is the same idea in formal dress.",
+          "startSec": 1250.91,
+          "endSec": 1274.44
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The second word is a connective, 反正. It means anyway. You state a fact that isn't going to change, and then the easy conclusion follows. 反正明天不上班，我们再聊一会儿吧。(We're not working tomorrow anyway, so let's chat a little longer.)",
+          "startSec": 1274.44,
+          "endSec": 1288.88
+        },
+        {
+          "speaker": "SAM",
+          "text": "It's spoken, and the tone matters. Among friends it's relaxed. Said to your boss it can sound like a shrug. In writing you'd use 无论如何, which is closer to in any event. And don't confuse it with 总之, which sums up what you've just said. 反正 doesn't sum anything up. It closes the argument.",
+          "startSec": 1288.88,
+          "endSec": 1306.15
+        }
+      ],
+      "startSec": 1228.7
+    },
+    {
+      "raw": "SEGMENT EIGHT — CHINA",
+      "label": "China",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "万科很难按时还债，反正每只债券都要谈，不如放在一起谈。(Vanke is struggling to repay its debts on time, and since every bond has to be negotiated anyway, it might as well negotiate them together.)",
+          "startSec": 1306.15,
+          "endSec": 1318.27
+        },
+        {
+          "speaker": "SAM",
+          "text": "That's the logic of a filing it made late last night. Yesterday we told you that Vanke's bondholders had refused another delay. Now the developer says it's studying one overall solution for all 13 of its bonds inside China, worth about 13 billion yuan. There are no terms yet, and the dollar bonds held offshore aren't included. Any plan would still go to a vote of the bondholders.",
+          "startSec": 1318.27,
+          "endSec": 1340.35
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The shares gave their opinion. In Shenzhen they fell as much as 5% this morning, to the lowest since 2006. In Hong Kong they'd already dropped more than 13% on Monday, and touched a record low today. The 13 bonds are under 4% of what Vanke owes with interest. So this is the small, public, embarrassing part of the debt. Whatever these holders accept, everyone else it owes will read very closely.",
+          "startSec": 1340.35,
+          "endSec": 1363.29
+        },
+        {
+          "speaker": "SAM",
+          "text": "What's changed is the bargaining. One bond at a time, a small group of holders could say no and hope to be paid first. In a single package that's harder. The next test comes on January 6, when holders of another note start voting on a grace period.",
+          "startSec": 1363.29,
+          "endSec": 1377.63
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And the other speed of the economy got its support renewed today. 6 government bodies extended 4 schemes that subsidise the interest on loans, through to the end of 2027. They cover smaller companies, new equipment, services and ordinary consumers. For shoppers the subsidy has been worth 1 percentage point a year. We said last week that the trade-in programme was losing its effect. This one makes borrowing cheaper, and the trouble is that Chinese households haven't been short of credit. They've been short of reasons to use it. Beijing will pay part of your interest, but it can't sign for the loan.",
+          "startSec": 1377.63,
+          "endSec": 1412.54
+        }
+      ],
+      "startSec": 1306.2
+    },
+    {
+      "raw": "SEGMENT NINE — ARTS & CULTURE",
+      "label": "Arts & Culture",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "Arts and culture, starting with a painting that's had more court dates than most lawyers. On February 3 Christie's in New York will sell Christ Carrying the Cross, by Girolamo Romanino, painted in about 1542. It's a half-length figure, close up, in a robe of copper-coloured satin. The sleeve has slipped back, and you see 2 tired hands holding the wood.",
+          "startSec": 1412.54,
+          "endSec": 1433.0
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It belonged to Federico Gentili di Giuseppe, a Jewish collector who died in Paris in 1940. The next year his pictures were sold off at a court-ordered auction, during the occupation. This one ended up in the Brera in Milan. In 2011 it was on loan to a museum in Tallahassee, Florida, and American agents seized it there. It went back to his heirs in 2012, and they sold it that June for more than 4.5 million dollars, a record for the artist at the time.",
+          "startSec": 1433.0,
+          "endSec": 1458.9
+        },
+        {
+          "speaker": "SAM",
+          "text": "Now it's back, with an estimate of 2.5 to 3.5 million, the same as in 2012. Christie's hasn't named the seller. You'd think a clean title would be worth something. My guess is that last time people were bidding for the story as well as for the picture, and this time it has to manage on the hands and the satin. Personally I think they're enough.",
+          "startSec": 1458.9,
+          "endSec": 1478.63
+        },
+        {
+          "speaker": "ALEX",
+          "text": "From South Korea, a translator who doesn't exist. The publisher Geulhangari brought out a Korean edition of Nations Apart, by the American writer Colin Woodard. The translator was credited as Kim Ju-heon, with a CV in business and political science. A newspaper started asking questions, and it turned out that the book had been translated by AI, and Kim Ju-heon was invented.",
+          "startSec": 1478.63,
+          "endSec": 1500.08
+        },
+        {
+          "speaker": "SAM",
+          "text": "Sales stopped on December 7, with full refunds. The publisher called it an experiment, which made things worse. One of its heads said it was a clear deception by anyone's standard, and she's since been reported as resigning. An editor had actually proposed hiring a human translator, and was turned down. What gets me is the CV. If they'd been comfortable with a machine, they could have printed that. They knew readers wanted somebody to be responsible for the sentences, so they made somebody up. Woodard has reportedly agreed to a new translation, by a person.",
+          "startSec": 1500.08,
+          "endSec": 1532.19
+        },
+        {
+          "speaker": "ALEX",
+          "text": "In London the mayor, Sadiq Khan, has been made a trustee of the British Museum, until the end of 2030. He's long argued that Britain and Greece should share the Parthenon sculptures, and his office has repeated it. The chairman, George Osborne, also likes the idea of a rotating display. But Greece won't sign anything that says the museum owns them, and a law from 1963 stops the trustees from giving them away. So there's plenty of goodwill in the room now, and the argument is still about the name on the label.",
+          "startSec": 1532.19,
+          "endSec": 1561.51
+        }
+      ],
+      "startSec": 1412.5
+    },
+    {
+      "raw": "SEGMENT TEN — OP-EDS & COMMENTARY",
+      "label": "Op-Eds & Commentary",
+      "turns": [
+        {
+          "speaker": "ALEX",
+          "text": "Op-eds, and we've read excerpts of both, not the full pieces. Dominic Pino in the Washington Post has a headline built to annoy people. Let members of Congress trade stocks. They could do worse. The House passed a ban this month, 296 to 126. It stops members buying individual shares, though they can keep what they already have.",
+          "startSec": 1561.51,
+          "endSec": 1580.27
+        },
+        {
+          "speaker": "SAM",
+          "text": "The steelman is better than the headline. Pino says insider trading is already illegal, and members already have to disclose their trades. Studies show that most of them are mediocre investors who follow the crowd. The serious money comes afterwards, from lobbying and company boards and television contracts. Close the small, visible door, he says, and you push them towards the bigger ones that nobody's watching.",
+          "startSec": 1580.27,
+          "endSec": 1603.94
+        },
+        {
+          "speaker": "ALEX",
+          "text": "He's right about the average. A paper this year by the economists Chen and Sacerdote found that members' portfolios match the market at best. But another paper, by Wei and Zhou, looked at what happens when a member becomes a leader. Before the promotion they trade like everybody else. Afterwards they beat similar members by about 47 percentage points a year. It covers only 20 leaders, and it's a working paper, so handle it with care. But if it's even half right, the average is hiding the people who matter.",
+          "startSec": 1603.94,
+          "endSec": 1633.09
+        },
+        {
+          "speaker": "SAM",
+          "text": "And there's trust. In a Marquette poll this month, 71% said they see this trading as corruption. My counter-take is that Pino has made a good case for a second law about life after Congress. It isn't a case against the first one. Nobody leaves the front door open because the burglar might use a window.",
+          "startSec": 1633.09,
+          "endSec": 1650.37
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The second is Desmond Lachman, in Project Syndicate, and it's called The Warsh Way Is Right for Today. Since June, under Kevin Warsh, the Federal Reserve has stopped hinting at what it'll do next. Lachman approves. Guidance works in calm times, he says. When the world is this uncertain, forecasts are unreliable, and a central bank that's promised less can turn faster.",
+          "startSec": 1650.37,
+          "endSec": 1671.48
+        },
+        {
+          "speaker": "SAM",
+          "text": "In his favour, the Fed's record of forecasting inflation this decade isn't something you'd frame.",
+          "startSec": 1671.48,
+          "endSec": 1677.01
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The counter-take comes from Lael Brainard, who used to be the Fed's vice chair, writing in the same place 2 weeks ago. She says that dropping the promises is fine. What worries her is keeping quiet about how the Fed reads the economy. Those are different kinds of silence. A doctor doesn't have to tell you when you'll be better, but she should tell you what she thinks is wrong. And some bond strategists say investors are already charging extra for the uncertainty. That's a judgement and not a measurement. But after yesterday's auctions, I wouldn't dismiss it.",
+          "startSec": 1677.01,
+          "endSec": 1709.18
+        }
+      ],
+      "startSec": 1561.5
+    },
+    {
+      "raw": "SEGMENT ELEVEN — ONE GOOD THING",
+      "label": "One Good Thing",
+      "turns": [
+        {
+          "speaker": "SAM",
+          "text": "And finally, one good thing, from Concord, in North Carolina. Roman Butzlaff is 4. His parents had split up, and his father had moved to Florida. So Roman started standing outside his house and waving at everyone who went past.",
+          "startSec": 1709.18,
+          "endSec": 1722.13
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Most people waved back. One neighbour, Wade Fulgum, crossed the street to say hello. Then others came too. About a dozen of them now turn up for him. They go to his games and his swimming lessons, and they went to the open day at his preschool.",
+          "startSec": 1722.13,
+          "endSec": 1736.04
+        },
+        {
+          "speaker": "SAM",
+          "text": "His mother, Anna, said she didn't know how to take it at first. She just saw that her son was happy. CBS News told the story in the summer, and on Christmas Day it went back, for the neighbourhood's Christmas party. They're all still there.",
+          "startSec": 1736.04,
+          "endSec": 1749.73
+        },
+        {
+          "speaker": "ALEX",
+          "text": "He didn't have a plan. He just kept waving until somebody crossed the road.",
+          "startSec": 1749.73,
+          "endSec": 1754.01
+        },
+        {
+          "speaker": "SAM",
+          "text": "So if a small person waves at you today, you know what to do. This has been The Morning Commute. I'm Sam.",
+          "startSec": 1754.01,
+          "endSec": 1760.0
+        },
+        {
+          "speaker": "ALEX",
+          "text": "And I'm Alex. Have a good Tuesday, and do read the label on the salt. Goodbye.",
+          "startSec": 1760.0,
+          "endSec": 1764.45
+        }
+      ],
+      "startSec": 1709.2
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-29",
+ "cards": [
+  {"id": "2026-12-29-tl-1", "lang": "Tagalog", "word": "lagda", "pinyin": "", "pronunciation": "lag-DÂ", "tones": "",
+   "meaning": "signature; (as a verb, lumagda/lagdaan) to sign, especially something formal or binding",
+   "example": "Binasa muna niya ang buong kontrata bago niya ito nilagdaan.",
+   "examplePinyin": "", "exampleMeaning": "She read the whole contract first before she signed it.",
+   "note": "Mas pormal kaysa 'pirma', na galing sa Espanyol at gamit sa araw-araw: pirma sa resibo, lagda sa batas o kasunduan. Karaniwang kapares: 'lagdaan ang batas', 'lumagda sa kasunduan', 'may lagda ng Pangulo'.",
+   "tiesTo": "President Marcos is due to sign the 2027 budget on January 4"},
+  {"id": "2026-12-29-tl-2", "lang": "Tagalog", "word": "udyok", "pinyin": "", "pronunciation": "ud-YOK", "tones": "",
+   "meaning": "an urging or prompting, from within or from someone else; (as a verb, mag-udyok/udyukan) to urge or incite",
+   "example": "Sa udyok ng mga kaibigan niya, sumali siya sa paligsahan.",
+   "examplePinyin": "", "exampleMeaning": "At her friends' urging, she joined the competition.",
+   "note": "Puwedeng mabuti o masama, depende sa kasunod. Ang 'sulsol' ay laging masama at madalas palihim; ang 'hikayat' ay may paliwanag at paggalang. Sa batas: 'pag-uudyok sa sedisyon'.",
+   "tiesTo": "The NBI is studying incitement to sedition over posts about the president's health"},
+  {"id": "2026-12-29-zh-1", "lang": "Mandarin", "word": "按时", "pinyin": "ànshí", "pronunciation": "", "tones": "4 · 2",
+   "meaning": "on time; according to the agreed schedule",
+   "example": "医生让他按时吃药，可是他常常忘记。", "examplePinyin": "Yīshēng ràng tā ànshí chī yào, kěshì tā chángcháng wàngjì.",
+   "exampleMeaning": "The doctor told him to take his medicine on schedule, but he often forgets.",
+   "note": "HSK 4, neutral, fine in speech and writing. Collocations: 按时还款, 按时完成, 按时吃药. vs 准时 (punctual to the minute: trains, meetings) and 及时 (just in time to be useful). More formal in contracts: 按期.",
+   "tiesTo": "Vanke is struggling to repay its bonds on schedule"},
+  {"id": "2026-12-29-zh-2", "lang": "Mandarin", "word": "反正", "pinyin": "fǎnzhèng", "pronunciation": "", "tones": "3 · 4",
+   "meaning": "anyway; in any case; since it makes no difference",
+   "example": "反正明天不上班，我们再聊一会儿吧。", "examplePinyin": "Fǎnzhèng míngtiān bú shàngbān, wǒmen zài liáo yíhuìr ba.",
+   "exampleMeaning": "We're not working tomorrow anyway, so let's chat a little longer.",
+   "note": "口语 connective: gives a settled fact, then the easy conclusion. Often followed by 不如 or 就, or preceded by 不管/无论. Can sound dismissive. Formal counterpart: 无论如何. Unlike 总之, it doesn't summarise.",
+   "tiesTo": "Vanke considers dealing with all 13 onshore bonds in one plan"}
+ ]
+}

@@ -1,0 +1,27 @@
+{ "date": "2026-12-29", "asOf": "US: Monday, December 28 close; Asia: Tuesday, December 29 close",
+  "groups": [
+    {"name": "US Indices", "rows": [
+      {"label": "S&P 500", "value": "7,418.97", "change": "-0.16%", "dir": "down"},
+      {"label": "Nasdaq Composite", "value": "25,090.63", "change": "-0.38%", "dir": "down"},
+      {"label": "Dow Jones", "value": "50,481.92", "change": "-0.11%", "dir": "down"},
+      {"label": "Russell 2000", "value": "2,692.19", "change": "-0.34%", "dir": "down"} ]},
+    {"name": "Global Indices", "rows": [
+      {"label": "Nikkei 225", "value": "60,755.81", "change": "+1.35%", "dir": "up"},
+      {"label": "Kospi", "value": "5,238.44", "change": "+1.93%", "dir": "up"},
+      {"label": "Hang Seng", "value": "22,496.09", "change": "+0.50%", "dir": "up"},
+      {"label": "Shanghai Composite", "value": "~3,562.50", "change": "+0.25%", "dir": "up"},
+      {"label": "DAX (early Dec 29)", "value": "~26,528", "change": "~+0.3%", "dir": "up"},
+      {"label": "PSEi (final 2026 close)", "value": "5,725.05", "change": "+0.51%", "dir": "up"} ]},
+    {"name": "Rates", "rows": [
+      {"label": "UST 10Y", "value": "~5.03%", "change": "-1 bp", "dir": "down"},
+      {"label": "2Y auction high yield", "value": "4.864%", "change": "highest since May 2024", "dir": "up"},
+      {"label": "5Y auction high yield", "value": "4.888%", "change": "n/a", "dir": "flat"} ]},
+    {"name": "Commodities", "rows": [
+      {"label": "Brent (Feb, Mon settle)", "value": "90.15", "change": "-0.7%", "dir": "down"},
+      {"label": "WTI (Feb, Mon settle)", "value": "79.89", "change": "-1.3%", "dir": "down"},
+      {"label": "Gold (Dec 28)", "value": "~3,607", "change": "~-1.2%", "dir": "down"} ]},
+    {"name": "FX", "rows": [
+      {"label": "USD/PHP (final 2026 close)", "value": "64.28", "change": "-0.02", "dir": "down"},
+      {"label": "USD/JPY", "value": "~162.6", "change": "n/a", "dir": "flat"},
+      {"label": "EUR/USD (late Dec 28)", "value": "~1.067", "change": "n/a", "dir": "flat"} ]} ],
+  "note": "From web wraps; FMP unavailable — '~' marks approximate levels. New York is shut Friday, January 1." }

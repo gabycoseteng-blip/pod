@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-30",
+ "cards": [
+  {"id": "2026-12-30-tl-1", "lang": "Tagalog", "word": "paggunita", "pinyin": "", "pronunciation": "pag-gu-ni-TÂ", "tones": "",
+   "meaning": "commemoration; solemn, often collective remembrance",
+   "example": "Nag-alay sila ng bulaklak bilang paggunita sa mga nasawi sa digmaan.",
+   "examplePinyin": "", "exampleMeaning": "They offered flowers in remembrance of those who died in the war.",
+   "note": "Pormal; gamit sa balita, talumpati at seremonya. Ang 'pag-alala' ay puwedeng pansarili at pang-araw-araw; ang 'pagdiriwang' ay masaya. Karaniwang kapares: 'bilang paggunita sa/kay', 'paggunita sa Araw ni Rizal'.",
+   "tiesTo": "President Marcos led the 130th Rizal Day rites at Luneta"},
+  {"id": "2026-12-30-tl-2", "lang": "Tagalog", "word": "pagsusuri", "pinyin": "", "pronunciation": "pag-su-su-RÌ", "tones": "",
+   "meaning": "careful examination, analysis or review",
+   "example": "Kailangan ng masusing pagsusuri bago aprubahan ang proyekto.",
+   "examplePinyin": "", "exampleMeaning": "A thorough review is needed before the project is approved.",
+   "note": "Neutral hanggang pormal. Ang 'imbestigasyon' ay may kasamang hinala; ang 'pagtingin' ay mababaw lang. Karaniwang kapares: 'masusing pagsusuri', 'pagsusuri ng dugo', 'pagsusuri sa badyet'.",
+   "tiesTo": "Watchdog groups' 35-page letter on the 2027 budget"},
+  {"id": "2026-12-30-zh-1", "lang": "Mandarin", "word": "按照", "pinyin": "ànzhào", "pronunciation": "", "tones": "4 · 4",
+   "meaning": "according to; in accordance with (a rule, plan or standard)",
+   "example": "我们会按照计划完成工作。", "examplePinyin": "Wǒmen huì ànzhào jìhuà wánchéng gōngzuò.",
+   "exampleMeaning": "We'll finish the work according to plan.",
+   "note": "HSK 4, neutral to formal. Collocations: 按照规定, 按照计划, 按照要求. vs 根据 (on the basis of evidence, from which you conclude something): 根据天气预报, not 按照天气预报.",
+   "tiesTo": "China's new rules for 2027 consumer subsidies"},
+  {"id": "2026-12-30-zh-2", "lang": "Mandarin", "word": "另外", "pinyin": "lìngwài", "pronunciation": "", "tones": "4 · 4",
+   "meaning": "in addition; also (connective); the other, another (before a noun)",
+   "example": "我想买一件大衣，另外，还想看看鞋子。", "examplePinyin": "Wǒ xiǎng mǎi yí jiàn dàyī, lìngwài, hái xiǎng kànkan xiézi.",
+   "exampleMeaning": "I want to buy a coat, and I'd also like to look at some shoes.",
+   "note": "HSK 4 connective, fine in speech and writing. Often paired with 还. Before a noun it means 'the other': 另外一个办法. Formal counterpart 此外 (书面语) only links clauses and can't modify a noun.",
+   "tiesTo": "Robot vacuums join electric cars on China's 2027 subsidy list"}
+ ]
+}

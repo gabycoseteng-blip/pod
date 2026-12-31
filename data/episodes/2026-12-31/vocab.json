@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-31",
+ "cards": [
+  {"id": "2026-12-31-tl-1", "lang": "Tagalog", "word": "iginiit", "pinyin": "", "pronunciation": "i-gi-NI-ít", "tones": "",
+   "meaning": "insisted; asserted firmly, usually against doubt or opposition",
+   "example": "Iginiit ng tsuper na berde pa ang ilaw nang tumawid siya.",
+   "examplePinyin": "", "exampleMeaning": "The driver insisted that the light was still green when he crossed.",
+   "note": "Mula sa 'giit'. Karaniwan sa balita kapag may kumokontra sa sinasabi. Mas matindi kaysa 'sinabi'; iba sa 'ipinilit', na may pamimilit sa kilos ng iba. Karaniwang kapares: 'iginiit na…', 'iginiit ang karapatan'.",
+   "tiesTo": "Sara Duterte says she is still vice president"},
+  {"id": "2026-12-31-tl-2", "lang": "Tagalog", "word": "natengga", "pinyin": "", "pronunciation": "na-teng-GA", "tones": "",
+   "meaning": "got stuck; sat idle or unused, going nowhere",
+   "example": "Natengga sa bodega ang mga libro dahil walang pumirma sa resibo.",
+   "examplePinyin": "", "exampleMeaning": "The books sat idle in the warehouse because nobody signed the receipt.",
+   "note": "Impormal; pang-araw-araw na usapan, pero lumalabas din sa balita. Ang 'naantala' ay nahuli lang pero umuusad pa; ang 'natengga' ay hindi gumagalaw. Puwede sa tao, bagay, papeles at proyekto.",
+   "tiesTo": "New 2027 projects wait for the budget signature"},
+  {"id": "2026-12-31-zh-1", "lang": "Mandarin", "word": "首先……其次……", "pinyin": "shǒuxiān…… qícì……", "pronunciation": "", "tones": "3 · 1 … 2 · 4",
+   "meaning": "first of all… secondly… (ordering points in an argument)",
+   "example": "选工作的时候，首先要看兴趣，其次才看工资。", "examplePinyin": "Xuǎn gōngzuò de shíhou, shǒuxiān yào kàn xìngqù, qícì cái kàn gōngzī.",
+   "exampleMeaning": "When choosing a job, look first at whether it interests you, and only then at the pay.",
+   "note": "HSK 4 connective, neutral to formal: presentations, essays, meetings. It ranks points by importance. vs 先……然后…… which orders actions in time: 先洗手，然后吃饭.",
+   "tiesTo": "The 2 problems in China's December factory survey"},
+  {"id": "2026-12-31-zh-2", "lang": "Mandarin", "word": "竞争", "pinyin": "jìngzhēng", "pronunciation": "", "tones": "4 · 1",
+   "meaning": "competition; to compete (for customers, jobs, resources)",
+   "example": "这两家公司一直在互相竞争。", "examplePinyin": "Zhè liǎng jiā gōngsī yìzhí zài hùxiāng jìngzhēng.",
+   "exampleMeaning": "These two companies have always been competing with each other.",
+   "note": "HSK 4, noun and verb, neutral register. Collocations: 竞争压力, 竞争力, 跟……竞争. vs 比赛, an organised contest with rules and a finish: 足球比赛, never 足球竞争.",
+   "tiesTo": "Chinese factories cut prices as orders shrink"}
+ ]
+}

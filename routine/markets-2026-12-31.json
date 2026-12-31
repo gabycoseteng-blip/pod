@@ -1,0 +1,25 @@
+{ "date": "2026-12-31", "asOf": "US: Wednesday, December 30 close; Asia and Europe: final 2026 closes",
+  "groups": [
+    {"name": "US Indices", "rows": [
+      {"label": "S&P 500", "value": "7,331.44", "change": "-0.84%", "dir": "down"},
+      {"label": "Nasdaq Composite", "value": "24,729.82", "change": "-0.83%", "dir": "down"},
+      {"label": "Dow Jones", "value": "49,962.51", "change": "-0.98%", "dir": "down"},
+      {"label": "Russell 2000", "value": "2,645.17", "change": "-1.53%", "dir": "down"} ]},
+    {"name": "Global Indices", "rows": [
+      {"label": "DAX (final 2026 close, Dec 30)", "value": "26,585.06", "change": "+0.35%", "dir": "up"},
+      {"label": "FTSE 100 (Dec 30)", "value": "10,948.63", "change": "+0.03%", "dir": "up"},
+      {"label": "Nikkei 225 (final 2026 close, Dec 30)", "value": "61,060.46", "change": "+0.50%", "dir": "up"},
+      {"label": "Hang Seng (final 2026 close, Dec 31)", "value": "22,773.48", "change": "+0.22%", "dir": "up"},
+      {"label": "Shanghai Composite (Dec 31)", "value": "~3,610.97", "change": "+0.76%", "dir": "up"},
+      {"label": "PSEi (final 2026 close, Dec 29)", "value": "5,725.05", "change": "+0.51%", "dir": "up"} ]},
+    {"name": "Rates", "rows": [
+      {"label": "UST 10Y", "value": "~5.05%", "change": "~-2 bps", "dir": "down"},
+      {"label": "UST 2Y", "value": "~4.85%", "change": "~-2 bps", "dir": "down"} ]},
+    {"name": "Commodities", "rows": [
+      {"label": "Brent (Wed settle)", "value": "87.03", "change": "-2.6%", "dir": "down"},
+      {"label": "WTI (Wed settle)", "value": "76.36", "change": "-3.3%", "dir": "down"},
+      {"label": "Gold (Wed settle)", "value": "3,533.60", "change": "-0.9%", "dir": "down"} ]},
+    {"name": "FX", "rows": [
+      {"label": "USD/PHP (final 2026 close, Dec 29)", "value": "64.28", "change": "-0.02", "dir": "down"},
+      {"label": "EUR/USD", "value": "~1.060", "change": "~-9% on the year", "dir": "down"} ]} ],
+  "note": "From web wraps; FMP unavailable — '~' marks approximate levels. Oil jumped more than 4% early Thursday on Iran reports. New York is shut Friday, January 1." }

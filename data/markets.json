@@ -1,25 +1,26 @@
-{ "date": "2026-12-31", "asOf": "US: Wednesday, December 30 close; Asia and Europe: final 2026 closes",
+{ "date": "2027-01-01", "asOf": "US: Thursday, December 31 close; Asia and Europe: final 2026 closes",
   "groups": [
     {"name": "US Indices", "rows": [
-      {"label": "S&P 500", "value": "7,331.44", "change": "-0.84%", "dir": "down"},
-      {"label": "Nasdaq Composite", "value": "24,729.82", "change": "-0.83%", "dir": "down"},
-      {"label": "Dow Jones", "value": "49,962.51", "change": "-0.98%", "dir": "down"},
-      {"label": "Russell 2000", "value": "2,645.17", "change": "-1.53%", "dir": "down"} ]},
+      {"label": "S&P 500", "value": "7,265.61", "change": "-0.90%", "dir": "down"},
+      {"label": "Nasdaq Composite", "value": "24,493.17", "change": "-0.96%", "dir": "down"},
+      {"label": "Dow Jones", "value": "49,520.78", "change": "-0.88%", "dir": "down"},
+      {"label": "Russell 2000", "value": "2,621.44", "change": "-0.90%", "dir": "down"} ]},
     {"name": "Global Indices", "rows": [
-      {"label": "DAX (final 2026 close, Dec 30)", "value": "26,585.06", "change": "+0.35%", "dir": "up"},
-      {"label": "FTSE 100 (Dec 30)", "value": "10,948.63", "change": "+0.03%", "dir": "up"},
-      {"label": "Nikkei 225 (final 2026 close, Dec 30)", "value": "61,060.46", "change": "+0.50%", "dir": "up"},
-      {"label": "Hang Seng (final 2026 close, Dec 31)", "value": "22,773.48", "change": "+0.22%", "dir": "up"},
+      {"label": "FTSE 100 (Dec 31)", "value": "10,954.1", "change": "+0.05%", "dir": "up"},
+      {"label": "DAX (Dec 30)", "value": "26,585.06", "change": "+0.35%", "dir": "up"},
+      {"label": "Nikkei 225 (Dec 30)", "value": "61,060.46", "change": "+0.50%", "dir": "up"},
+      {"label": "Hang Seng (Dec 31)", "value": "22,773.48", "change": "+0.22%", "dir": "up"},
       {"label": "Shanghai Composite (Dec 31)", "value": "~3,610.97", "change": "+0.76%", "dir": "up"},
-      {"label": "PSEi (final 2026 close, Dec 29)", "value": "5,725.05", "change": "+0.51%", "dir": "up"} ]},
+      {"label": "PSEi (Dec 29)", "value": "5,725.05", "change": "+0.51%", "dir": "up"} ]},
     {"name": "Rates", "rows": [
-      {"label": "UST 10Y", "value": "~5.05%", "change": "~-2 bps", "dir": "down"},
-      {"label": "UST 2Y", "value": "~4.85%", "change": "~-2 bps", "dir": "down"} ]},
+      {"label": "UST 10Y", "value": "~5.20%", "change": "~+15 bps", "dir": "up"},
+      {"label": "UST 2Y", "value": "~4.98%", "change": "~+14 bps", "dir": "up"} ]},
     {"name": "Commodities", "rows": [
-      {"label": "Brent (Wed settle)", "value": "87.03", "change": "-2.6%", "dir": "down"},
-      {"label": "WTI (Wed settle)", "value": "76.36", "change": "-3.3%", "dir": "down"},
-      {"label": "Gold (Wed settle)", "value": "3,533.60", "change": "-0.9%", "dir": "down"} ]},
+      {"label": "Brent (March contract)", "value": "90.33", "change": "+7.1%", "dir": "up"},
+      {"label": "WTI", "value": "80.87", "change": "+5.9%", "dir": "up"},
+      {"label": "Gold (Comex)", "value": "3,596.70", "change": "+1.8%", "dir": "up"},
+      {"label": "Copper (Comex, per lb)", "value": "6.0310", "change": "+10.1%", "dir": "up"} ]},
     {"name": "FX", "rows": [
-      {"label": "USD/PHP (final 2026 close, Dec 29)", "value": "64.28", "change": "-0.02", "dir": "down"},
-      {"label": "EUR/USD", "value": "~1.060", "change": "~-9% on the year", "dir": "down"} ]} ],
-  "note": "From web wraps; FMP unavailable — '~' marks approximate levels. Oil jumped more than 4% early Thursday on Iran reports. New York is shut Friday, January 1." }
+      {"label": "USD/PHP (Dec 29)", "value": "64.28", "change": "-0.02", "dir": "down"},
+      {"label": "EUR/USD", "value": "~1.056", "change": "~-10% in 2026", "dir": "down"} ]} ],
+  "note": "From web wraps; FMP unavailable — '~' marks approximate levels. New York is shut Friday, January 1, and reopens Monday." }

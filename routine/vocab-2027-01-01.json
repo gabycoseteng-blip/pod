@@ -1,0 +1,29 @@
+{
+ "date": "2027-01-01",
+ "cards": [
+  {"id": "2027-01-01-tl-1", "lang": "Tagalog", "word": "ipinataw", "pinyin": "", "pronunciation": "i-pi-NA-taw", "tones": "",
+   "meaning": "imposed (a tax, fine, penalty or duty) on someone",
+   "example": "Ipinataw ng hukom ang multang 5,000 piso sa may-ari ng asong nakawala.",
+   "examplePinyin": "", "exampleMeaning": "The judge imposed a 5,000-peso fine on the owner of the dog that got loose.",
+   "note": "Mula sa 'pataw', bigat na ipinatong. Pormal: balita, batas, hukuman. Karaniwang kapares: buwis, multa, parusa, taripa. Iba sa 'ipinatupad', na tungkol sa pagsasagawa ng patakaran; ang 'ipinataw' ay tungkol sa bigat at kung sino ang papasan.",
+   "tiesTo": "The Philippines raises its duty on imported rice to 20%"},
+  {"id": "2027-01-01-tl-2", "lang": "Tagalog", "word": "alanganin", "pinyin": "", "pronunciation": "a-la-nga-NIN", "tones": "",
+   "meaning": "borderline; touch and go; awkward (of a time or situation)",
+   "example": "Alanganin na ang gasolina natin, kaya huminto muna tayo sa susunod na bayan.",
+   "examplePinyin": "", "exampleMeaning": "We're cutting it close on petrol, so let's stop in the next town.",
+   "note": "Karaniwan sa usapan at sa balita, may himig ng kaba. Ang 'kulang' ay tiyak na hindi sapat; ang 'alanganin' ay puwede pang umabot. Karaniwang kapares: alanganing oras, alanganing suplay, alanganing sitwasyon.",
+   "tiesTo": "The Visayas has only 52 MW of spare power for 2027"},
+  {"id": "2027-01-01-zh-1", "lang": "Mandarin", "word": "并且", "pinyin": "bìngqiě", "pronunciation": "", "tones": "4 · 3",
+   "meaning": "and; moreover (joining verbs or clauses)",
+   "example": "他找到了新工作，并且搬到了上海。", "examplePinyin": "Tā zhǎodào le xīn gōngzuò, bìngqiě bāndào le Shànghǎi.",
+   "exampleMeaning": "He found a new job, and moved to Shanghai as well.",
+   "note": "HSK 4 connective, leans written: reports, contracts, instructions. Joins verbs or clauses, never two nouns (use 和). vs 而且, the everyday spoken choice, which adds a further point: 便宜，而且好吃.",
+   "tiesTo": "China's top 100 developers sell less, and fewer pass 100 billion yuan"},
+  {"id": "2027-01-01-zh-2", "lang": "Mandarin", "word": "减少", "pinyin": "jiǎnshǎo", "pronunciation": "", "tones": "3 · 3",
+   "meaning": "to reduce; to decrease (in number or amount)",
+   "example": "我们应该减少浪费。", "examplePinyin": "Wǒmen yīnggāi jiǎnshǎo làngfèi.",
+   "exampleMeaning": "We should reduce waste.",
+   "note": "HSK 4, neutral register. For quantities: 人数, 时间, 订单, 浪费. vs 降低, which lowers a level: 降低价格, 降低成本, 降低风险. 减少了30% = fell by 30%; 减少到30% = fell to 30%.",
+   "tiesTo": "Property sales in China fell 13% in 2026"}
+ ]
+}
